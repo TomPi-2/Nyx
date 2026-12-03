@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import asyncio
 import contextlib
+import functools
 import logging
 import re
 import time
@@ -28,6 +29,15 @@ from nyx.audio.vad import Endpointer, EndReason, VoiceDetector
 from nyx.brain.agent import MAX_SECONDS, MAX_STEPS, AgentRun, continuation_hint, memory_note
 from nyx.brain.answers import Answers
 from nyx.brain.base import LLMError
+from nyx.brain.dudas import (
+    DUDA_S,
+    NINGUNA,
+    Alternativas,
+    Duda,
+    Opcion,
+    entender,
+    es_el_otro,
+)
 from nyx.brain.guard import looks_like_code, mentions_tool, tool_keys
 from nyx.brain.longform import (
     LongAnswer,
@@ -451,6 +461,7 @@ class Pipeline:
         phrases: PhraseBook | None = None,
         answers: Answers | None = None,
         corrections: CorrectionStore | None = None,
+        ask_when_unsure: bool = False,
         clock: Callable[[], float] = time.perf_counter,
     ) -> None:
         self.bus = bus
@@ -484,6 +495,10 @@ class Pipeline:
         self._learned_last: tuple[str, float] | None = None  # (frase, cuándo) para olvidarla
         # Orden a medias a la que se ha preguntado lo que falta: (frase, cuándo).
         self._unfinished: tuple[str, float] | None = None
+        # Gestor de dudas (C4): «¿Steam o Teams?» en vez de dejárselo al LLM.
+        self.ask_when_unsure = ask_when_unsure
+        self._duda: Duda | None = None  # pregunta abierta
+        self._otras: Alternativas | None = None  # lo no elegido, para «no, el otro»
         self._clock = clock
         self.mode = Mode.IDLE
         self.state = NyxState.IDLE
@@ -1069,6 +1084,18 @@ class Pipeline:
             await self.ringer.stop()
             await self._hide_bubble()
             return
+        # Gestor de dudas (C4): la respuesta a «¿Steam o Teams?» o «no, el otro» justo después.
+        # Lo que no se entiende como respuesta sigue como una petición nueva.
+        duda, self._duda = self._duda, None
+        otras, self._otras = self._otras, None
+        if duda is not None and duda.vigente(self._clock()):
+            if (choice := entender(text, duda.opciones)) is not None:
+                await self._choose(duda, choice, marks, from_voice=from_voice)
+                return
+            log.info("Duda sin respuesta clara (%r): la tomo como petición nueva", text)
+        if otras is not None and otras.vigente(self._clock()) and es_el_otro(text):
+            await self._other(otras, marks, from_voice=from_voice)
+            return
         if WRITE_LAST.match(normalize_alias(text)) and (turn := self.brain.memory.last_turn()):
             # «Escríbeme todo ese texto»: lo que acaba de decir, en el panel largo (se puede
             # copiar o guardar en una nota). Antes contestaba «Aún no sé crear archivos».
@@ -1146,6 +1173,14 @@ class Pipeline:
                 )
                 return
         hint = ""
+        if isinstance(routed, Miss) and routed.choices and self.ask_when_unsure:
+            # Dos o tres nombres casi igual de parecidos: se pregunta (C4).
+            opciones = tuple(Opcion(name, route) for name, route in routed.choices)
+            log.info("Duda: %r puede ser %s", routed.target, [o.nombre for o in opciones])
+            await self._ask_choice(
+                Duda(text, opciones, self._clock()), marks, from_voice=from_voice
+            )
+            return
         if isinstance(routed, Miss) and routed.offer is not None:
             # Suena casi como algo instalado («epic gueims»): mejor preguntar que fallar.
             await self._offer(routed, marks, from_voice=from_voice)
@@ -1175,6 +1210,98 @@ class Pipeline:
             return
         await self._hide_bubble()
         await self._go_idle()
+
+    async def _ask_choice(self, duda: Duda, marks: _Marks, *, from_voice: bool) -> None:
+        """«¿Steam o Teams?»: botones con cada opción y «Ninguna», y se escucha la respuesta
+        sin «Nyx» («la segunda», «la de Steam», «ninguna»)."""
+        self._duda = duda
+        question = duda.pregunta
+        speak = from_voice or self.speak_typed
+        tag = uuid.uuid4().hex[:8]
+        buttons = (
+            *(
+                BubbleAction(f"duda-{tag}-{i}", o.nombre, primary=i == 0)
+                for i, o in enumerate(duda.opciones)
+            ),
+            BubbleAction(f"duda-{tag}-no", "Ninguna"),
+        )
+        await self._show_bubble(
+            question,
+            "",
+            buttons,
+            kind="confirm",
+            expires_s=DUDA_S,
+            spoken=question if speak else "",
+        )
+        choices = [*range(len(duda.opciones)), NINGUNA]
+        self._actions = {
+            b.id: functools.partial(self._spawn_click, duda, c)
+            for b, c in zip(buttons, choices, strict=True)
+        }
+        self._schedule_bubble_hide(DUDA_S)
+        if speak and self.tts is not None:
+            await self._say(question, marks)
+        await self._go_idle()
+        if from_voice and self.voice_enabled and self.capture is not None:
+            await self.start_listening(followup=True, timeout_s=DUDA_S)
+
+    def _spawn_click(self, duda: Duda, choice: int) -> None:
+        self._spawn(self._clicked(duda, choice))
+
+    async def _clicked(self, duda: Duda, choice: int) -> None:
+        """Botón de una opción: como si se hubiera dicho."""
+        if self._duda is not duda:
+            return  # ya se contestó (de palabra) o caducó
+        self._duda = None
+        self._actions.clear()
+        self._drop_listening()
+        await self._cancel_request()
+        self.mode = Mode.BUSY
+        marks = _Marks(end=self._clock())
+        self._start_request(self._choose(duda, choice, marks, from_voice=self._from_voice))
+
+    async def _choose(self, duda: Duda, choice: int, marks: _Marks, *, from_voice: bool) -> None:
+        """Hace la opción elegida y guarda las demás para «no, el otro»."""
+        if choice == NINGUNA:
+            log.info("Duda: ninguna de %s", [o.nombre for o in duda.opciones])
+            await self._show_bubble("Vale, nada", "")
+            self._schedule_bubble_hide(CANCELLED_BUBBLE_S)
+            await self._go_idle()
+            return
+        opcion = duda.opciones[choice]
+        log.info("Duda: elegida %s para %r", opcion.nombre, duda.original)
+        marks.phrase = duda.original
+        results = await self._act(opcion.route, marks, from_voice=from_voice)
+        ok = bool(results) and all(r.ok for r in results)
+        if ok and len(opcion.route.calls) == 1:
+            # La próxima vez «abre stim» ya es Steam; «no, el otro» lo olvida.
+            self._learn(duda.original, opcion.route.calls[0])
+        rest = tuple(o for i, o in enumerate(duda.opciones) if i != choice)
+        if rest and ok:
+            undo = next(
+                (str(r.data["undo_id"]) for r in reversed(results) if r.data.get("undo_id")), None
+            )
+            self._otras = Alternativas(rest, self._clock(), undo, duda.original)
+
+    async def _other(self, otras: Alternativas, marks: _Marks, *, from_voice: bool) -> None:
+        """«No, el otro»: se deshace lo hecho (si se puede) y se hace la otra opción; con dos
+        o más por elegir, se vuelve a preguntar solo por ellas."""
+        assert self.executor is not None
+        marks.phrase = otras.original or marks.phrase
+        self._forget_recent()  # el atajo que se acabase de aprender estaba mal
+        if otras.undo_id is not None:
+            await self.executor.run(ToolCall("undo", {"id": otras.undo_id}), phrase=marks.phrase)
+        if len(otras.opciones) == 1:
+            opcion = otras.opciones[0]
+            log.info("«El otro»: %s", opcion.nombre)
+            results = await self._act(opcion.route, marks, from_voice=from_voice)
+            ok = bool(results) and all(r.ok for r in results)
+            if ok and otras.original and len(opcion.route.calls) == 1:
+                self._learn(otras.original, opcion.route.calls[0])
+            return
+        await self._ask_choice(
+            Duda(marks.phrase, otras.opciones, self._clock()), marks, from_voice=from_voice
+        )
 
     async def _ask_rest(self, text: str, marks: _Marks, *, from_voice: bool) -> None:
         """«Abre la carpeta de…»: en vez de «No encuentro de.», «¿Qué carpeta?», y se escucha

@@ -114,12 +114,11 @@ class SoundMatch:
     exact: bool  # suena exactamente igual
 
 
-def best_by_sound(heard: str, candidates: Iterable[tuple[str, str]]) -> SoundMatch | None:
-    """El nombre que mejor suena como `heard`, entre (nombre, alias). None si ninguno se parece
-    lo bastante o si dos nombres distintos se parecen casi igual (mejor preguntar)."""
+def _ranked(heard: str, candidates: Iterable[tuple[str, str]]) -> list[SoundMatch]:
+    """Cada nombre con su mejor parecido por sonido a `heard`, de más a menos."""
     target = key(heard)
     if len(target) < 3:
-        return None
+        return []
     best: dict[str, SoundMatch] = {}
     for name, alias in candidates:
         for k in keys(alias):
@@ -128,11 +127,31 @@ def best_by_sound(heard: str, candidates: Iterable[tuple[str, str]]) -> SoundMat
             score = float(fuzz.ratio(target, k))
             if score > (best[name].score if name in best else -1.0):
                 best[name] = SoundMatch(name, alias, score, k == target)
-    ranked = sorted(best.values(), key=lambda m: m.score, reverse=True)
-    if not ranked or ranked[0].score < MIN_SCORE:
-        return None
-    # Dos que suenan casi igual: solo vale si el primero suena exacto y el otro no.
+    return sorted(best.values(), key=lambda m: m.score, reverse=True)
+
+
+def _is_tie(ranked: list[SoundMatch]) -> bool:
+    """Dos que suenan casi igual: solo vale el primero si suena exacto y el otro no."""
     close = len(ranked) > 1 and ranked[0].score - ranked[1].score < MARGIN
-    if close and (not ranked[0].exact or ranked[1].exact):
+    return close and (not ranked[0].exact or ranked[1].exact)
+
+
+def best_by_sound(heard: str, candidates: Iterable[tuple[str, str]]) -> SoundMatch | None:
+    """El nombre que mejor suena como `heard`, entre (nombre, alias). None si ninguno se parece
+    lo bastante o si dos nombres distintos se parecen casi igual (mejor preguntar)."""
+    ranked = _ranked(heard, candidates)
+    if not ranked or ranked[0].score < MIN_SCORE or _is_tie(ranked):
         return None
     return ranked[0]
+
+
+def tied_by_sound(
+    heard: str, candidates: Iterable[tuple[str, str]], *, limit: int = 3
+) -> list[SoundMatch]:
+    """Los nombres que suenan casi igual de bien (C4: «¿Steam o Teams?»), hasta `limit`.
+    Vacía si no hay empate (uno gana claro o ninguno se parece lo bastante)."""
+    ranked = _ranked(heard, candidates)
+    if not ranked or ranked[0].score < MIN_SCORE or not _is_tie(ranked):
+        return []
+    top = ranked[0].score
+    return [m for m in ranked if m.score >= MIN_SCORE and top - m.score < MARGIN][:limit]

@@ -6,6 +6,7 @@ Todos los cambios relevantes de Nyx. Formato basado en [Keep a Changelog](https:
 
 ### Añadido
 
+- Gestor de dudas (plan «Cerebro 2», C4, apagado hasta medirlo: Ajustes → Respuestas → «Preguntar antes de elegir»): si lo que dices se parece casi igual a dos o tres apps o juegos («abre calendar» → Calendario o Calendar Pro), Nyx pregunta «¿Calendario o Calendar Pro?» con un botón por opción y «Ninguna», en vez de dejárselo al cerebro. Entiende respuestas cortas sin decir «Nyx» («la segunda», «la última», «la de Calendario», «ninguna»); lo que no es una respuesta sigue como una petición nueva. Justo después, «no, el otro» deshace lo hecho si se puede y hace la otra opción (con tres, vuelve a preguntar por las dos que quedan). Lo elegido se aprende como atajo, y «no, el otro» lo olvida.
 - «Cierra todo» y «cierra todas las aplicaciones»: Nyx pregunta enumerando lo que va a cerrar («Cerrar Opera, Spotify y Discord. ¿Confirmas?»), cierra cada app como si pulsaras la X (las que tienen cambios sin guardar preguntan) y no toca Nyx, el Explorador ni los juegos. «Deshazlo» las vuelve a abrir.
 - «Cierra el Opera y el Spotify» cierra las dos (antes buscaba una app llamada «opera y el spotify»).
 - Nyx entiende los nombres por cómo suenan: «espotifai», «fortnait», «balorant», «o be ese» u «opera ge equis» abren Spotify, Fortnite, VALORANT, OBS u Opera GX. Si algo suena casi igual pero no seguro, pregunta «¿Querías decir Epic Games?» y con un «sí» lo abre, en vez de decir «No encuentro…».

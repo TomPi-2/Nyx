@@ -34,6 +34,9 @@ class Miss:
     # «¿Abrir Epic Games?» y con un «sí» se hace (paso 2 de Cerebro 2).
     offer: Route | None = None
     offer_name: str = ""
+    # Dos o tres nombres casi igual de parecidos («stim» → Steam o Teams): con el gestor de
+    # dudas (C4) se pregunta «¿Steam o Teams?» en vez de dejárselo al LLM. (nombre, ruta).
+    choices: tuple[tuple[str, Route], ...] = ()
 
 
 _TENS = {"sesenta": 60, "setenta": 70, "ochenta": 80, "noventa": 90, "cien": 100}

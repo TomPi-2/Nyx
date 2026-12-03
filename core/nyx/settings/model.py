@@ -101,6 +101,9 @@ ResponseTone = Literal["cercano", "neutro", "divertido"]
 class ResponseSettings(_Section):
     # Peticiones escritas (Win+Alt+N): False = solo burbuja; True = también en voz alta.
     speak_typed: bool = False
+    # Gestor de dudas (Cerebro 2, C4): si dos nombres se parecen casi igual, preguntar
+    # «¿Steam o Teams?» en vez de dejárselo al LLM. Apagado hasta medirlo con la batería.
+    ask_when_unsure: bool = False
     # Personalidad al responder (6.15): cambia un párrafo del prompt de sistema al arrancar.
     tone: ResponseTone = "cercano"
 

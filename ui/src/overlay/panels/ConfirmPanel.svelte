@@ -7,6 +7,12 @@
   import { glassPoke, glassShape } from "$lib/glass";
   import { PANEL_MAX_WIDTH, PANEL_RADIUS } from "./layout";
 
+  interface Choice {
+    id: string;
+    label: string;
+    primary?: boolean;
+  }
+
   interface Props {
     title: string;
     detail?: string | null;
@@ -16,6 +22,9 @@
     expiresMs?: number;
     onconfirm?: () => void;
     oncancel?: () => void;
+    /** Pregunta con opciones (gestor de dudas): un botón por opción, en el orden dado. */
+    choices?: Choice[] | null;
+    onchoose?: (id: string) => void;
   }
   let {
     title,
@@ -25,6 +34,8 @@
     expiresMs = 15000,
     onconfirm,
     oncancel,
+    choices = null,
+    onchoose,
   }: Props = $props();
 
   let left = $state(0);
@@ -45,10 +56,20 @@
 >
   <span class="title">{title}</span>
   {#if detail}<span class="detail">{detail}</span>{/if}
-  <div class="actions">
-    <button class="pill" onclick={() => oncancel?.()}>{cancelLabel}</button>
-    <button class="pill primary" onclick={() => onconfirm?.()}>{confirmLabel}</button>
-  </div>
+  {#if choices}
+    <div class="actions choices">
+      {#each choices as choice (choice.id)}
+        <button class="pill" class:primary={choice.primary} onclick={() => onchoose?.(choice.id)}>
+          {choice.label}
+        </button>
+      {/each}
+    </div>
+  {:else}
+    <div class="actions">
+      <button class="pill" onclick={() => oncancel?.()}>{cancelLabel}</button>
+      <button class="pill primary" onclick={() => onconfirm?.()}>{confirmLabel}</button>
+    </div>
+  {/if}
   <span class="expires">
     {left > 0 ? `Se cancela sola en ${left} s` : "Cancelada"}
   </span>
@@ -80,6 +101,10 @@
     display: flex;
     gap: 8px;
     margin-top: 12px;
+  }
+
+  .choices {
+    flex-wrap: wrap;
   }
 
   .pill {
