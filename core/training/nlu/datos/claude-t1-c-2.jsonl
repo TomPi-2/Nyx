@@ -1,0 +1,286 @@
+{"texto": "apunta una nota llamada compra con leche, huevos y pan", "intencion": "save_note", "datos": {"title": "compra", "text": "leche, huevos y pan"}, "fuente": "claude-t1"}
+{"texto": "guarda una nota que se llame ideas: hacer un canal de Twitch", "intencion": "save_note", "datos": {"title": "ideas", "text": "hacer un canal de Twitch"}, "fuente": "claude-t1"}
+{"texto": "oye, crea una nota titulada reunión que ponga llamar al cliente el jueves", "intencion": "save_note", "datos": {"title": "reunión", "text": "llamar al cliente el jueves"}, "fuente": "claude-t1"}
+{"texto": "nota nueva, título trucos, texto el lanzamiento de Valorant va mejor con la pistola", "intencion": "save_note", "datos": {"title": "trucos", "text": "el lanzamiento de Valorant va mejor con la pistola"}, "fuente": "claude-t1"}
+{"texto": "guárdame en una nota que se llame regalos: comprar libro para mamá", "intencion": "save_note", "datos": {"title": "regalos", "text": "comprar libro para mamá"}, "fuente": "claude-t1"}
+{"texto": "apunta en una nota que se llame wifi que la clave está en el router", "intencion": "save_note", "datos": {"title": "wifi", "text": "la clave está en el router"}, "fuente": "claude-t1"}
+{"texto": "haz una nota con título pelis y texto ver Interstellar y Dune", "intencion": "save_note", "datos": {"title": "pelis", "text": "Interstellar y Dune"}, "fuente": "claude-t1"}
+{"texto": "a ver, nota llamada gimnasio: entrenar piernas el lunes", "intencion": "save_note", "datos": {"title": "gimnasio", "text": "entrenar piernas el lunes"}, "fuente": "claude-t1"}
+{"texto": "guarda una nota titulada viaje que diga reservar hotel en Sevilla", "intencion": "save_note", "datos": {"title": "viaje", "text": "reservar hotel en Sevilla"}, "fuente": "claude-t1"}
+{"texto": "anota en una nota que se llame recetas: tortilla con cebolla", "intencion": "save_note", "datos": {"title": "recetas", "text": "tortilla con cebolla"}, "fuente": "claude-t1"}
+{"texto": "porfa, nota con título cumpleaños y texto el de Lucía es el doce", "intencion": "save_note", "datos": {"title": "cumpleaños", "text": "el de Lucía es el doce"}, "fuente": "claude-t1"}
+{"texto": "crea una nota llamada clase con el texto estudiar el tema tres", "intencion": "save_note", "datos": {"title": "clase", "text": "estudiar el tema tres"}, "fuente": "claude-t1"}
+{"texto": "guárdame una nota, título pendientes, que ponga pagar el recibo de la luz", "intencion": "save_note", "datos": {"title": "pendientes", "text": "pagar el recibo de la luz"}, "fuente": "claude-t1"}
+{"texto": "oye, apunta en notas con el título coche: llevarlo a la revisión", "intencion": "save_note", "datos": {"title": "coche", "text": "llevarlo a la revisión"}, "fuente": "claude-t1"}
+{"texto": "nota nueva llamada build, texto subir el crítico en el lol", "intencion": "save_note", "datos": {"title": "build", "text": "subir el crítico en el lol"}, "fuente": "claude-t1"}
+{"texto": "guarda una nota que se llame dudas con el texto preguntar a Marta por el trabajo", "intencion": "save_note", "datos": {"title": "dudas", "text": "preguntar a Marta por el trabajo"}, "fuente": "claude-t1"}
+{"texto": "venga, haz una nota de título música y que ponga descubrir el disco nuevo de Rosalía", "intencion": "save_note", "datos": {"title": "música", "text": "descubrir el disco nuevo de Rosalía"}, "fuente": "claude-t1"}
+{"texto": "apunta una nota titulada contraseñas del wifi de casa con el texto pedirla a mi hermano", "intencion": "save_note", "datos": {"title": "contraseñas del wifi de casa", "text": "pedirla a mi hermano"}, "fuente": "claude-t1"}
+{"texto": "crea la nota lista de juegos con el texto probar Hollow Knight", "intencion": "save_note", "datos": {"title": "lista de juegos", "text": "probar Hollow Knight"}, "fuente": "claude-t1"}
+{"texto": "¿me guardas una nota llamada examen que diga repasar los verbos irregulares?", "intencion": "save_note", "datos": {"title": "examen", "text": "repasar los verbos irregulares"}, "fuente": "claude-t1"}
+{"texto": "captura esta ventana, porfa", "intencion": "screenshot", "datos": {"target": "window"}, "fuente": "claude-t1"}
+{"texto": "oye, captura todos los monitores", "intencion": "screenshot", "datos": {"target": "all"}, "fuente": "claude-t1"}
+{"texto": "hazme una captura del monitor principal", "intencion": "screenshot", "datos": {"target": "primary"}, "fuente": "claude-t1"}
+{"texto": "una captura de la pantalla actual", "intencion": "screenshot", "datos": {"target": "current"}, "fuente": "claude-t1"}
+{"texto": "saca una foto de la pantalla", "intencion": "screenshot", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, captura solo la ventana de ahora", "intencion": "screenshot", "datos": {"target": "window"}, "fuente": "claude-t1"}
+{"texto": "pantallazo de todas las pantallas", "intencion": "screenshot", "datos": {"target": "all"}, "fuente": "claude-t1"}
+{"texto": "haz un pantallazo", "intencion": "screenshot", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, captura el monitor principal", "intencion": "screenshot", "datos": {"target": "primary"}, "fuente": "claude-t1"}
+{"texto": "¿me haces una captura de esta ventana?", "intencion": "screenshot", "datos": {"target": "window"}, "fuente": "claude-t1"}
+{"texto": "guarda una captura de lo que veo", "intencion": "screenshot", "datos": {}, "fuente": "claude-t1"}
+{"texto": "captura la pantalla donde estoy", "intencion": "screenshot", "datos": {"target": "current"}, "fuente": "claude-t1"}
+{"texto": "tira una captura de los dos monitores", "intencion": "screenshot", "datos": {"target": "all"}, "fuente": "claude-t1"}
+{"texto": "oye, hazme un screenshot", "intencion": "screenshot", "datos": {}, "fuente": "claude-t1"}
+{"texto": "que quiero guardar este momento del juego, haz una captura", "intencion": "screenshot", "datos": {}, "fuente": "claude-t1"}
+{"texto": "captura de pantalla completa", "intencion": "screenshot", "datos": {}, "fuente": "claude-t1"}
+{"texto": "porfa, captura solo esta ventana", "intencion": "screenshot", "datos": {"target": "window"}, "fuente": "claude-t1"}
+{"texto": "captúrame el monitor de la derecha", "intencion": "screenshot", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, dale a control c", "intencion": "send_hotkey", "datos": {"keys": "ctrl+c"}, "fuente": "claude-t1"}
+{"texto": "pulsa control v", "intencion": "send_hotkey", "datos": {"keys": "ctrl+v"}, "fuente": "claude-t1"}
+{"texto": "dale a control z para deshacer", "intencion": "send_hotkey", "datos": {"keys": "ctrl+z"}, "fuente": "claude-t1"}
+{"texto": "pulsa alt f4 en el Bloc de notas", "intencion": "send_hotkey", "datos": {"keys": "alt+f4", "app": "Bloc de notas"}, "fuente": "claude-t1"}
+{"texto": "aprieta control shift escape", "intencion": "send_hotkey", "datos": {"keys": "ctrl+shift+esc"}, "fuente": "claude-t1"}
+{"texto": "pulsa windows d", "intencion": "send_hotkey", "datos": {"keys": "win+d"}, "fuente": "claude-t1"}
+{"texto": "dale a control t en Chrome", "intencion": "send_hotkey", "datos": {"keys": "ctrl+t", "app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "pulsa control w, que cierre la pestaña", "intencion": "send_hotkey", "datos": {"keys": "ctrl+w"}, "fuente": "claude-t1"}
+{"texto": "pulsa f11", "intencion": "send_hotkey", "datos": {"keys": "f11"}, "fuente": "claude-t1"}
+{"texto": "a ver, pulsa control a", "intencion": "send_hotkey", "datos": {"keys": "ctrl+a"}, "fuente": "claude-t1"}
+{"texto": "dale a control f en Word", "intencion": "send_hotkey", "datos": {"keys": "ctrl+f", "app": "Word"}, "fuente": "claude-t1"}
+{"texto": "pulsa control shift t", "intencion": "send_hotkey", "datos": {"keys": "ctrl+shift+t"}, "fuente": "claude-t1"}
+{"texto": "dale a f5 en Chrome para recargar", "intencion": "send_hotkey", "datos": {"keys": "f5", "app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "pulsa control p", "intencion": "send_hotkey", "datos": {"keys": "ctrl+p"}, "fuente": "claude-t1"}
+{"texto": "venga, control n en el Excel", "intencion": "send_hotkey", "datos": {"keys": "ctrl+n", "app": "Excel"}, "fuente": "claude-t1"}
+{"texto": "pulsa alt tab", "intencion": "send_hotkey", "datos": {"keys": "alt+tab"}, "fuente": "claude-t1"}
+{"texto": "presiona control s en Visual Studio Code", "intencion": "send_hotkey", "datos": {"keys": "ctrl+s", "app": "Visual Studio Code"}, "fuente": "claude-t1"}
+{"texto": "aprieta escape", "intencion": "send_hotkey", "datos": {"keys": "esc"}, "fuente": "claude-t1"}
+{"texto": "dale control y, porfa", "intencion": "send_hotkey", "datos": {"keys": "ctrl+y"}, "fuente": "claude-t1"}
+{"texto": "alarma a las 7:30", "intencion": "set_alarm", "datos": {"time": "07:30"}, "fuente": "claude-t1"}
+{"texto": "ponme una alarma a las 6 y media", "intencion": "set_alarm", "datos": {"time": "06:30"}, "fuente": "claude-t1"}
+{"texto": "oye, despiértame mañana a las 8", "intencion": "set_alarm", "datos": {"time": "08:00", "day": "tomorrow"}, "fuente": "claude-t1"}
+{"texto": "pon una alarma a las 7 de la tarde", "intencion": "set_alarm", "datos": {"time": "19:00"}, "fuente": "claude-t1"}
+{"texto": "alarma para hoy a las 22:15", "intencion": "set_alarm", "datos": {"time": "22:15", "day": "today"}, "fuente": "claude-t1"}
+{"texto": "ponme una alarma todos los días a las 9", "intencion": "set_alarm", "datos": {"time": "09:00", "repeat": "daily"}, "fuente": "claude-t1"}
+{"texto": "alarma de lunes a viernes a las 7 menos cuarto", "intencion": "set_alarm", "datos": {"time": "06:45", "repeat": "weekdays"}, "fuente": "claude-t1"}
+{"texto": "despiértame los fines de semana a las 10", "intencion": "set_alarm", "datos": {"time": "10:00", "repeat": "weekends"}, "fuente": "claude-t1"}
+{"texto": "a las 15:30 recuérdame ir al médico", "intencion": "set_alarm", "datos": {"time": "15:30", "label": "ir al médico"}, "fuente": "claude-t1"}
+{"texto": "mañana a las 11 pon una alarma que diga llamar a Marta", "intencion": "set_alarm", "datos": {"time": "11:00", "day": "tomorrow", "label": "llamar a Marta"}, "fuente": "claude-t1"}
+{"texto": "venga, alarma a las 12 y cuarto", "intencion": "set_alarm", "datos": {"time": "12:15"}, "fuente": "claude-t1"}
+{"texto": "ponme la alarma a las 5 y diez de la mañana", "intencion": "set_alarm", "datos": {"time": "05:10"}, "fuente": "claude-t1"}
+{"texto": "¿me pones una alarma a las 8 y media de la noche?", "intencion": "set_alarm", "datos": {"time": "20:30"}, "fuente": "claude-t1"}
+{"texto": "avísame hoy a las 18:00 de sacar la basura", "intencion": "set_alarm", "datos": {"time": "18:00", "day": "today", "label": "sacar la basura"}, "fuente": "claude-t1"}
+{"texto": "pon alarma mañana a las 6 para ir al gimnasio", "intencion": "set_alarm", "datos": {"time": "06:00", "day": "tomorrow", "label": "ir al gimnasio"}, "fuente": "claude-t1"}
+{"texto": "oye, que suene una alarma a las 14:45", "intencion": "set_alarm", "datos": {"time": "14:45"}, "fuente": "claude-t1"}
+{"texto": "alarma diaria a las 7 para tomar la pastilla", "intencion": "set_alarm", "datos": {"time": "07:00", "repeat": "daily", "label": "tomar la pastilla"}, "fuente": "claude-t1"}
+{"texto": "despiértame a las 9 menos veinte", "intencion": "set_alarm", "datos": {"time": "08:40"}, "fuente": "claude-t1"}
+{"texto": "ponme una alarma a las 23:00, que me acuesto", "intencion": "set_alarm", "datos": {"time": "23:00"}, "fuente": "claude-t1"}
+{"texto": "alarma de entre semana a las 8", "intencion": "set_alarm", "datos": {"time": "08:00", "repeat": "weekdays"}, "fuente": "claude-t1"}
+{"texto": "sube el brillo un 20", "intencion": "set_brightness", "datos": {"change": 20}, "fuente": "claude-t1"}
+{"texto": "oye, ponme el brillo al máximo, al 100", "intencion": "set_brightness", "datos": {"level": 100}, "fuente": "claude-t1"}
+{"texto": "baja el brillo un 10, que me ciega", "intencion": "set_brightness", "datos": {"change": -10}, "fuente": "claude-t1"}
+{"texto": "brillo al 30, porfa", "intencion": "set_brightness", "datos": {"level": 30}, "fuente": "claude-t1"}
+{"texto": "súbeme un poco el brillo", "intencion": "set_brightness", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pon el brillo al 80 por ciento", "intencion": "set_brightness", "datos": {"level": 80}, "fuente": "claude-t1"}
+{"texto": "se ve muy oscuro, sube el brillo", "intencion": "set_brightness", "datos": {}, "fuente": "claude-t1"}
+{"texto": "baja el brillo al 15", "intencion": "set_brightness", "datos": {"level": 15}, "fuente": "claude-t1"}
+{"texto": "quita 30 de brillo", "intencion": "set_brightness", "datos": {"change": -30}, "fuente": "claude-t1"}
+{"texto": "¿me pones el brillo al 60?", "intencion": "set_brightness", "datos": {"level": 60}, "fuente": "claude-t1"}
+{"texto": "más brillo, venga", "intencion": "set_brightness", "datos": {}, "fuente": "claude-t1"}
+{"texto": "que me molesta la luz, baja el brillo al 25", "intencion": "set_brightness", "datos": {"level": 25}, "fuente": "claude-t1"}
+{"texto": "ponlo todo al mínimo de brillo, al 0", "intencion": "set_brightness", "datos": {"level": 0}, "fuente": "claude-t1"}
+{"texto": "sube el brillo 15 puntos", "intencion": "set_brightness", "datos": {"change": 15}, "fuente": "claude-t1"}
+{"texto": "oye, baja un poco el brillo de la pantalla", "intencion": "set_brightness", "datos": {}, "fuente": "claude-t1"}
+{"texto": "brillo a 70", "intencion": "set_brightness", "datos": {"level": 70}, "fuente": "claude-t1"}
+{"texto": "súbelo al 90, el brillo", "intencion": "set_brightness", "datos": {"level": 90}, "fuente": "claude-t1"}
+{"texto": "menos brillo, porfa", "intencion": "set_brightness", "datos": {}, "fuente": "claude-t1"}
+{"texto": "recuérdame en 10 min apagar el horno", "intencion": "set_timer", "datos": {"minutes": 10, "label": "apagar el horno"}, "fuente": "claude-t1"}
+{"texto": "temporizador de 5 minutos", "intencion": "set_timer", "datos": {"minutes": 5}, "fuente": "claude-t1"}
+{"texto": "oye, ponme un temporizador de 30 segundos", "intencion": "set_timer", "datos": {"seconds": 30}, "fuente": "claude-t1"}
+{"texto": "temporizador de una hora", "intencion": "set_timer", "datos": {"hours": 1}, "fuente": "claude-t1"}
+{"texto": "pon un temporizador de hora y media", "intencion": "set_timer", "datos": {"hours": 1, "minutes": 30}, "fuente": "claude-t1"}
+{"texto": "avísame en 45 minutos de que salga a por el pan", "intencion": "set_timer", "datos": {"minutes": 45, "label": "salga a por el pan"}, "fuente": "claude-t1"}
+{"texto": "ponme un cronómetro de cuenta atrás de 2 minutos", "intencion": "set_timer", "datos": {"minutes": 2}, "fuente": "claude-t1"}
+{"texto": "temporizador de 1 minuto y 30 segundos", "intencion": "set_timer", "datos": {"minutes": 1, "seconds": 30}, "fuente": "claude-t1"}
+{"texto": "dentro de 20 minutos recuérdame mirar la lavadora", "intencion": "set_timer", "datos": {"minutes": 20, "label": "mirar la lavadora"}, "fuente": "claude-t1"}
+{"texto": "a ver, un temporizador de 15 minutos para la pizza", "intencion": "set_timer", "datos": {"minutes": 15, "label": "la pizza"}, "fuente": "claude-t1"}
+{"texto": "avísame en 2 horas", "intencion": "set_timer", "datos": {"hours": 2}, "fuente": "claude-t1"}
+{"texto": "ponme 3 minutos para los huevos", "intencion": "set_timer", "datos": {"minutes": 3, "label": "los huevos"}, "fuente": "claude-t1"}
+{"texto": "temporizador de 90 segundos", "intencion": "set_timer", "datos": {"seconds": 90}, "fuente": "claude-t1"}
+{"texto": "venga, en 25 minutos dime que descanse un poco", "intencion": "set_timer", "datos": {"minutes": 25, "label": "descanse un poco"}, "fuente": "claude-t1"}
+{"texto": "pon un temporizador de 8 minutos, porfa", "intencion": "set_timer", "datos": {"minutes": 8}, "fuente": "claude-t1"}
+{"texto": "recuérdame dentro de una hora llamar a mi madre", "intencion": "set_timer", "datos": {"hours": 1, "label": "llamar a mi madre"}, "fuente": "claude-t1"}
+{"texto": "¿me pones un temporizador de 40 minutos?", "intencion": "set_timer", "datos": {"minutes": 40}, "fuente": "claude-t1"}
+{"texto": "en 1 hora y 15 minutos avísame del partido", "intencion": "set_timer", "datos": {"hours": 1, "minutes": 15, "label": "del partido"}, "fuente": "claude-t1"}
+{"texto": "temporizador de 10 segundos", "intencion": "set_timer", "datos": {"seconds": 10}, "fuente": "claude-t1"}
+{"texto": "dentro de 12 minutos que me avises de la colada", "intencion": "set_timer", "datos": {"minutes": 12, "label": "la colada"}, "fuente": "claude-t1"}
+{"texto": "pon el volumen al 40", "intencion": "set_volume", "datos": {"level": 40}, "fuente": "claude-t1"}
+{"texto": "silencia el ordenador", "intencion": "set_volume", "datos": {"mute": true}, "fuente": "claude-t1"}
+{"texto": "baja el volumen, que no me oigo", "intencion": "set_volume", "datos": {}, "fuente": "claude-t1"}
+{"texto": "sube el volumen un 10", "intencion": "set_volume", "datos": {"change": 10}, "fuente": "claude-t1"}
+{"texto": "baja el volumen 20 puntos", "intencion": "set_volume", "datos": {"change": -20}, "fuente": "claude-t1"}
+{"texto": "mutea el sonido", "intencion": "set_volume", "datos": {"mute": true}, "fuente": "claude-t1"}
+{"texto": "pon Spotify al 25", "intencion": "set_volume", "datos": {"level": 25, "app": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "baja el volumen de Discord", "intencion": "set_volume", "datos": {"app": "Discord"}, "fuente": "claude-t1"}
+{"texto": "silencia Chrome", "intencion": "set_volume", "datos": {"mute": true, "app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "volumen al 70, porfa", "intencion": "set_volume", "datos": {"level": 70}, "fuente": "claude-t1"}
+{"texto": "no oigo nada, sube el volumen al 80", "intencion": "set_volume", "datos": {"level": 80}, "fuente": "claude-t1"}
+{"texto": "ponlo todo al máximo, el volumen al 100", "intencion": "set_volume", "datos": {"level": 100}, "fuente": "claude-t1"}
+{"texto": "a ver, más bajito el sonido", "intencion": "set_volume", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quítame el sonido un momento", "intencion": "set_volume", "datos": {"mute": true}, "fuente": "claude-t1"}
+{"texto": "súbele un poco el volumen al Rocket League", "intencion": "set_volume", "datos": {"app": "Rocket League"}, "fuente": "claude-t1"}
+{"texto": "¿me pones el volumen al 15?", "intencion": "set_volume", "datos": {"level": 15}, "fuente": "claude-t1"}
+{"texto": "venga, activa el sonido otra vez", "intencion": "set_volume", "datos": {"mute": false}, "fuente": "claude-t1"}
+{"texto": "baja el volumen del Minecraft al 30", "intencion": "set_volume", "datos": {"level": 30, "app": "Minecraft"}, "fuente": "claude-t1"}
+{"texto": "oye, ponme el cronómetro en marcha", "intencion": "stopwatch.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "arranca el cronómetro", "intencion": "stopwatch.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "inicia un cronómetro, porfa", "intencion": "stopwatch.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dale al cronómetro", "intencion": "stopwatch.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "empieza a contar el tiempo", "intencion": "stopwatch.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pon un cronómetro que voy a empezar la partida", "intencion": "stopwatch.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, cronómetro en marcha", "intencion": "stopwatch.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "activa el cronómetro", "intencion": "stopwatch.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, ya, cuenta el tiempo", "intencion": "stopwatch.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿me pones un cronómetro?", "intencion": "stopwatch.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "empieza el cronómetro ahora mismo", "intencion": "stopwatch.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "lanza un cronómetro nuevo", "intencion": "stopwatch.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cronometra lo que tardo", "intencion": "stopwatch.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "inicia el crono", "intencion": "stopwatch.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ponme el crono ya", "intencion": "stopwatch.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "que empiece el cronómetro, voy a hacer ejercicio", "intencion": "stopwatch.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "arráncame el cronómetro, anda", "intencion": "stopwatch.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cronómetro, ahora", "intencion": "stopwatch.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, empieza a cronometrar", "intencion": "stopwatch.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, detén el cronómetro", "intencion": "stopwatch.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "para el crono, porfa", "intencion": "stopwatch.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ya, cronómetro parado", "intencion": "stopwatch.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "termina el cronómetro", "intencion": "stopwatch.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "stop al cronómetro", "intencion": "stopwatch.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, páralo, el cronómetro", "intencion": "stopwatch.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "detén el crono, que he acabado", "intencion": "stopwatch.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "apaga el cronómetro", "intencion": "stopwatch.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, para ya el cronómetro", "intencion": "stopwatch.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra el cronómetro y dime cuánto ha salido", "intencion": "stopwatch.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes parar el cronómetro?", "intencion": "stopwatch.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ya está, para el tiempo", "intencion": "stopwatch.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "frena el crono", "intencion": "stopwatch.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, termina de cronometrar", "intencion": "stopwatch.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "corta el cronómetro", "intencion": "stopwatch.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ya llegué, para el cronómetro", "intencion": "stopwatch.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "para el crono ahora", "intencion": "stopwatch.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "deja de contar el tiempo", "intencion": "stopwatch.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "detén el cronómetro, venga", "intencion": "stopwatch.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, ¿cuánto lleva?", "intencion": "stopwatch.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dime cuánto tiempo lleva el crono", "intencion": "stopwatch.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué marca el cronómetro?", "intencion": "stopwatch.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, ¿cuánto llevo?", "intencion": "stopwatch.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿cuánto tiempo ha pasado en el cronómetro?", "intencion": "stopwatch.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿cómo va el cronómetro?", "intencion": "stopwatch.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dime cuánto va el crono, porfa", "intencion": "stopwatch.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿cuánto lleva ya el cronómetro?", "intencion": "stopwatch.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué tiempo lleva el crono?", "intencion": "stopwatch.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "mira el cronómetro, ¿cuánto lleva?", "intencion": "stopwatch.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿cuánto tiempo llevo ya?", "intencion": "stopwatch.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dime cómo va el tiempo del cronómetro", "intencion": "stopwatch.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, ¿cuántos minutos lleva el crono?", "intencion": "stopwatch.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿me dices cuánto marca el cronómetro?", "intencion": "stopwatch.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿cuánto va ya?", "intencion": "stopwatch.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, ¿y el cronómetro cuánto lleva?", "intencion": "stopwatch.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿cuánto llevo de partida con el crono?", "intencion": "stopwatch.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dime el tiempo del cronómetro", "intencion": "stopwatch.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué lleva el crono?", "intencion": "stopwatch.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿cómo va el procesador?", "intencion": "system_info", "datos": {"what": "cpu"}, "fuente": "claude-t1"}
+{"texto": "¿cuánto espacio libre tengo en el disco?", "intencion": "system_info", "datos": {"what": "disk"}, "fuente": "claude-t1"}
+{"texto": "¿qué proceso gasta más?", "intencion": "system_info", "datos": {"what": "top"}, "fuente": "claude-t1"}
+{"texto": "dime cuál es mi IP local", "intencion": "system_info", "datos": {"what": "ip"}, "fuente": "claude-t1"}
+{"texto": "¿qué consume más CPU ahora mismo?", "intencion": "system_info", "datos": {"what": "top"}, "fuente": "claude-t1"}
+{"texto": "a ver, ¿cuánta memoria RAM llevo gastada?", "intencion": "system_info", "datos": {"what": "ram"}, "fuente": "claude-t1"}
+{"texto": "¿cuánto porcentaje de batería hay?", "intencion": "system_info", "datos": {"what": "battery"}, "fuente": "claude-t1"}
+{"texto": "¿cuánto uso de CPU tengo?", "intencion": "system_info", "datos": {"what": "cpu"}, "fuente": "claude-t1"}
+{"texto": "¿me queda mucho espacio en el disco duro?", "intencion": "system_info", "datos": {"what": "disk"}, "fuente": "claude-t1"}
+{"texto": "oye, ¿qué es lo que más está comiendo del PC?", "intencion": "system_info", "datos": {"what": "top"}, "fuente": "claude-t1"}
+{"texto": "¿qué IP tiene mi ordenador en la red?", "intencion": "system_info", "datos": {"what": "ip"}, "fuente": "claude-t1"}
+{"texto": "el PC va lento, ¿cuánta RAM tengo libre?", "intencion": "system_info", "datos": {"what": "ram"}, "fuente": "claude-t1"}
+{"texto": "¿cuánto aguanta aún la batería?", "intencion": "system_info", "datos": {"what": "battery"}, "fuente": "claude-t1"}
+{"texto": "venga, dime el uso del procesador", "intencion": "system_info", "datos": {"what": "cpu"}, "fuente": "claude-t1"}
+{"texto": "¿cuántos gigas libres me quedan en el disco?", "intencion": "system_info", "datos": {"what": "disk"}, "fuente": "claude-t1"}
+{"texto": "¿qué programa me está comiendo la CPU?", "intencion": "system_info", "datos": {"what": "top"}, "fuente": "claude-t1"}
+{"texto": "dime mi dirección IP", "intencion": "system_info", "datos": {"what": "ip"}, "fuente": "claude-t1"}
+{"texto": "¿cómo está la memoria?", "intencion": "system_info", "datos": {"what": "ram"}, "fuente": "claude-t1"}
+{"texto": "oye, bloquea el ordenador", "intencion": "system_power.lock", "datos": {}, "fuente": "claude-t1"}
+{"texto": "bloquéame la sesión", "intencion": "system_power.lock", "datos": {}, "fuente": "claude-t1"}
+{"texto": "bloquea la pantalla, que me voy un momento", "intencion": "system_power.lock", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pon el bloqueo de Windows", "intencion": "system_power.lock", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes bloquear el equipo?", "intencion": "system_power.lock", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, bloquea la sesión de Windows", "intencion": "system_power.lock", "datos": {}, "fuente": "claude-t1"}
+{"texto": "que se bloquee el PC, porfa", "intencion": "system_power.lock", "datos": {}, "fuente": "claude-t1"}
+{"texto": "bloquea esto, voy a por un café", "intencion": "system_power.lock", "datos": {}, "fuente": "claude-t1"}
+{"texto": "bloquéalo", "intencion": "system_power.lock", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, bloquea el ordenador", "intencion": "system_power.lock", "datos": {}, "fuente": "claude-t1"}
+{"texto": "echa el cerrojo al PC", "intencion": "system_power.lock", "datos": {}, "fuente": "claude-t1"}
+{"texto": "bloquea el escritorio", "intencion": "system_power.lock", "datos": {}, "fuente": "claude-t1"}
+{"texto": "bloquea la sesión, que viene mi hermano", "intencion": "system_power.lock", "datos": {}, "fuente": "claude-t1"}
+{"texto": "bloquéame el equipo ya", "intencion": "system_power.lock", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, pon la pantalla de bloqueo", "intencion": "system_power.lock", "datos": {}, "fuente": "claude-t1"}
+{"texto": "bloquea Windows", "intencion": "system_power.lock", "datos": {}, "fuente": "claude-t1"}
+{"texto": "porfa, bloquea el PC un rato", "intencion": "system_power.lock", "datos": {}, "fuente": "claude-t1"}
+{"texto": "asegura el ordenador, bloquéalo", "intencion": "system_power.lock", "datos": {}, "fuente": "claude-t1"}
+{"texto": "bloquea el equipo que me voy a comer", "intencion": "system_power.lock", "datos": {}, "fuente": "claude-t1"}
+{"texto": "suspende el PC", "intencion": "system_power.sleep", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, pon el ordenador en suspensión", "intencion": "system_power.sleep", "datos": {}, "fuente": "claude-t1"}
+{"texto": "duerme el PC", "intencion": "system_power.sleep", "datos": {}, "fuente": "claude-t1"}
+{"texto": "suspende el equipo, porfa", "intencion": "system_power.sleep", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pasa el ordenador a modo suspensión", "intencion": "system_power.sleep", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, suspende el ordenador", "intencion": "system_power.sleep", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pon el PC a dormir", "intencion": "system_power.sleep", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes suspender el equipo?", "intencion": "system_power.sleep", "datos": {}, "fuente": "claude-t1"}
+{"texto": "mete el ordenador en reposo", "intencion": "system_power.sleep", "datos": {}, "fuente": "claude-t1"}
+{"texto": "suspensión, ya", "intencion": "system_power.sleep", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, suspende esto que me voy", "intencion": "system_power.sleep", "datos": {}, "fuente": "claude-t1"}
+{"texto": "duérmete, PC", "intencion": "system_power.sleep", "datos": {}, "fuente": "claude-t1"}
+{"texto": "suspende Windows", "intencion": "system_power.sleep", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pon el equipo en suspensión, que ya acabé", "intencion": "system_power.sleep", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, suspéndeme el ordenador", "intencion": "system_power.sleep", "datos": {}, "fuente": "claude-t1"}
+{"texto": "manda el PC a dormir", "intencion": "system_power.sleep", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ponlo en modo reposo, el ordenador", "intencion": "system_power.sleep", "datos": {}, "fuente": "claude-t1"}
+{"texto": "suspende el portátil", "intencion": "system_power.sleep", "datos": {}, "fuente": "claude-t1"}
+{"texto": "porfa, pon el PC en suspensión", "intencion": "system_power.sleep", "datos": {}, "fuente": "claude-t1"}
+{"texto": "deja el ordenador suspendido", "intencion": "system_power.sleep", "datos": {}, "fuente": "claude-t1"}
+{"texto": "reinicia el PC", "intencion": "system_power.restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, reinicia el ordenador", "intencion": "system_power.restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "reinicia el equipo, porfa", "intencion": "system_power.restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "reinicia Windows", "intencion": "system_power.restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, reinicia el ordenador que se ha quedado colgado", "intencion": "system_power.restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes reiniciar el PC?", "intencion": "system_power.restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "reinicia el portátil", "intencion": "system_power.restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "reinicia el sistema", "intencion": "system_power.restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, reinicia el ordenador, que hay una actualización", "intencion": "system_power.restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "reiníciame el PC", "intencion": "system_power.restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "necesito reiniciar el ordenador, hazlo tú", "intencion": "system_power.restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "que se reinicie el equipo", "intencion": "system_power.restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "reinicia el ordenador ya", "intencion": "system_power.restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, reinicia la máquina", "intencion": "system_power.restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "reinicia el PC entero, no solo tú", "intencion": "system_power.restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "haz un reinicio del ordenador", "intencion": "system_power.restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "reinicia Windows, porfa, que va fatal", "intencion": "system_power.restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "vuelve a arrancar el equipo", "intencion": "system_power.restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "reinicia el PC y ya", "intencion": "system_power.restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "porfa, reinicia el ordenador", "intencion": "system_power.restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "apaga el PC", "intencion": "system_power.shutdown", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, apaga el equipo", "intencion": "system_power.shutdown", "datos": {}, "fuente": "claude-t1"}
+{"texto": "apaga Windows, porfa", "intencion": "system_power.shutdown", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, apaga el ordenador que me voy a dormir", "intencion": "system_power.shutdown", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes apagar el PC?", "intencion": "system_power.shutdown", "datos": {}, "fuente": "claude-t1"}
+{"texto": "apágalo todo, el ordenador", "intencion": "system_power.shutdown", "datos": {}, "fuente": "claude-t1"}
+{"texto": "apaga el portátil", "intencion": "system_power.shutdown", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, apaga el equipo ya", "intencion": "system_power.shutdown", "datos": {}, "fuente": "claude-t1"}
+{"texto": "apaga la máquina", "intencion": "system_power.shutdown", "datos": {}, "fuente": "claude-t1"}
+{"texto": "apágame el ordenador", "intencion": "system_power.shutdown", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ya he acabado por hoy, apaga el PC", "intencion": "system_power.shutdown", "datos": {}, "fuente": "claude-t1"}
+{"texto": "apaga el sistema, porfa", "intencion": "system_power.shutdown", "datos": {}, "fuente": "claude-t1"}
+{"texto": "que se apague el ordenador", "intencion": "system_power.shutdown", "datos": {}, "fuente": "claude-t1"}
+{"texto": "apaga el ordenador del todo", "intencion": "system_power.shutdown", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, apaga el PC ya, que es tarde", "intencion": "system_power.shutdown", "datos": {}, "fuente": "claude-t1"}
+{"texto": "apaga el equipo entero", "intencion": "system_power.shutdown", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra Windows y apaga", "intencion": "system_power.shutdown", "datos": {}, "fuente": "claude-t1"}
+{"texto": "apaga el ordenador, anda", "intencion": "system_power.shutdown", "datos": {}, "fuente": "claude-t1"}
+{"texto": "apaga todo el PC, venga", "intencion": "system_power.shutdown", "datos": {}, "fuente": "claude-t1"}

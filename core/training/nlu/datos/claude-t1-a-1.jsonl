@@ -1,0 +1,357 @@
+{"texto": "coge la llamada del Discord", "intencion": "app_action.answer_call", "datos": {"app": "Discord"}, "fuente": "claude-t1"}
+{"texto": "oye, contesta la llamada", "intencion": "app_action.answer_call", "datos": {}, "fuente": "claude-t1"}
+{"texto": "descuelga que me están llamando por Teams", "intencion": "app_action.answer_call", "datos": {"app": "Teams"}, "fuente": "claude-t1"}
+{"texto": "acepta la llamada porfa", "intencion": "app_action.answer_call", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿me coges la llamada de WhatsApp?", "intencion": "app_action.answer_call", "datos": {"app": "WhatsApp"}, "fuente": "claude-t1"}
+{"texto": "contesta ya, que están llamando", "intencion": "app_action.answer_call", "datos": {}, "fuente": "claude-t1"}
+{"texto": "responde a la videollamada de Zoom", "intencion": "app_action.answer_call", "datos": {"app": "Zoom"}, "fuente": "claude-t1"}
+{"texto": "venga, descuelga", "intencion": "app_action.answer_call", "datos": {}, "fuente": "claude-t1"}
+{"texto": "acepta la llamada entrante", "intencion": "app_action.answer_call", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, coge la llamada en Skype", "intencion": "app_action.answer_call", "datos": {"app": "Skype"}, "fuente": "claude-t1"}
+{"texto": "vuelve atrás", "intencion": "app_action.back", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, atrás en el Chrome", "intencion": "app_action.back", "datos": {"app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "ve a la página anterior", "intencion": "app_action.back", "datos": {}, "fuente": "claude-t1"}
+{"texto": "retrocede tres páginas", "intencion": "app_action.back", "datos": {"times": 3}, "fuente": "claude-t1"}
+{"texto": "dale a atrás dos veces", "intencion": "app_action.back", "datos": {"times": 2}, "fuente": "claude-t1"}
+{"texto": "vuélveme a la pantalla de antes en Edge", "intencion": "app_action.back", "datos": {"app": "Edge"}, "fuente": "claude-t1"}
+{"texto": "porfa, hacia atrás", "intencion": "app_action.back", "datos": {}, "fuente": "claude-t1"}
+{"texto": "atrás, atrás, que me he equivocado de enlace", "intencion": "app_action.back", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes volver a la página de antes?", "intencion": "app_action.back", "datos": {}, "fuente": "claude-t1"}
+{"texto": "retrocede en Firefox cuatro veces", "intencion": "app_action.back", "datos": {"app": "Firefox", "times": 4}, "fuente": "claude-t1"}
+{"texto": "guarda esta página en marcadores", "intencion": "app_action.bookmark", "datos": {}, "fuente": "claude-t1"}
+{"texto": "añade esto a favoritos", "intencion": "app_action.bookmark", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, marca esta web en el Chrome", "intencion": "app_action.bookmark", "datos": {"app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "ponme esta página en favoritos porfa", "intencion": "app_action.bookmark", "datos": {}, "fuente": "claude-t1"}
+{"texto": "guárdame esto como marcador", "intencion": "app_action.bookmark", "datos": {}, "fuente": "claude-t1"}
+{"texto": "añade la pestaña a marcadores en Brave", "intencion": "app_action.bookmark", "datos": {"app": "Brave"}, "fuente": "claude-t1"}
+{"texto": "quiero tener esta web a mano, guárdala en favoritos", "intencion": "app_action.bookmark", "datos": {}, "fuente": "claude-t1"}
+{"texto": "marca la página", "intencion": "app_action.bookmark", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿me guardas esta página en favoritos?", "intencion": "app_action.bookmark", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, favoritos para esta pestaña", "intencion": "app_action.bookmark", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra la pestaña", "intencion": "app_action.close_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, cierra esta pestaña del Firefox", "intencion": "app_action.close_tab", "datos": {"app": "Firefox"}, "fuente": "claude-t1"}
+{"texto": "cierra dos pestañas", "intencion": "app_action.close_tab", "datos": {"times": 2}, "fuente": "claude-t1"}
+{"texto": "quita esta pestaña porfa", "intencion": "app_action.close_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "fuera la pestaña", "intencion": "app_action.close_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ciérrame tres pestañas en Chrome", "intencion": "app_action.close_tab", "datos": {"app": "Chrome", "times": 3}, "fuente": "claude-t1"}
+{"texto": "¿puedes cerrar la pestaña actual?", "intencion": "app_action.close_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "esta pestaña ya no la quiero, ciérrala", "intencion": "app_action.close_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra la pestaña de Edge", "intencion": "app_action.close_tab", "datos": {"app": "Edge"}, "fuente": "claude-t1"}
+{"texto": "venga, cierra la pestaña esta", "intencion": "app_action.close_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "abre la paleta de comandos", "intencion": "app_action.command_palette", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, paleta de comandos en VS Code", "intencion": "app_action.command_palette", "datos": {"app": "VS Code"}, "fuente": "claude-t1"}
+{"texto": "sácame la paleta de comandos porfa", "intencion": "app_action.command_palette", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quiero ejecutar un comando, abre la paleta", "intencion": "app_action.command_palette", "datos": {}, "fuente": "claude-t1"}
+{"texto": "paleta de comandos", "intencion": "app_action.command_palette", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿me abres la paleta de comandos en Cursor?", "intencion": "app_action.command_palette", "datos": {"app": "Cursor"}, "fuente": "claude-t1"}
+{"texto": "despliega la paleta de comandos del editor", "intencion": "app_action.command_palette", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, enséñame los comandos del Visual Studio Code", "intencion": "app_action.command_palette", "datos": {"app": "Visual Studio Code"}, "fuente": "claude-t1"}
+{"texto": "ábreme el buscador de comandos", "intencion": "app_action.command_palette", "datos": {}, "fuente": "claude-t1"}
+{"texto": "lanza la paleta de comandos de Sublime", "intencion": "app_action.command_palette", "datos": {"app": "Sublime"}, "fuente": "claude-t1"}
+{"texto": "abre las descargas", "intencion": "app_action.downloads", "datos": {}, "fuente": "claude-t1"}
+{"texto": "enséñame lo que he descargado en el Chrome", "intencion": "app_action.downloads", "datos": {"app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "oye, ¿dónde están mis descargas del navegador?", "intencion": "app_action.downloads", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ábreme la lista de descargas", "intencion": "app_action.downloads", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ver descargas del Firefox", "intencion": "app_action.downloads", "datos": {"app": "Firefox"}, "fuente": "claude-t1"}
+{"texto": "muéstrame las descargas del navegador porfa", "intencion": "app_action.downloads", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver qué se ha bajado, abre descargas", "intencion": "app_action.downloads", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿me abres la ventana de descargas en Edge?", "intencion": "app_action.downloads", "datos": {"app": "Edge"}, "fuente": "claude-t1"}
+{"texto": "descargas del navegador", "intencion": "app_action.downloads", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quiero ver el progreso de la descarga en el navegador", "intencion": "app_action.downloads", "datos": {}, "fuente": "claude-t1"}
+{"texto": "busca en la página", "intencion": "app_action.find", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, abre el buscador de la página en Chrome", "intencion": "app_action.find", "datos": {"app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "quiero encontrar una palabra en esta web", "intencion": "app_action.find", "datos": {}, "fuente": "claude-t1"}
+{"texto": "activa buscar en la página", "intencion": "app_action.find", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ponme el cuadro de buscar texto", "intencion": "app_action.find", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes abrirme buscar dentro del documento en Word?", "intencion": "app_action.find", "datos": {"app": "Word"}, "fuente": "claude-t1"}
+{"texto": "buscar en esta página, porfa", "intencion": "app_action.find", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, que busque una palabra en el texto", "intencion": "app_action.find", "datos": {}, "fuente": "claude-t1"}
+{"texto": "abre el buscador interno del Firefox", "intencion": "app_action.find", "datos": {"app": "Firefox"}, "fuente": "claude-t1"}
+{"texto": "dame la barrita de buscar en el PDF", "intencion": "app_action.find", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ve hacia delante", "intencion": "app_action.forward", "datos": {}, "fuente": "claude-t1"}
+{"texto": "adelante en el Chrome", "intencion": "app_action.forward", "datos": {"app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "oye, avanza una página", "intencion": "app_action.forward", "datos": {}, "fuente": "claude-t1"}
+{"texto": "avanza dos páginas", "intencion": "app_action.forward", "datos": {"times": 2}, "fuente": "claude-t1"}
+{"texto": "dale a adelante porfa", "intencion": "app_action.forward", "datos": {}, "fuente": "claude-t1"}
+{"texto": "vuelve a la página que acabo de dejar", "intencion": "app_action.forward", "datos": {}, "fuente": "claude-t1"}
+{"texto": "adelante tres veces en Edge", "intencion": "app_action.forward", "datos": {"app": "Edge", "times": 3}, "fuente": "claude-t1"}
+{"texto": "¿puedes ir a la siguiente página del historial?", "intencion": "app_action.forward", "datos": {}, "fuente": "claude-t1"}
+{"texto": "me he pasado de atrás, adelante", "intencion": "app_action.forward", "datos": {}, "fuente": "claude-t1"}
+{"texto": "hacia delante en Firefox", "intencion": "app_action.forward", "datos": {"app": "Firefox"}, "fuente": "claude-t1"}
+{"texto": "pon la pantalla completa", "intencion": "app_action.fullscreen", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, pantalla completa en el VLC", "intencion": "app_action.fullscreen", "datos": {"app": "VLC"}, "fuente": "claude-t1"}
+{"texto": "ponme el vídeo a pantalla completa", "intencion": "app_action.fullscreen", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quita la pantalla completa", "intencion": "app_action.fullscreen", "datos": {}, "fuente": "claude-t1"}
+{"texto": "maximízame el vídeo de YouTube a pantalla completa", "intencion": "app_action.fullscreen", "datos": {"app": "YouTube"}, "fuente": "claude-t1"}
+{"texto": "full screen porfa", "intencion": "app_action.fullscreen", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes poner esto a pantalla completa?", "intencion": "app_action.fullscreen", "datos": {}, "fuente": "claude-t1"}
+{"texto": "sal de pantalla completa", "intencion": "app_action.fullscreen", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, pantalla completa que no veo nada", "intencion": "app_action.fullscreen", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pantalla completa en Netflix", "intencion": "app_action.fullscreen", "datos": {"app": "Netflix"}, "fuente": "claude-t1"}
+{"texto": "abre el historial", "intencion": "app_action.history", "datos": {}, "fuente": "claude-t1"}
+{"texto": "enséñame el historial del Chrome", "intencion": "app_action.history", "datos": {"app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "oye, ¿qué webs he visitado hoy? abre el historial", "intencion": "app_action.history", "datos": {}, "fuente": "claude-t1"}
+{"texto": "historial de navegación porfa", "intencion": "app_action.history", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ábreme el historial de Firefox", "intencion": "app_action.history", "datos": {"app": "Firefox"}, "fuente": "claude-t1"}
+{"texto": "quiero ver las páginas que he visto antes", "intencion": "app_action.history", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver el historial", "intencion": "app_action.history", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿me sacas el historial de Edge?", "intencion": "app_action.history", "datos": {"app": "Edge"}, "fuente": "claude-t1"}
+{"texto": "muestra el historial del navegador", "intencion": "app_action.history", "datos": {}, "fuente": "claude-t1"}
+{"texto": "necesito mirar el historial, que perdí una web", "intencion": "app_action.history", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, ponme el modo incógnito en Chrome", "intencion": "app_action.incognito", "datos": {"app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "navegación privada porfa", "intencion": "app_action.incognito", "datos": {}, "fuente": "claude-t1"}
+{"texto": "abre una pestaña privada en Firefox", "intencion": "app_action.incognito", "datos": {"app": "Firefox"}, "fuente": "claude-t1"}
+{"texto": "incógnito", "intencion": "app_action.incognito", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quiero navegar sin dejar rastro, abre incógnito", "intencion": "app_action.incognito", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿me abres una ventana privada?", "intencion": "app_action.incognito", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ventana InPrivate en Edge", "intencion": "app_action.incognito", "datos": {"app": "Edge"}, "fuente": "claude-t1"}
+{"texto": "a ver, modo privado del navegador", "intencion": "app_action.incognito", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ponme una de incógnito, venga", "intencion": "app_action.incognito", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dale me gusta", "intencion": "app_action.like", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, dale like a este vídeo", "intencion": "app_action.like", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dale un me gusta a la canción en Spotify", "intencion": "app_action.like", "datos": {"app": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "me mola esta canción, márcala como favorita", "intencion": "app_action.like", "datos": {}, "fuente": "claude-t1"}
+{"texto": "like porfa", "intencion": "app_action.like", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿me das like al vídeo de YouTube?", "intencion": "app_action.like", "datos": {"app": "YouTube"}, "fuente": "claude-t1"}
+{"texto": "pon un me gusta a esta", "intencion": "app_action.like", "datos": {}, "fuente": "claude-t1"}
+{"texto": "guárdala en canciones que me gustan", "intencion": "app_action.like", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, un like para esta publicación", "intencion": "app_action.like", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dale al corazoncito", "intencion": "app_action.like", "datos": {}, "fuente": "claude-t1"}
+{"texto": "marca como leído", "intencion": "app_action.mark_read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, marca este correo como leído en Outlook", "intencion": "app_action.mark_read", "datos": {"app": "Outlook"}, "fuente": "claude-t1"}
+{"texto": "dalo por leído porfa", "intencion": "app_action.mark_read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "marca el canal como leído en Discord", "intencion": "app_action.mark_read", "datos": {"app": "Discord"}, "fuente": "claude-t1"}
+{"texto": "quita el aviso de no leído", "intencion": "app_action.mark_read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes marcar esto como leído?", "intencion": "app_action.mark_read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ya lo he leído, márcalo", "intencion": "app_action.mark_read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dame los mensajes por leídos en Slack", "intencion": "app_action.mark_read", "datos": {"app": "Slack"}, "fuente": "claude-t1"}
+{"texto": "limpia las notificaciones, marca todo leído", "intencion": "app_action.mark_read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, ese chat márcalo como leído", "intencion": "app_action.mark_read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "abre una pestaña nueva", "intencion": "app_action.new_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, pestaña nueva en el Chrome", "intencion": "app_action.new_tab", "datos": {"app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "ábreme tres pestañas nuevas", "intencion": "app_action.new_tab", "datos": {"times": 3}, "fuente": "claude-t1"}
+{"texto": "nueva pestaña porfa", "intencion": "app_action.new_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ponme otra pestaña en blanco", "intencion": "app_action.new_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes abrir una pestaña nueva en Firefox?", "intencion": "app_action.new_tab", "datos": {"app": "Firefox"}, "fuente": "claude-t1"}
+{"texto": "crea una pestaña", "intencion": "app_action.new_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, otra pestaña", "intencion": "app_action.new_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "abre dos pestañas más en Edge", "intencion": "app_action.new_tab", "datos": {"app": "Edge", "times": 2}, "fuente": "claude-t1"}
+{"texto": "quiero otra pestaña para buscar una cosa", "intencion": "app_action.new_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "abre una ventana nueva", "intencion": "app_action.new_window", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, ventana nueva del Chrome", "intencion": "app_action.new_window", "datos": {"app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "ponme otra ventana del navegador", "intencion": "app_action.new_window", "datos": {}, "fuente": "claude-t1"}
+{"texto": "nueva ventana porfa", "intencion": "app_action.new_window", "datos": {}, "fuente": "claude-t1"}
+{"texto": "abre otra ventana de Explorador", "intencion": "app_action.new_window", "datos": {"app": "Explorador"}, "fuente": "claude-t1"}
+{"texto": "¿me creas una ventana nueva?", "intencion": "app_action.new_window", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quiero una ventana aparte para esto", "intencion": "app_action.new_window", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dos ventanas nuevas de Firefox", "intencion": "app_action.new_window", "datos": {"app": "Firefox", "times": 2}, "fuente": "claude-t1"}
+{"texto": "venga, otra ventana", "intencion": "app_action.new_window", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, abre una ventana nueva en Word", "intencion": "app_action.new_window", "datos": {"app": "Word"}, "fuente": "claude-t1"}
+{"texto": "pasa a la pestaña siguiente", "intencion": "app_action.next_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "siguiente pestaña", "intencion": "app_action.next_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, cámbiame a la pestaña de al lado", "intencion": "app_action.next_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "avanza tres pestañas", "intencion": "app_action.next_tab", "datos": {"times": 3}, "fuente": "claude-t1"}
+{"texto": "ve a la pestaña siguiente en Chrome", "intencion": "app_action.next_tab", "datos": {"app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "la de la derecha, porfa", "intencion": "app_action.next_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes cambiar a la próxima pestaña?", "intencion": "app_action.next_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "salta dos pestañas hacia delante en Firefox", "intencion": "app_action.next_tab", "datos": {"app": "Firefox", "times": 2}, "fuente": "claude-t1"}
+{"texto": "pestaña siguiente, venga", "intencion": "app_action.next_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, muévete a la pestaña de después", "intencion": "app_action.next_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "vuelve a la pestaña anterior", "intencion": "app_action.previous_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pestaña anterior", "intencion": "app_action.previous_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, pásame a la pestaña de la izquierda", "intencion": "app_action.previous_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "retrocede dos pestañas", "intencion": "app_action.previous_tab", "datos": {"times": 2}, "fuente": "claude-t1"}
+{"texto": "ve a la pestaña anterior en Edge", "intencion": "app_action.previous_tab", "datos": {"app": "Edge"}, "fuente": "claude-t1"}
+{"texto": "la de la izquierda, porfa", "intencion": "app_action.previous_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes ir a la pestaña de antes?", "intencion": "app_action.previous_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "tres pestañas hacia atrás en Chrome", "intencion": "app_action.previous_tab", "datos": {"app": "Chrome", "times": 3}, "fuente": "claude-t1"}
+{"texto": "venga, la pestaña de atrás", "intencion": "app_action.previous_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, cámbiame a la pestaña previa", "intencion": "app_action.previous_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "imprime esto", "intencion": "app_action.print", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, imprime la página", "intencion": "app_action.print", "datos": {}, "fuente": "claude-t1"}
+{"texto": "abre el diálogo de imprimir en Word", "intencion": "app_action.print", "datos": {"app": "Word"}, "fuente": "claude-t1"}
+{"texto": "quiero imprimir este documento", "intencion": "app_action.print", "datos": {}, "fuente": "claude-t1"}
+{"texto": "mándalo a la impresora porfa", "intencion": "app_action.print", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿me imprimes el PDF?", "intencion": "app_action.print", "datos": {}, "fuente": "claude-t1"}
+{"texto": "imprimir desde el Chrome", "intencion": "app_action.print", "datos": {"app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "sácame una copia en papel de esto", "intencion": "app_action.print", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, ábreme las opciones de impresión", "intencion": "app_action.print", "datos": {}, "fuente": "claude-t1"}
+{"texto": "imprime la hoja en Excel", "intencion": "app_action.print", "datos": {"app": "Excel"}, "fuente": "claude-t1"}
+{"texto": "abre un archivo rápido", "intencion": "app_action.quick_open", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, abrir archivo por nombre en VS Code", "intencion": "app_action.quick_open", "datos": {"app": "VS Code"}, "fuente": "claude-t1"}
+{"texto": "quiero abrir un fichero del proyecto, saca el buscador rápido", "intencion": "app_action.quick_open", "datos": {}, "fuente": "claude-t1"}
+{"texto": "apertura rápida porfa", "intencion": "app_action.quick_open", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ábreme el selector de archivos del editor", "intencion": "app_action.quick_open", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿me pones el buscador de ficheros en Cursor?", "intencion": "app_action.quick_open", "datos": {"app": "Cursor"}, "fuente": "claude-t1"}
+{"texto": "ir a archivo, rápido", "intencion": "app_action.quick_open", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, busca un archivo por nombre en Visual Studio Code", "intencion": "app_action.quick_open", "datos": {"app": "Visual Studio Code"}, "fuente": "claude-t1"}
+{"texto": "abre el quick open", "intencion": "app_action.quick_open", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dame el cuadro para abrir un fichero rápido", "intencion": "app_action.quick_open", "datos": {}, "fuente": "claude-t1"}
+{"texto": "busca un canal", "intencion": "app_action.quick_switcher", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, busca un canal en Discord", "intencion": "app_action.quick_switcher", "datos": {"app": "Discord"}, "fuente": "claude-t1"}
+{"texto": "quiero cambiar de servidor, abre el buscador rápido", "intencion": "app_action.quick_switcher", "datos": {}, "fuente": "claude-t1"}
+{"texto": "abre el selector rápido de canales porfa", "intencion": "app_action.quick_switcher", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ir a un canal o a un chat en Slack", "intencion": "app_action.quick_switcher", "datos": {"app": "Slack"}, "fuente": "claude-t1"}
+{"texto": "¿me abres el buscador de conversaciones?", "intencion": "app_action.quick_switcher", "datos": {}, "fuente": "claude-t1"}
+{"texto": "salta a otro canal del Discord", "intencion": "app_action.quick_switcher", "datos": {"app": "Discord"}, "fuente": "claude-t1"}
+{"texto": "quick switcher", "intencion": "app_action.quick_switcher", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, busco un servidor, ponme el buscador", "intencion": "app_action.quick_switcher", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cambia de canal rápido, que no lo encuentro", "intencion": "app_action.quick_switcher", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, actualiza la web", "intencion": "app_action.reload", "datos": {}, "fuente": "claude-t1"}
+{"texto": "refresca el Chrome porfa", "intencion": "app_action.reload", "datos": {"app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "dale a recargar", "intencion": "app_action.reload", "datos": {}, "fuente": "claude-t1"}
+{"texto": "refresca la página, que no carga", "intencion": "app_action.reload", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes actualizar esta pestaña?", "intencion": "app_action.reload", "datos": {}, "fuente": "claude-t1"}
+{"texto": "vuelve a cargar la página en Firefox", "intencion": "app_action.reload", "datos": {"app": "Firefox"}, "fuente": "claude-t1"}
+{"texto": "F5", "intencion": "app_action.reload", "datos": {}, "fuente": "claude-t1"}
+{"texto": "refrescar dos veces en Edge", "intencion": "app_action.reload", "datos": {"app": "Edge", "times": 2}, "fuente": "claude-t1"}
+{"texto": "a ver, recarga esto que se ha quedado pillado", "intencion": "app_action.reload", "datos": {}, "fuente": "claude-t1"}
+{"texto": "reabre la pestaña que cerré", "intencion": "app_action.reopen_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, recupera la última pestaña cerrada", "intencion": "app_action.reopen_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "me la he cargado sin querer, vuelve a abrir la pestaña", "intencion": "app_action.reopen_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "reabre la pestaña en Chrome", "intencion": "app_action.reopen_tab", "datos": {"app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "deshaz el cierre de la pestaña", "intencion": "app_action.reopen_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "recupera dos pestañas cerradas", "intencion": "app_action.reopen_tab", "datos": {"times": 2}, "fuente": "claude-t1"}
+{"texto": "¿puedes abrir otra vez la pestaña de antes?", "intencion": "app_action.reopen_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "restaura la pestaña cerrada en Firefox porfa", "intencion": "app_action.reopen_tab", "datos": {"app": "Firefox"}, "fuente": "claude-t1"}
+{"texto": "venga, la pestaña que acabo de cerrar", "intencion": "app_action.reopen_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, trae de vuelta la última pestaña", "intencion": "app_action.reopen_tab", "datos": {}, "fuente": "claude-t1"}
+{"texto": "repite la canción", "intencion": "app_action.repeat", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, pon la canción en bucle", "intencion": "app_action.repeat", "datos": {}, "fuente": "claude-t1"}
+{"texto": "activa el modo repetir en Spotify", "intencion": "app_action.repeat", "datos": {"app": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "quiero que se repita esta canción sin parar", "intencion": "app_action.repeat", "datos": {}, "fuente": "claude-t1"}
+{"texto": "repetición porfa", "intencion": "app_action.repeat", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿me pones esta en bucle?", "intencion": "app_action.repeat", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dale a repetir en el reproductor", "intencion": "app_action.repeat", "datos": {}, "fuente": "claude-t1"}
+{"texto": "repetir la lista en YouTube Music", "intencion": "app_action.repeat", "datos": {"app": "YouTube Music"}, "fuente": "claude-t1"}
+{"texto": "que se repita, venga", "intencion": "app_action.repeat", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quita el bucle de la canción", "intencion": "app_action.repeat", "datos": {}, "fuente": "claude-t1"}
+{"texto": "guarda el archivo", "intencion": "app_action.save", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, guarda esto ya", "intencion": "app_action.save", "datos": {}, "fuente": "claude-t1"}
+{"texto": "guarda el documento de Word", "intencion": "app_action.save", "datos": {"app": "Word"}, "fuente": "claude-t1"}
+{"texto": "dale a guardar porfa", "intencion": "app_action.save", "datos": {}, "fuente": "claude-t1"}
+{"texto": "guárdame los cambios en el Bloc de notas", "intencion": "app_action.save", "datos": {"app": "Bloc de notas"}, "fuente": "claude-t1"}
+{"texto": "¿puedes guardar lo que llevo?", "intencion": "app_action.save", "datos": {}, "fuente": "claude-t1"}
+{"texto": "no vaya a ser que se pierda, guarda", "intencion": "app_action.save", "datos": {}, "fuente": "claude-t1"}
+{"texto": "guarda la hoja de Excel", "intencion": "app_action.save", "datos": {"app": "Excel"}, "fuente": "claude-t1"}
+{"texto": "a ver, guardar", "intencion": "app_action.save", "datos": {}, "fuente": "claude-t1"}
+{"texto": "guarda el proyecto en VS Code", "intencion": "app_action.save", "datos": {"app": "VS Code"}, "fuente": "claude-t1"}
+{"texto": "guardar como", "intencion": "app_action.save_as", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, guarda una copia con otro nombre", "intencion": "app_action.save_as", "datos": {}, "fuente": "claude-t1"}
+{"texto": "abre el guardar como en Word", "intencion": "app_action.save_as", "datos": {"app": "Word"}, "fuente": "claude-t1"}
+{"texto": "quiero guardarlo con otro nombre porfa", "intencion": "app_action.save_as", "datos": {}, "fuente": "claude-t1"}
+{"texto": "guárdame esto como un archivo nuevo", "intencion": "app_action.save_as", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes hacer un guardar como?", "intencion": "app_action.save_as", "datos": {}, "fuente": "claude-t1"}
+{"texto": "guardar como en el Bloc de notas", "intencion": "app_action.save_as", "datos": {"app": "Bloc de notas"}, "fuente": "claude-t1"}
+{"texto": "dale a guardar como, que quiero cambiarle el nombre", "intencion": "app_action.save_as", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, sácame el cuadro de guardar como en Photoshop", "intencion": "app_action.save_as", "datos": {"app": "Photoshop"}, "fuente": "claude-t1"}
+{"texto": "duplica el documento guardándolo con otro nombre", "intencion": "app_action.save_as", "datos": {}, "fuente": "claude-t1"}
+{"texto": "busca dentro de la app", "intencion": "app_action.search", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, activa el buscador de Spotify", "intencion": "app_action.search", "datos": {"app": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "ponme el cursor en la barra de búsqueda", "intencion": "app_action.search", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quiero buscar una canción, abre la búsqueda", "intencion": "app_action.search", "datos": {}, "fuente": "claude-t1"}
+{"texto": "buscar en Steam", "intencion": "app_action.search", "datos": {"app": "Steam"}, "fuente": "claude-t1"}
+{"texto": "¿me abres el cuadro de búsqueda?", "intencion": "app_action.search", "datos": {}, "fuente": "claude-t1"}
+{"texto": "abre la búsqueda de Discord", "intencion": "app_action.search", "datos": {"app": "Discord"}, "fuente": "claude-t1"}
+{"texto": "a ver, que busque aquí dentro", "intencion": "app_action.search", "datos": {}, "fuente": "claude-t1"}
+{"texto": "activa la lupa de búsqueda porfa", "intencion": "app_action.search", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dame el buscador de Netflix", "intencion": "app_action.search", "datos": {"app": "Netflix"}, "fuente": "claude-t1"}
+{"texto": "pon el modo aleatorio", "intencion": "app_action.shuffle", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, activa aleatorio en Spotify", "intencion": "app_action.shuffle", "datos": {"app": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "mezcla la lista de reproducción", "intencion": "app_action.shuffle", "datos": {}, "fuente": "claude-t1"}
+{"texto": "shuffle porfa", "intencion": "app_action.shuffle", "datos": {}, "fuente": "claude-t1"}
+{"texto": "que suene todo en orden aleatorio", "intencion": "app_action.shuffle", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿me pones las canciones al azar?", "intencion": "app_action.shuffle", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quita el aleatorio del reproductor", "intencion": "app_action.shuffle", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ponlo aleatorio en YouTube Music", "intencion": "app_action.shuffle", "datos": {"app": "YouTube Music"}, "fuente": "claude-t1"}
+{"texto": "revuelve las canciones, venga", "intencion": "app_action.shuffle", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, modo aleatorio", "intencion": "app_action.shuffle", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ensordécete en Discord", "intencion": "app_action.toggle_deafen", "datos": {"app": "Discord"}, "fuente": "claude-t1"}
+{"texto": "oye, ensordéceme que viene mi madre", "intencion": "app_action.toggle_deafen", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ponme en modo sordo", "intencion": "app_action.toggle_deafen", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quita el ensordecimiento", "intencion": "app_action.toggle_deafen", "datos": {}, "fuente": "claude-t1"}
+{"texto": "desactiva el audio de la llamada para mí", "intencion": "app_action.toggle_deafen", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ensordecer porfa", "intencion": "app_action.toggle_deafen", "datos": {}, "fuente": "claude-t1"}
+{"texto": "no quiero oír a nadie del canal, ensordece", "intencion": "app_action.toggle_deafen", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿me ensordeces en Discord un momento?", "intencion": "app_action.toggle_deafen", "datos": {"app": "Discord"}, "fuente": "claude-t1"}
+{"texto": "a ver, quítame el modo sordo", "intencion": "app_action.toggle_deafen", "datos": {}, "fuente": "claude-t1"}
+{"texto": "deja de ensordecerme en el chat de voz", "intencion": "app_action.toggle_deafen", "datos": {}, "fuente": "claude-t1"}
+{"texto": "silencia mi micro", "intencion": "app_action.toggle_mute", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, mutéame en Discord", "intencion": "app_action.toggle_mute", "datos": {"app": "Discord"}, "fuente": "claude-t1"}
+{"texto": "apaga el micrófono de la llamada", "intencion": "app_action.toggle_mute", "datos": {}, "fuente": "claude-t1"}
+{"texto": "mute porfa, que tengo ruido", "intencion": "app_action.toggle_mute", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quítame el silencio del micro", "intencion": "app_action.toggle_mute", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿me silencias en Teams?", "intencion": "app_action.toggle_mute", "datos": {"app": "Teams"}, "fuente": "claude-t1"}
+{"texto": "activa el micro otra vez", "intencion": "app_action.toggle_mute", "datos": {}, "fuente": "claude-t1"}
+{"texto": "mutéame, venga, que van a oírme", "intencion": "app_action.toggle_mute", "datos": {}, "fuente": "claude-t1"}
+{"texto": "desmutéame en Zoom", "intencion": "app_action.toggle_mute", "datos": {"app": "Zoom"}, "fuente": "claude-t1"}
+{"texto": "a ver, que no me oigan, silencia el micrófono", "intencion": "app_action.toggle_mute", "datos": {}, "fuente": "claude-t1"}
+{"texto": "muestra la barra lateral", "intencion": "app_action.toggle_sidebar", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, oculta el panel lateral", "intencion": "app_action.toggle_sidebar", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quita la barra lateral del VS Code", "intencion": "app_action.toggle_sidebar", "datos": {"app": "VS Code"}, "fuente": "claude-t1"}
+{"texto": "abre el panel de la izquierda porfa", "intencion": "app_action.toggle_sidebar", "datos": {}, "fuente": "claude-t1"}
+{"texto": "sidebar fuera", "intencion": "app_action.toggle_sidebar", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes esconder la barra lateral?", "intencion": "app_action.toggle_sidebar", "datos": {}, "fuente": "claude-t1"}
+{"texto": "despliega la barra lateral de Edge", "intencion": "app_action.toggle_sidebar", "datos": {"app": "Edge"}, "fuente": "claude-t1"}
+{"texto": "necesito más espacio, cierra el panel lateral", "intencion": "app_action.toggle_sidebar", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, enséñame el explorador lateral del editor", "intencion": "app_action.toggle_sidebar", "datos": {}, "fuente": "claude-t1"}
+{"texto": "alterna la barra lateral, venga", "intencion": "app_action.toggle_sidebar", "datos": {}, "fuente": "claude-t1"}
+{"texto": "sube", "intencion": "app_action.up", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, sube un poco la página", "intencion": "app_action.up", "datos": {}, "fuente": "claude-t1"}
+{"texto": "desplázate hacia arriba", "intencion": "app_action.up", "datos": {}, "fuente": "claude-t1"}
+{"texto": "sube tres veces en el Chrome", "intencion": "app_action.up", "datos": {"app": "Chrome", "times": 3}, "fuente": "claude-t1"}
+{"texto": "ve arriba del todo porfa", "intencion": "app_action.up", "datos": {}, "fuente": "claude-t1"}
+{"texto": "scroll hacia arriba dos veces", "intencion": "app_action.up", "datos": {"times": 2}, "fuente": "claude-t1"}
+{"texto": "¿puedes subir un poco más?", "intencion": "app_action.up", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dale hacia arriba, que me he pasado", "intencion": "app_action.up", "datos": {}, "fuente": "claude-t1"}
+{"texto": "súbeme el texto en Word", "intencion": "app_action.up", "datos": {"app": "Word"}, "fuente": "claude-t1"}
+{"texto": "a ver, un poco más arriba", "intencion": "app_action.up", "datos": {}, "fuente": "claude-t1"}
+{"texto": "baja el volumen del Spotify", "intencion": "app_action.volume_down", "datos": {"app": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "oye, bájale el volumen al reproductor", "intencion": "app_action.volume_down", "datos": {}, "fuente": "claude-t1"}
+{"texto": "baja el volumen del vídeo, que es muy alto", "intencion": "app_action.volume_down", "datos": {}, "fuente": "claude-t1"}
+{"texto": "menos volumen en YouTube porfa", "intencion": "app_action.volume_down", "datos": {"app": "YouTube"}, "fuente": "claude-t1"}
+{"texto": "bájalo tres veces", "intencion": "app_action.volume_down", "datos": {"times": 3}, "fuente": "claude-t1"}
+{"texto": "¿puedes bajar el volumen del reproductor?", "intencion": "app_action.volume_down", "datos": {}, "fuente": "claude-t1"}
+{"texto": "baja el volumen dos veces en el VLC", "intencion": "app_action.volume_down", "datos": {"app": "VLC", "times": 2}, "fuente": "claude-t1"}
+{"texto": "quítale volumen a la canción", "intencion": "app_action.volume_down", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, un poco más bajito el vídeo", "intencion": "app_action.volume_down", "datos": {}, "fuente": "claude-t1"}
+{"texto": "volumen abajo en Netflix", "intencion": "app_action.volume_down", "datos": {"app": "Netflix"}, "fuente": "claude-t1"}
+{"texto": "sube el volumen del Spotify", "intencion": "app_action.volume_up", "datos": {"app": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "oye, súbele el volumen al reproductor", "intencion": "app_action.volume_up", "datos": {}, "fuente": "claude-t1"}
+{"texto": "sube el volumen del vídeo, que no se oye", "intencion": "app_action.volume_up", "datos": {}, "fuente": "claude-t1"}
+{"texto": "más volumen en YouTube porfa", "intencion": "app_action.volume_up", "datos": {"app": "YouTube"}, "fuente": "claude-t1"}
+{"texto": "súbelo cuatro veces", "intencion": "app_action.volume_up", "datos": {"times": 4}, "fuente": "claude-t1"}
+{"texto": "¿puedes subir el volumen del reproductor?", "intencion": "app_action.volume_up", "datos": {}, "fuente": "claude-t1"}
+{"texto": "sube el volumen dos veces en el VLC", "intencion": "app_action.volume_up", "datos": {"app": "VLC", "times": 2}, "fuente": "claude-t1"}
+{"texto": "ponle más volumen a la canción", "intencion": "app_action.volume_up", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, un poco más alto el vídeo", "intencion": "app_action.volume_up", "datos": {}, "fuente": "claude-t1"}
+{"texto": "volumen arriba en Netflix", "intencion": "app_action.volume_up", "datos": {"app": "Netflix"}, "fuente": "claude-t1"}
+{"texto": "oye, haz zoom", "intencion": "app_action.zoom_in", "datos": {}, "fuente": "claude-t1"}
+{"texto": "acércame un poco el texto en Chrome", "intencion": "app_action.zoom_in", "datos": {"app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "más zoom porfa", "intencion": "app_action.zoom_in", "datos": {}, "fuente": "claude-t1"}
+{"texto": "aumenta el zoom tres veces", "intencion": "app_action.zoom_in", "datos": {"times": 3}, "fuente": "claude-t1"}
+{"texto": "no veo la letra, ponla más grande", "intencion": "app_action.zoom_in", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes acercar la pantalla?", "intencion": "app_action.zoom_in", "datos": {}, "fuente": "claude-t1"}
+{"texto": "zoom in en Word dos veces", "intencion": "app_action.zoom_in", "datos": {"app": "Word", "times": 2}, "fuente": "claude-t1"}
+{"texto": "agranda la página, venga", "intencion": "app_action.zoom_in", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, ponme más grande el contenido", "intencion": "app_action.zoom_in", "datos": {}, "fuente": "claude-t1"}
+{"texto": "reduce la página", "intencion": "app_action.zoom_out", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, aleja un poco el zoom", "intencion": "app_action.zoom_out", "datos": {}, "fuente": "claude-t1"}
+{"texto": "menos zoom en el Chrome porfa", "intencion": "app_action.zoom_out", "datos": {"app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "quita zoom tres veces", "intencion": "app_action.zoom_out", "datos": {"times": 3}, "fuente": "claude-t1"}
+{"texto": "se ve demasiado grande, hazlo más pequeño", "intencion": "app_action.zoom_out", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿me alejas la vista de la página?", "intencion": "app_action.zoom_out", "datos": {}, "fuente": "claude-t1"}
+{"texto": "zoom out en Excel dos veces", "intencion": "app_action.zoom_out", "datos": {"app": "Excel", "times": 2}, "fuente": "claude-t1"}
+{"texto": "encoge la página, venga", "intencion": "app_action.zoom_out", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, que quepa más en pantalla, reduce el zoom", "intencion": "app_action.zoom_out", "datos": {}, "fuente": "claude-t1"}
+{"texto": "disminuye el zoom del navegador", "intencion": "app_action.zoom_out", "datos": {}, "fuente": "claude-t1"}
+{"texto": "restablece el zoom", "intencion": "app_action.zoom_reset", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, vuelve el zoom a normal", "intencion": "app_action.zoom_reset", "datos": {}, "fuente": "claude-t1"}
+{"texto": "zoom al cien por cien en Chrome", "intencion": "app_action.zoom_reset", "datos": {"app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "deja el tamaño de la página como estaba", "intencion": "app_action.zoom_reset", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quita el zoom porfa", "intencion": "app_action.zoom_reset", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes poner el zoom por defecto?", "intencion": "app_action.zoom_reset", "datos": {}, "fuente": "claude-t1"}
+{"texto": "resetea el zoom del Firefox", "intencion": "app_action.zoom_reset", "datos": {"app": "Firefox"}, "fuente": "claude-t1"}
+{"texto": "tamaño normal, venga", "intencion": "app_action.zoom_reset", "datos": {}, "fuente": "claude-t1"}
+{"texto": "me he liado con el zoom, déjalo normal", "intencion": "app_action.zoom_reset", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, zoom original", "intencion": "app_action.zoom_reset", "datos": {}, "fuente": "claude-t1"}

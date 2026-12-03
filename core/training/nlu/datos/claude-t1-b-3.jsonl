@@ -1,0 +1,346 @@
+{"texto": "añade leche a la lista de la compra", "intencion": "list_items.add", "datos": {"list": "compra", "items": "leche"}, "fuente": "claude-t1"}
+{"texto": "oye, apunta huevos y pan en la compra", "intencion": "list_items.add", "datos": {"list": "compra", "items": "huevos y pan"}, "fuente": "claude-t1"}
+{"texto": "mete tomates en la lista de la compra", "intencion": "list_items.add", "datos": {"list": "compra", "items": "tomates"}, "fuente": "claude-t1"}
+{"texto": "añade llamar al médico a pendientes", "intencion": "list_items.add", "datos": {"list": "pendientes", "items": "llamar al médico"}, "fuente": "claude-t1"}
+{"texto": "pon detergente en la compra, porfa", "intencion": "list_items.add", "datos": {"list": "compra", "items": "detergente"}, "fuente": "claude-t1"}
+{"texto": "apunta en la lista de pendientes pagar la luz", "intencion": "list_items.add", "datos": {"list": "pendientes", "items": "pagar la luz"}, "fuente": "claude-t1"}
+{"texto": "añade papel higiénico a la lista", "intencion": "list_items.add", "datos": {"items": "papel higiénico"}, "fuente": "claude-t1"}
+{"texto": "a ver, apunta arroz en la compra", "intencion": "list_items.add", "datos": {"list": "compra", "items": "arroz"}, "fuente": "claude-t1"}
+{"texto": "añade a la lista de la compra yogures y fruta", "intencion": "list_items.add", "datos": {"list": "compra", "items": "yogures y fruta"}, "fuente": "claude-t1"}
+{"texto": "apúntame cebollas", "intencion": "list_items.add", "datos": {"items": "cebollas"}, "fuente": "claude-t1"}
+{"texto": "añade regalo para Marta a la lista de ideas", "intencion": "list_items.add", "datos": {"list": "ideas", "items": "regalo para Marta"}, "fuente": "claude-t1"}
+{"texto": "mete café en la compra", "intencion": "list_items.add", "datos": {"list": "compra", "items": "café"}, "fuente": "claude-t1"}
+{"texto": "venga, añade renovar el DNI a pendientes", "intencion": "list_items.add", "datos": {"list": "pendientes", "items": "renovar el DNI"}, "fuente": "claude-t1"}
+{"texto": "apunta en la lista de la compra aceite de oliva", "intencion": "list_items.add", "datos": {"list": "compra", "items": "aceite de oliva"}, "fuente": "claude-t1"}
+{"texto": "¿puedes añadir pilas a la lista de la compra?", "intencion": "list_items.add", "datos": {"list": "compra", "items": "pilas"}, "fuente": "claude-t1"}
+{"texto": "añade Hollow Knight a la lista de juegos", "intencion": "list_items.add", "datos": {"list": "juegos", "items": "Hollow Knight"}, "fuente": "claude-t1"}
+{"texto": "apunta en películas Dune", "intencion": "list_items.add", "datos": {"list": "películas", "items": "Dune"}, "fuente": "claude-t1"}
+{"texto": "pon patatas en la lista", "intencion": "list_items.add", "datos": {"items": "patatas"}, "fuente": "claude-t1"}
+{"texto": "añade comprar entradas del concierto a pendientes", "intencion": "list_items.add", "datos": {"list": "pendientes", "items": "comprar entradas del concierto"}, "fuente": "claude-t1"}
+{"texto": "anota agua y cerveza en la compra", "intencion": "list_items.add", "datos": {"list": "compra", "items": "agua y cerveza"}, "fuente": "claude-t1"}
+{"texto": "quita la leche de la lista de la compra", "intencion": "list_items.remove", "datos": {"list": "compra", "items": "leche"}, "fuente": "claude-t1"}
+{"texto": "oye, borra los huevos de la compra", "intencion": "list_items.remove", "datos": {"list": "compra", "items": "huevos"}, "fuente": "claude-t1"}
+{"texto": "elimina llamar al médico de pendientes", "intencion": "list_items.remove", "datos": {"list": "pendientes", "items": "llamar al médico"}, "fuente": "claude-t1"}
+{"texto": "quita el pan de la lista", "intencion": "list_items.remove", "datos": {"items": "pan"}, "fuente": "claude-t1"}
+{"texto": "porfa, saca los tomates de la compra", "intencion": "list_items.remove", "datos": {"list": "compra", "items": "tomates"}, "fuente": "claude-t1"}
+{"texto": "borra pagar la luz de pendientes", "intencion": "list_items.remove", "datos": {"list": "pendientes", "items": "pagar la luz"}, "fuente": "claude-t1"}
+{"texto": "a ver, quita el arroz de la compra", "intencion": "list_items.remove", "datos": {"list": "compra", "items": "arroz"}, "fuente": "claude-t1"}
+{"texto": "elimina el café de la lista de la compra", "intencion": "list_items.remove", "datos": {"list": "compra", "items": "café"}, "fuente": "claude-t1"}
+{"texto": "quita Dune de la lista de películas", "intencion": "list_items.remove", "datos": {"list": "películas", "items": "Dune"}, "fuente": "claude-t1"}
+{"texto": "borra las cebollas de la lista", "intencion": "list_items.remove", "datos": {"items": "cebollas"}, "fuente": "claude-t1"}
+{"texto": "venga, quita renovar el DNI de pendientes", "intencion": "list_items.remove", "datos": {"list": "pendientes", "items": "renovar el DNI"}, "fuente": "claude-t1"}
+{"texto": "saca el detergente de la compra", "intencion": "list_items.remove", "datos": {"list": "compra", "items": "detergente"}, "fuente": "claude-t1"}
+{"texto": "¿puedes quitar las pilas de la lista de la compra?", "intencion": "list_items.remove", "datos": {"list": "compra", "items": "pilas"}, "fuente": "claude-t1"}
+{"texto": "borra Hollow Knight de la lista de juegos", "intencion": "list_items.remove", "datos": {"list": "juegos", "items": "Hollow Knight"}, "fuente": "claude-t1"}
+{"texto": "quita las patatas de la lista de la compra", "intencion": "list_items.remove", "datos": {"list": "compra", "items": "patatas"}, "fuente": "claude-t1"}
+{"texto": "elimina el aceite de la compra", "intencion": "list_items.remove", "datos": {"list": "compra", "items": "aceite"}, "fuente": "claude-t1"}
+{"texto": "ya no hace falta el pan, quítalo de la compra", "intencion": "list_items.remove", "datos": {"list": "compra", "items": "pan"}, "fuente": "claude-t1"}
+{"texto": "borra regalo para Marta de ideas", "intencion": "list_items.remove", "datos": {"list": "ideas", "items": "regalo para Marta"}, "fuente": "claude-t1"}
+{"texto": "quita los yogures de la lista", "intencion": "list_items.remove", "datos": {"items": "yogures"}, "fuente": "claude-t1"}
+{"texto": "saca papel higiénico de la lista de la compra", "intencion": "list_items.remove", "datos": {"list": "compra", "items": "papel higiénico"}, "fuente": "claude-t1"}
+{"texto": "oye, léeme la lista de pendientes", "intencion": "list_items.read", "datos": {"list": "pendientes"}, "fuente": "claude-t1"}
+{"texto": "dime lo que tengo en la compra", "intencion": "list_items.read", "datos": {"list": "compra"}, "fuente": "claude-t1"}
+{"texto": "lee mi lista", "intencion": "list_items.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, ¿qué tengo pendiente?", "intencion": "list_items.read", "datos": {"list": "pendiente"}, "fuente": "claude-t1"}
+{"texto": "¿qué falta en la compra?", "intencion": "list_items.read", "datos": {"list": "compra"}, "fuente": "claude-t1"}
+{"texto": "léeme la lista de la compra, porfa", "intencion": "list_items.read", "datos": {"list": "compra"}, "fuente": "claude-t1"}
+{"texto": "enséñame la lista de películas", "intencion": "list_items.read", "datos": {"list": "películas"}, "fuente": "claude-t1"}
+{"texto": "¿qué hay en mi lista de juegos?", "intencion": "list_items.read", "datos": {"list": "juegos"}, "fuente": "claude-t1"}
+{"texto": "repásame la lista de ideas", "intencion": "list_items.read", "datos": {"list": "ideas"}, "fuente": "claude-t1"}
+{"texto": "venga, dime qué hay en pendientes", "intencion": "list_items.read", "datos": {"list": "pendientes"}, "fuente": "claude-t1"}
+{"texto": "¿qué tengo apuntado en la lista?", "intencion": "list_items.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dime la lista de la compra", "intencion": "list_items.read", "datos": {"list": "compra"}, "fuente": "claude-t1"}
+{"texto": "¿qué había en la lista de la compra?", "intencion": "list_items.read", "datos": {"list": "compra"}, "fuente": "claude-t1"}
+{"texto": "muéstrame lo que hay en pendientes", "intencion": "list_items.read", "datos": {"list": "pendientes"}, "fuente": "claude-t1"}
+{"texto": "¿qué tengo que comprar?", "intencion": "list_items.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "léeme lo que hay en la lista de regalos", "intencion": "list_items.read", "datos": {"list": "regalos"}, "fuente": "claude-t1"}
+{"texto": "¿me lees la compra?", "intencion": "list_items.read", "datos": {"list": "compra"}, "fuente": "claude-t1"}
+{"texto": "dime qué llevo apuntado en la lista de viaje", "intencion": "list_items.read", "datos": {"list": "viaje"}, "fuente": "claude-t1"}
+{"texto": "qué hay en la lista de tareas", "intencion": "list_items.read", "datos": {"list": "tareas"}, "fuente": "claude-t1"}
+{"texto": "oye, borra toda la lista de pendientes", "intencion": "list_items.clear", "datos": {"list": "pendientes"}, "fuente": "claude-t1"}
+{"texto": "limpia la lista de la compra", "intencion": "list_items.clear", "datos": {"list": "compra"}, "fuente": "claude-t1"}
+{"texto": "vacía mi lista", "intencion": "list_items.clear", "datos": {}, "fuente": "claude-t1"}
+{"texto": "porfa, borra todo lo de la compra", "intencion": "list_items.clear", "datos": {"list": "compra"}, "fuente": "claude-t1"}
+{"texto": "elimina todos los elementos de pendientes", "intencion": "list_items.clear", "datos": {"list": "pendientes"}, "fuente": "claude-t1"}
+{"texto": "a ver, vacía la lista de ideas", "intencion": "list_items.clear", "datos": {"list": "ideas"}, "fuente": "claude-t1"}
+{"texto": "deja vacía la lista de la compra", "intencion": "list_items.clear", "datos": {"list": "compra"}, "fuente": "claude-t1"}
+{"texto": "borra la lista de películas entera", "intencion": "list_items.clear", "datos": {"list": "películas"}, "fuente": "claude-t1"}
+{"texto": "limpia la lista de juegos", "intencion": "list_items.clear", "datos": {"list": "juegos"}, "fuente": "claude-t1"}
+{"texto": "venga, vacíame la lista", "intencion": "list_items.clear", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quita todo de la lista de la compra", "intencion": "list_items.clear", "datos": {"list": "compra"}, "fuente": "claude-t1"}
+{"texto": "vacía la lista de tareas", "intencion": "list_items.clear", "datos": {"list": "tareas"}, "fuente": "claude-t1"}
+{"texto": "resetea la lista de pendientes", "intencion": "list_items.clear", "datos": {"list": "pendientes"}, "fuente": "claude-t1"}
+{"texto": "borra todo lo que hay en la lista de regalos", "intencion": "list_items.clear", "datos": {"list": "regalos"}, "fuente": "claude-t1"}
+{"texto": "empieza la compra de cero, vacíala", "intencion": "list_items.clear", "datos": {"list": "compra"}, "fuente": "claude-t1"}
+{"texto": "¿puedes vaciar la lista de la compra?", "intencion": "list_items.clear", "datos": {"list": "compra"}, "fuente": "claude-t1"}
+{"texto": "limpia la lista de viaje", "intencion": "list_items.clear", "datos": {"list": "viaje"}, "fuente": "claude-t1"}
+{"texto": "vacía la compra", "intencion": "list_items.clear", "datos": {"list": "compra"}, "fuente": "claude-t1"}
+{"texto": "borra todos los pendientes", "intencion": "list_items.clear", "datos": {"list": "pendientes"}, "fuente": "claude-t1"}
+{"texto": "tacha la leche de la compra", "intencion": "list_items.done", "datos": {"list": "compra", "items": "leche"}, "fuente": "claude-t1"}
+{"texto": "oye, marca como hecho llamar al médico", "intencion": "list_items.done", "datos": {"items": "llamar al médico"}, "fuente": "claude-t1"}
+{"texto": "tacha los huevos", "intencion": "list_items.done", "datos": {"items": "huevos"}, "fuente": "claude-t1"}
+{"texto": "ya he comprado el pan, táchalo", "intencion": "list_items.done", "datos": {"items": "pan"}, "fuente": "claude-t1"}
+{"texto": "marca pagar la luz como hecho en pendientes", "intencion": "list_items.done", "datos": {"list": "pendientes", "items": "pagar la luz"}, "fuente": "claude-t1"}
+{"texto": "porfa, tacha los tomates de la compra", "intencion": "list_items.done", "datos": {"list": "compra", "items": "tomates"}, "fuente": "claude-t1"}
+{"texto": "a ver, tacha el arroz", "intencion": "list_items.done", "datos": {"items": "arroz"}, "fuente": "claude-t1"}
+{"texto": "marca como hecho renovar el DNI", "intencion": "list_items.done", "datos": {"items": "renovar el DNI"}, "fuente": "claude-t1"}
+{"texto": "tacha Dune de la lista de películas", "intencion": "list_items.done", "datos": {"list": "películas", "items": "Dune"}, "fuente": "claude-t1"}
+{"texto": "ya está el café, táchalo de la compra", "intencion": "list_items.done", "datos": {"list": "compra", "items": "café"}, "fuente": "claude-t1"}
+{"texto": "venga, tacha el detergente", "intencion": "list_items.done", "datos": {"items": "detergente"}, "fuente": "claude-t1"}
+{"texto": "marca las pilas como comprado", "intencion": "list_items.done", "datos": {"items": "pilas"}, "fuente": "claude-t1"}
+{"texto": "tacha Hollow Knight de la lista de juegos", "intencion": "list_items.done", "datos": {"list": "juegos", "items": "Hollow Knight"}, "fuente": "claude-t1"}
+{"texto": "¿puedes tachar las patatas de la compra?", "intencion": "list_items.done", "datos": {"list": "compra", "items": "patatas"}, "fuente": "claude-t1"}
+{"texto": "completa regalo para Marta en ideas", "intencion": "list_items.done", "datos": {"list": "ideas", "items": "regalo para Marta"}, "fuente": "claude-t1"}
+{"texto": "tacha las cebollas", "intencion": "list_items.done", "datos": {"items": "cebollas"}, "fuente": "claude-t1"}
+{"texto": "ya compré el aceite, márcalo", "intencion": "list_items.done", "datos": {"items": "aceite"}, "fuente": "claude-t1"}
+{"texto": "marca como hecho comprar entradas del concierto", "intencion": "list_items.done", "datos": {"items": "comprar entradas del concierto"}, "fuente": "claude-t1"}
+{"texto": "tacha los yogures de la lista de la compra", "intencion": "list_items.done", "datos": {"list": "compra", "items": "yogures"}, "fuente": "claude-t1"}
+{"texto": "táchame el papel higiénico", "intencion": "list_items.done", "datos": {"items": "papel higiénico"}, "fuente": "claude-t1"}
+{"texto": "¿qué listas tengo?", "intencion": "list_items.lists", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, dime mis listas", "intencion": "list_items.lists", "datos": {}, "fuente": "claude-t1"}
+{"texto": "enséñame las listas que tengo", "intencion": "list_items.lists", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿cuántas listas hay?", "intencion": "list_items.lists", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, ¿qué listas he creado?", "intencion": "list_items.lists", "datos": {}, "fuente": "claude-t1"}
+{"texto": "lista mis listas", "intencion": "list_items.lists", "datos": {}, "fuente": "claude-t1"}
+{"texto": "porfa, dime qué listas tengo apuntadas", "intencion": "list_items.lists", "datos": {}, "fuente": "claude-t1"}
+{"texto": "muéstrame todas mis listas", "intencion": "list_items.lists", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué listas hay?", "intencion": "list_items.lists", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, repasa las listas que tengo", "intencion": "list_items.lists", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿tengo alguna lista?", "intencion": "list_items.lists", "datos": {}, "fuente": "claude-t1"}
+{"texto": "léeme los nombres de mis listas", "intencion": "list_items.lists", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dime todas las listas", "intencion": "list_items.lists", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué listas tengo guardadas?", "intencion": "list_items.lists", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cuáles son mis listas", "intencion": "list_items.lists", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿me dices qué listas hay creadas?", "intencion": "list_items.lists", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quiero ver mis listas", "intencion": "list_items.lists", "datos": {}, "fuente": "claude-t1"}
+{"texto": "qué listas llevo", "intencion": "list_items.lists", "datos": {}, "fuente": "claude-t1"}
+{"texto": "repásame las listas, a ver cuáles hay", "intencion": "list_items.lists", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿cómo se llaman mis listas?", "intencion": "list_items.lists", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, pausa el Spotify", "intencion": "media_control.pause", "datos": {"source": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "pausa YouTube", "intencion": "media_control.pause", "datos": {"source": "YouTube"}, "fuente": "claude-t1"}
+{"texto": "pon en pausa", "intencion": "media_control.pause", "datos": {}, "fuente": "claude-t1"}
+{"texto": "para un momento la música, que me llaman", "intencion": "media_control.pause", "datos": {"music": true}, "fuente": "claude-t1"}
+{"texto": "pausa el vídeo", "intencion": "media_control.pause", "datos": {}, "fuente": "claude-t1"}
+{"texto": "porfa, pausa Netflix", "intencion": "media_control.pause", "datos": {"source": "Netflix"}, "fuente": "claude-t1"}
+{"texto": "a ver, pausa eso", "intencion": "media_control.pause", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pausa la canción", "intencion": "media_control.pause", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pausa Twitch", "intencion": "media_control.pause", "datos": {"source": "Twitch"}, "fuente": "claude-t1"}
+{"texto": "venga, pausa un segundo", "intencion": "media_control.pause", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pausa el Spotify, que viene mi madre", "intencion": "media_control.pause", "datos": {"source": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "¿puedes pausar la música?", "intencion": "media_control.pause", "datos": {"music": true}, "fuente": "claude-t1"}
+{"texto": "pausa lo que suena", "intencion": "media_control.pause", "datos": {}, "fuente": "claude-t1"}
+{"texto": "detén un momento YouTube", "intencion": "media_control.pause", "datos": {"source": "YouTube"}, "fuente": "claude-t1"}
+{"texto": "pausa el reproductor", "intencion": "media_control.pause", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pausa Disney+", "intencion": "media_control.pause", "datos": {"source": "Disney+"}, "fuente": "claude-t1"}
+{"texto": "silencia un rato la música, pausa", "intencion": "media_control.pause", "datos": {"music": true}, "fuente": "claude-t1"}
+{"texto": "pausa la música del Spotify", "intencion": "media_control.pause", "datos": {"source": "Spotify", "music": true}, "fuente": "claude-t1"}
+{"texto": "oye, reproduce el Spotify", "intencion": "media_control.play", "datos": {"source": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "reproduce YouTube", "intencion": "media_control.play", "datos": {"source": "YouTube"}, "fuente": "claude-t1"}
+{"texto": "pon un poco de música, anda", "intencion": "media_control.play", "datos": {"music": true}, "fuente": "claude-t1"}
+{"texto": "porfa, reanuda la música", "intencion": "media_control.play", "datos": {"music": true}, "fuente": "claude-t1"}
+{"texto": "a ver, reproduce", "intencion": "media_control.play", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pon el Spotify", "intencion": "media_control.play", "datos": {"source": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "sigue con la canción", "intencion": "media_control.play", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, pon música", "intencion": "media_control.play", "datos": {"music": true}, "fuente": "claude-t1"}
+{"texto": "reanuda el vídeo", "intencion": "media_control.play", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dale al play en Netflix", "intencion": "media_control.play", "datos": {"source": "Netflix"}, "fuente": "claude-t1"}
+{"texto": "¿me pones música?", "intencion": "media_control.play", "datos": {"music": true}, "fuente": "claude-t1"}
+{"texto": "continúa con la música", "intencion": "media_control.play", "datos": {"music": true}, "fuente": "claude-t1"}
+{"texto": "reproduce lo que estaba sonando", "intencion": "media_control.play", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pon Twitch", "intencion": "media_control.play", "datos": {"source": "Twitch"}, "fuente": "claude-t1"}
+{"texto": "reproduce el vídeo de YouTube", "intencion": "media_control.play", "datos": {"source": "YouTube"}, "fuente": "claude-t1"}
+{"texto": "quiero escuchar música", "intencion": "media_control.play", "datos": {"music": true}, "fuente": "claude-t1"}
+{"texto": "dale al play al Spotify", "intencion": "media_control.play", "datos": {"source": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "reanuda la reproducción", "intencion": "media_control.play", "datos": {}, "fuente": "claude-t1"}
+{"texto": "play pausa", "intencion": "media_control.play_pause", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, dale al play pausa", "intencion": "media_control.play_pause", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pausa o reproduce", "intencion": "media_control.play_pause", "datos": {}, "fuente": "claude-t1"}
+{"texto": "alterna entre play y pausa", "intencion": "media_control.play_pause", "datos": {}, "fuente": "claude-t1"}
+{"texto": "play pausa en Spotify", "intencion": "media_control.play_pause", "datos": {"source": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "dale al botón de play pausa", "intencion": "media_control.play_pause", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cambia entre reproducir y pausar", "intencion": "media_control.play_pause", "datos": {}, "fuente": "claude-t1"}
+{"texto": "play o pausa en YouTube", "intencion": "media_control.play_pause", "datos": {"source": "YouTube"}, "fuente": "claude-t1"}
+{"texto": "a ver, play pausa", "intencion": "media_control.play_pause", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, pausa o sigue", "intencion": "media_control.play_pause", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dale a play pausa a la música", "intencion": "media_control.play_pause", "datos": {"music": true}, "fuente": "claude-t1"}
+{"texto": "play pausa, porfa", "intencion": "media_control.play_pause", "datos": {}, "fuente": "claude-t1"}
+{"texto": "alterna la reproducción", "intencion": "media_control.play_pause", "datos": {}, "fuente": "claude-t1"}
+{"texto": "play pausa del Netflix", "intencion": "media_control.play_pause", "datos": {"source": "Netflix"}, "fuente": "claude-t1"}
+{"texto": "pausa si suena y reproduce si no", "intencion": "media_control.play_pause", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dale al play pausa del vídeo", "intencion": "media_control.play_pause", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pon play pausa", "intencion": "media_control.play_pause", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes darle al play pausa?", "intencion": "media_control.play_pause", "datos": {}, "fuente": "claude-t1"}
+{"texto": "play pausa en Twitch", "intencion": "media_control.play_pause", "datos": {"source": "Twitch"}, "fuente": "claude-t1"}
+{"texto": "reproduce o pausa la música", "intencion": "media_control.play_pause", "datos": {"music": true}, "fuente": "claude-t1"}
+{"texto": "oye, pasa a la siguiente", "intencion": "media_control.next", "datos": {}, "fuente": "claude-t1"}
+{"texto": "salta esta canción", "intencion": "media_control.next", "datos": {}, "fuente": "claude-t1"}
+{"texto": "siguiente tema", "intencion": "media_control.next", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, pon la siguiente canción de Spotify", "intencion": "media_control.next", "datos": {"source": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "pasa de canción", "intencion": "media_control.next", "datos": {}, "fuente": "claude-t1"}
+{"texto": "porfa, siguiente", "intencion": "media_control.next", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cambia de canción, esta no me gusta", "intencion": "media_control.next", "datos": {}, "fuente": "claude-t1"}
+{"texto": "salta al siguiente vídeo de YouTube", "intencion": "media_control.next", "datos": {"source": "YouTube"}, "fuente": "claude-t1"}
+{"texto": "venga, siguiente pista", "intencion": "media_control.next", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes pasar a la siguiente?", "intencion": "media_control.next", "datos": {}, "fuente": "claude-t1"}
+{"texto": "siguiente en el Spotify", "intencion": "media_control.next", "datos": {"source": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "pon otra canción", "intencion": "media_control.next", "datos": {}, "fuente": "claude-t1"}
+{"texto": "salta la canción", "intencion": "media_control.next", "datos": {}, "fuente": "claude-t1"}
+{"texto": "avanza a la siguiente", "intencion": "media_control.next", "datos": {}, "fuente": "claude-t1"}
+{"texto": "la siguiente, que esta ya me la sé", "intencion": "media_control.next", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pasa al siguiente tema de la música", "intencion": "media_control.next", "datos": {"music": true}, "fuente": "claude-t1"}
+{"texto": "next", "intencion": "media_control.next", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quita esta canción y pon la siguiente", "intencion": "media_control.next", "datos": {}, "fuente": "claude-t1"}
+{"texto": "siguiente, por favor", "intencion": "media_control.next", "datos": {}, "fuente": "claude-t1"}
+{"texto": "canción anterior", "intencion": "media_control.previous", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, vuelve a la anterior", "intencion": "media_control.previous", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pon la canción de antes", "intencion": "media_control.previous", "datos": {}, "fuente": "claude-t1"}
+{"texto": "tema anterior", "intencion": "media_control.previous", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, la anterior de Spotify", "intencion": "media_control.previous", "datos": {"source": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "vuelve a la canción anterior", "intencion": "media_control.previous", "datos": {}, "fuente": "claude-t1"}
+{"texto": "porfa, atrás una canción", "intencion": "media_control.previous", "datos": {}, "fuente": "claude-t1"}
+{"texto": "la anterior, que me gustaba más", "intencion": "media_control.previous", "datos": {}, "fuente": "claude-t1"}
+{"texto": "vuelve al vídeo anterior de YouTube", "intencion": "media_control.previous", "datos": {"source": "YouTube"}, "fuente": "claude-t1"}
+{"texto": "venga, pista anterior", "intencion": "media_control.previous", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes poner la anterior?", "intencion": "media_control.previous", "datos": {}, "fuente": "claude-t1"}
+{"texto": "anterior en el Spotify", "intencion": "media_control.previous", "datos": {"source": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "retrocede a la canción anterior", "intencion": "media_control.previous", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pon otra vez la de antes", "intencion": "media_control.previous", "datos": {}, "fuente": "claude-t1"}
+{"texto": "vuelve a la anterior de la música", "intencion": "media_control.previous", "datos": {"music": true}, "fuente": "claude-t1"}
+{"texto": "atrás", "intencion": "media_control.previous", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pon la anterior, anda", "intencion": "media_control.previous", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pasa a la canción anterior", "intencion": "media_control.previous", "datos": {}, "fuente": "claude-t1"}
+{"texto": "previous", "intencion": "media_control.previous", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quiero oír la anterior", "intencion": "media_control.previous", "datos": {}, "fuente": "claude-t1"}
+{"texto": "para la música", "intencion": "media_control.stop", "datos": {"music": true}, "fuente": "claude-t1"}
+{"texto": "oye, detén el Spotify", "intencion": "media_control.stop", "datos": {"source": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "para la reproducción", "intencion": "media_control.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "detén YouTube", "intencion": "media_control.stop", "datos": {"source": "YouTube"}, "fuente": "claude-t1"}
+{"texto": "para el vídeo", "intencion": "media_control.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "porfa, para la música del todo", "intencion": "media_control.stop", "datos": {"music": true}, "fuente": "claude-t1"}
+{"texto": "a ver, para eso", "intencion": "media_control.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "stop", "intencion": "media_control.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "para el Spotify", "intencion": "media_control.stop", "datos": {"source": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "detén la música", "intencion": "media_control.stop", "datos": {"music": true}, "fuente": "claude-t1"}
+{"texto": "venga, apaga la música", "intencion": "media_control.stop", "datos": {"music": true}, "fuente": "claude-t1"}
+{"texto": "para Netflix", "intencion": "media_control.stop", "datos": {"source": "Netflix"}, "fuente": "claude-t1"}
+{"texto": "¿puedes parar la música?", "intencion": "media_control.stop", "datos": {"music": true}, "fuente": "claude-t1"}
+{"texto": "detén lo que suena", "intencion": "media_control.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "para el reproductor", "intencion": "media_control.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "para el vídeo de YouTube", "intencion": "media_control.stop", "datos": {"source": "YouTube"}, "fuente": "claude-t1"}
+{"texto": "quita la música", "intencion": "media_control.stop", "datos": {"music": true}, "fuente": "claude-t1"}
+{"texto": "detén la reproducción", "intencion": "media_control.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "para Twitch", "intencion": "media_control.stop", "datos": {"source": "Twitch"}, "fuente": "claude-t1"}
+{"texto": "que pare la música ya", "intencion": "media_control.stop", "datos": {"music": true}, "fuente": "claude-t1"}
+{"texto": "activa el modo noche", "intencion": "mode.enter", "datos": {"mode": "noche"}, "fuente": "claude-t1"}
+{"texto": "oye, pon el modo trabajo", "intencion": "mode.enter", "datos": {"mode": "trabajo"}, "fuente": "claude-t1"}
+{"texto": "entra en modo privacidad", "intencion": "mode.enter", "datos": {"mode": "privacidad"}, "fuente": "claude-t1"}
+{"texto": "activa el modo trabajo", "intencion": "mode.enter", "datos": {"mode": "trabajo"}, "fuente": "claude-t1"}
+{"texto": "porfa, ponme el modo noche", "intencion": "mode.enter", "datos": {"mode": "noche"}, "fuente": "claude-t1"}
+{"texto": "modo privacidad", "intencion": "mode.enter", "datos": {"mode": "privacidad"}, "fuente": "claude-t1"}
+{"texto": "a ver, entra en modo trabajo", "intencion": "mode.enter", "datos": {"mode": "trabajo"}, "fuente": "claude-t1"}
+{"texto": "pon el modo noche, que me voy a dormir", "intencion": "mode.enter", "datos": {"mode": "noche"}, "fuente": "claude-t1"}
+{"texto": "activa la privacidad", "intencion": "mode.enter", "datos": {"mode": "privacidad"}, "fuente": "claude-t1"}
+{"texto": "vamos a trabajar, modo trabajo", "intencion": "mode.enter", "datos": {"mode": "trabajo"}, "fuente": "claude-t1"}
+{"texto": "venga, modo noche", "intencion": "mode.enter", "datos": {"mode": "noche"}, "fuente": "claude-t1"}
+{"texto": "¿puedes activar el modo privacidad?", "intencion": "mode.enter", "datos": {"mode": "privacidad"}, "fuente": "claude-t1"}
+{"texto": "cambia al modo trabajo", "intencion": "mode.enter", "datos": {"mode": "trabajo"}, "fuente": "claude-t1"}
+{"texto": "ponte en modo noche", "intencion": "mode.enter", "datos": {"mode": "noche"}, "fuente": "claude-t1"}
+{"texto": "entra en modo partida", "intencion": "mode.enter", "datos": {"mode": "partida"}, "fuente": "claude-t1"}
+{"texto": "activa el modo estudio", "intencion": "mode.enter", "datos": {"mode": "estudio"}, "fuente": "claude-t1"}
+{"texto": "pasa a modo privacidad", "intencion": "mode.enter", "datos": {"mode": "privacidad"}, "fuente": "claude-t1"}
+{"texto": "quiero el modo noche", "intencion": "mode.enter", "datos": {"mode": "noche"}, "fuente": "claude-t1"}
+{"texto": "activa el modo concentración", "intencion": "mode.enter", "datos": {"mode": "concentración"}, "fuente": "claude-t1"}
+{"texto": "modo trabajo, por favor", "intencion": "mode.enter", "datos": {"mode": "trabajo"}, "fuente": "claude-t1"}
+{"texto": "oye, quita el modo trabajo", "intencion": "mode.exit", "datos": {"mode": "trabajo"}, "fuente": "claude-t1"}
+{"texto": "desactiva el modo privacidad", "intencion": "mode.exit", "datos": {"mode": "privacidad"}, "fuente": "claude-t1"}
+{"texto": "sal del modo", "intencion": "mode.exit", "datos": {}, "fuente": "claude-t1"}
+{"texto": "porfa, desactiva el modo noche", "intencion": "mode.exit", "datos": {"mode": "noche"}, "fuente": "claude-t1"}
+{"texto": "quita el modo privacidad", "intencion": "mode.exit", "datos": {"mode": "privacidad"}, "fuente": "claude-t1"}
+{"texto": "a ver, sal del modo trabajo", "intencion": "mode.exit", "datos": {"mode": "trabajo"}, "fuente": "claude-t1"}
+{"texto": "ya no quiero el modo noche", "intencion": "mode.exit", "datos": {"mode": "noche"}, "fuente": "claude-t1"}
+{"texto": "vuelve al modo normal", "intencion": "mode.exit", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, sal de la privacidad", "intencion": "mode.exit", "datos": {"mode": "privacidad"}, "fuente": "claude-t1"}
+{"texto": "desactiva el modo", "intencion": "mode.exit", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes quitar el modo trabajo?", "intencion": "mode.exit", "datos": {"mode": "trabajo"}, "fuente": "claude-t1"}
+{"texto": "ya está, fuera del modo noche", "intencion": "mode.exit", "datos": {"mode": "noche"}, "fuente": "claude-t1"}
+{"texto": "sal del modo estudio", "intencion": "mode.exit", "datos": {"mode": "estudio"}, "fuente": "claude-t1"}
+{"texto": "termina el modo trabajo", "intencion": "mode.exit", "datos": {"mode": "trabajo"}, "fuente": "claude-t1"}
+{"texto": "quita el modo concentración", "intencion": "mode.exit", "datos": {"mode": "concentración"}, "fuente": "claude-t1"}
+{"texto": "deja el modo privacidad", "intencion": "mode.exit", "datos": {"mode": "privacidad"}, "fuente": "claude-t1"}
+{"texto": "desactiva el modo partida", "intencion": "mode.exit", "datos": {"mode": "partida"}, "fuente": "claude-t1"}
+{"texto": "vuelve a la normalidad, quita el modo", "intencion": "mode.exit", "datos": {}, "fuente": "claude-t1"}
+{"texto": "apaga el modo noche", "intencion": "mode.exit", "datos": {"mode": "noche"}, "fuente": "claude-t1"}
+{"texto": "¿en qué modo estás?", "intencion": "mode.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, ¿qué modo tienes puesto?", "intencion": "mode.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿estás en modo noche?", "intencion": "mode.status", "datos": {"mode": "noche"}, "fuente": "claude-t1"}
+{"texto": "dime el modo actual", "intencion": "mode.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿tienes el modo trabajo activado?", "intencion": "mode.status", "datos": {"mode": "trabajo"}, "fuente": "claude-t1"}
+{"texto": "a ver, ¿qué modo hay?", "intencion": "mode.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿está activo el modo privacidad?", "intencion": "mode.status", "datos": {"mode": "privacidad"}, "fuente": "claude-t1"}
+{"texto": "¿hay algún modo activado?", "intencion": "mode.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué modo está puesto ahora?", "intencion": "mode.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, dime en qué modo estás", "intencion": "mode.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿sigues en modo noche?", "intencion": "mode.status", "datos": {"mode": "noche"}, "fuente": "claude-t1"}
+{"texto": "¿estás en modo privacidad?", "intencion": "mode.status", "datos": {"mode": "privacidad"}, "fuente": "claude-t1"}
+{"texto": "qué modo tienes", "intencion": "mode.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿estás en algún modo?", "intencion": "mode.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿el modo trabajo está activo?", "intencion": "mode.status", "datos": {"mode": "trabajo"}, "fuente": "claude-t1"}
+{"texto": "¿en qué modo andas?", "intencion": "mode.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "comprueba el modo", "intencion": "mode.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "porfa, ¿en qué modo estamos?", "intencion": "mode.status", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿sigue el modo estudio puesto?", "intencion": "mode.status", "datos": {"mode": "estudio"}, "fuente": "claude-t1"}
+{"texto": "dime si estás en modo partida", "intencion": "mode.status", "datos": {"mode": "partida"}, "fuente": "claude-t1"}
+{"texto": "mueve las fotos de Descargas a Imágenes", "intencion": "move_files", "datos": {"folder": "Descargas", "kind": "images", "destination": "Imágenes"}, "fuente": "claude-t1"}
+{"texto": "oye, mueve los pdf de Documentos al Escritorio", "intencion": "move_files", "datos": {"folder": "Documentos", "extension": "pdf", "destination": "Escritorio"}, "fuente": "claude-t1"}
+{"texto": "mueve todo lo de Descargas a Documentos", "intencion": "move_files", "datos": {"folder": "Descargas", "all": true, "destination": "Documentos"}, "fuente": "claude-t1"}
+{"texto": "pasa los tres últimos archivos de Descargas al Escritorio", "intencion": "move_files", "datos": {"folder": "Descargas", "newest": 3, "destination": "Escritorio"}, "fuente": "claude-t1"}
+{"texto": "mueve los vídeos del Escritorio a Vídeos", "intencion": "move_files", "datos": {"folder": "Escritorio", "kind": "videos", "destination": "Vídeos"}, "fuente": "claude-t1"}
+{"texto": "porfa, mueve el archivo CV.pdf de Documentos a Descargas", "intencion": "move_files", "datos": {"folder": "Documentos", "names": "CV.pdf", "destination": "Descargas"}, "fuente": "claude-t1"}
+{"texto": "muévelo al Escritorio", "intencion": "move_files", "datos": {"destination": "Escritorio"}, "fuente": "claude-t1"}
+{"texto": "mueve las canciones de Descargas a Música", "intencion": "move_files", "datos": {"folder": "Descargas", "kind": "audio", "destination": "Música"}, "fuente": "claude-t1"}
+{"texto": "a ver, mueve los instaladores de Descargas a Documentos", "intencion": "move_files", "datos": {"folder": "Descargas", "kind": "installers", "destination": "Documentos"}, "fuente": "claude-t1"}
+{"texto": "mueve los documentos del Escritorio a la carpeta Trabajo", "intencion": "move_files", "datos": {"folder": "Escritorio", "kind": "documents", "destination": "Trabajo"}, "fuente": "claude-t1"}
+{"texto": "mueve los zip de Descargas a Copias", "intencion": "move_files", "datos": {"folder": "Descargas", "extension": "zip", "destination": "Copias"}, "fuente": "claude-t1"}
+{"texto": "mueve el último archivo de Documentos al Escritorio", "intencion": "move_files", "datos": {"folder": "Documentos", "newest": 1, "destination": "Escritorio"}, "fuente": "claude-t1"}
+{"texto": "mueve todos los archivos de Imágenes a Fotos", "intencion": "move_files", "datos": {"folder": "Imágenes", "all": true, "destination": "Fotos"}, "fuente": "claude-t1"}
+{"texto": "venga, pasa las imágenes del Escritorio a Imágenes", "intencion": "move_files", "datos": {"folder": "Escritorio", "kind": "images", "destination": "Imágenes"}, "fuente": "claude-t1"}
+{"texto": "mueve presupuesto.xlsx de Documentos a Descargas", "intencion": "move_files", "datos": {"folder": "Documentos", "names": "presupuesto.xlsx", "destination": "Descargas"}, "fuente": "claude-t1"}
+{"texto": "¿puedes mover los png de Descargas al Escritorio?", "intencion": "move_files", "datos": {"folder": "Descargas", "extension": "png", "destination": "Escritorio"}, "fuente": "claude-t1"}
+{"texto": "mueve las carpetas de Documentos a Copias", "intencion": "move_files", "datos": {"folder": "Documentos", "kind": "folders", "destination": "Copias"}, "fuente": "claude-t1"}
+{"texto": "mueve los cinco últimos de Descargas a Documentos", "intencion": "move_files", "datos": {"folder": "Descargas", "newest": 5, "destination": "Documentos"}, "fuente": "claude-t1"}
+{"texto": "pasa los mp3 de Música a Descargas", "intencion": "move_files", "datos": {"folder": "Música", "extension": "mp3", "destination": "Descargas"}, "fuente": "claude-t1"}
+{"texto": "mueve los comprimidos de Descargas a la carpeta Backups", "intencion": "move_files", "datos": {"folder": "Descargas", "kind": "archives", "destination": "Backups"}, "fuente": "claude-t1"}
+{"texto": "¿qué suena ahora?", "intencion": "now_playing", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dime qué canción está sonando", "intencion": "now_playing", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, ¿qué estoy escuchando?", "intencion": "now_playing", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿cómo se llama esta canción?", "intencion": "now_playing", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué tema es este?", "intencion": "now_playing", "datos": {}, "fuente": "claude-t1"}
+{"texto": "porfa, dime qué suena", "intencion": "now_playing", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿quién canta esto?", "intencion": "now_playing", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué hay puesto en la música?", "intencion": "now_playing", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, ¿qué canción tengo?", "intencion": "now_playing", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué disco es este?", "intencion": "now_playing", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dime qué estoy escuchando", "intencion": "now_playing", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué es lo que suena ahora mismo?", "intencion": "now_playing", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿de quién es esta canción?", "intencion": "now_playing", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué reproduce el Spotify ahora?", "intencion": "now_playing", "datos": {}, "fuente": "claude-t1"}
+{"texto": "qué canción es", "intencion": "now_playing", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿me dices qué suena?", "intencion": "now_playing", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué pista es esta?", "intencion": "now_playing", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿cuál es la canción que suena?", "intencion": "now_playing", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, habla más rápido", "intencion": "nyx_control", "datos": {"setting": "velocidad de la voz", "value": "más rápido"}, "fuente": "claude-t1"}
+{"texto": "hazte más grande", "intencion": "nyx_control", "datos": {"setting": "tamaño", "value": "más grande"}, "fuente": "claude-t1"}
+{"texto": "cuando juegue, solo por voz", "intencion": "nyx_control", "datos": {"setting": "modo partida", "value": "solo por voz"}, "fuente": "claude-t1"}
+{"texto": "cambia tu color a rojo", "intencion": "nyx_control", "datos": {"setting": "color", "value": "rojo"}, "fuente": "claude-t1"}
+{"texto": "porfa, pon la calidad del cristal al mínimo", "intencion": "nyx_control", "datos": {"setting": "calidad del cristal", "value": "mínimo"}, "fuente": "claude-t1"}
+{"texto": "sube la sensibilidad", "intencion": "nyx_control", "datos": {"setting": "sensibilidad", "value": "sube"}, "fuente": "claude-t1"}
+{"texto": "baja tu sensibilidad", "intencion": "nyx_control", "datos": {"setting": "sensibilidad", "value": "baja"}, "fuente": "claude-t1"}
+{"texto": "a ver, responde siempre en voz", "intencion": "nyx_control", "datos": {"setting": "respuestas habladas", "value": "siempre"}, "fuente": "claude-t1"}
+{"texto": "deja de responder en voz alta", "intencion": "nyx_control", "datos": {"setting": "respuestas habladas"}, "fuente": "claude-t1"}
+{"texto": "cuando escriba, contéstame también hablando", "intencion": "nyx_control", "datos": {"setting": "voz al escribir", "value": "hablando"}, "fuente": "claude-t1"}
+{"texto": "pon la ciudad en Sevilla", "intencion": "nyx_control", "datos": {"setting": "ciudad", "value": "Sevilla"}, "fuente": "claude-t1"}
+{"texto": "en partida, que el cerebro vaya solo con órdenes", "intencion": "nyx_control", "datos": {"setting": "cerebro en partida", "value": "solo con órdenes"}, "fuente": "claude-t1"}
+{"texto": "tono de los paneles más oscuro", "intencion": "nyx_control", "datos": {"setting": "tono de los paneles", "value": "más oscuro"}, "fuente": "claude-t1"}
+{"texto": "venga, ponte de color morado", "intencion": "nyx_control", "datos": {"setting": "color", "value": "morado"}, "fuente": "claude-t1"}
+{"texto": "habla un poco más lento", "intencion": "nyx_control", "datos": {"setting": "velocidad de la voz", "value": "más lento"}, "fuente": "claude-t1"}
+{"texto": "hazte muy grande", "intencion": "nyx_control", "datos": {"setting": "tamaño", "value": "muy grande"}, "fuente": "claude-t1"}

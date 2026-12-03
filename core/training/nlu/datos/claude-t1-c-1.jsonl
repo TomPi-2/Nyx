@@ -1,0 +1,292 @@
+{"texto": "cuéntame qué hace el modo partida", "intencion": "nyx_info", "datos": {"topic": "modo partida"}, "fuente": "claude-t1"}
+{"texto": "oye, ¿qué es eso de la privacidad en Nyx?", "intencion": "nyx_info", "datos": {"topic": "privacidad"}, "fuente": "claude-t1"}
+{"texto": "a ver, explícame cómo funcionan los ajustes", "intencion": "nyx_info", "datos": {"topic": "ajustes"}, "fuente": "claude-t1"}
+{"texto": "¿para qué sirve el modo noche?", "intencion": "nyx_info", "datos": {"topic": "modo noche"}, "fuente": "claude-t1"}
+{"texto": "háblame de Tepnyx", "intencion": "nyx_info", "datos": {"topic": "Tepnyx"}, "fuente": "claude-t1"}
+{"texto": "¿qué es Tepnyx exactamente?", "intencion": "nyx_info", "datos": {"topic": "Tepnyx"}, "fuente": "claude-t1"}
+{"texto": "dime qué puedes hacer con las extensiones", "intencion": "nyx_info", "datos": {"topic": "extensiones"}, "fuente": "claude-t1"}
+{"texto": "explícame el modo privacidad, porfa", "intencion": "nyx_info", "datos": {"topic": "modo privacidad"}, "fuente": "claude-t1"}
+{"texto": "¿qué datos guardas de mí?", "intencion": "nyx_info", "datos": {"topic": "datos"}, "fuente": "claude-t1"}
+{"texto": "cuéntame cosas de tu cerebro", "intencion": "nyx_info", "datos": {"topic": "cerebro"}, "fuente": "claude-t1"}
+{"texto": "¿qué hace la opción de apariencia?", "intencion": "nyx_info", "datos": {"topic": "apariencia"}, "fuente": "claude-t1"}
+{"texto": "venga, explícame cómo funciona la activación por voz", "intencion": "nyx_info", "datos": {"topic": "activación por voz"}, "fuente": "claude-t1"}
+{"texto": "¿cómo funcionan los modos?", "intencion": "nyx_info", "datos": {"topic": "modos"}, "fuente": "claude-t1"}
+{"texto": "quiero saber qué hace la caché", "intencion": "nyx_info", "datos": {"topic": "caché"}, "fuente": "claude-t1"}
+{"texto": "explícame lo de tu voz", "intencion": "nyx_info", "datos": {"topic": "voz"}, "fuente": "claude-t1"}
+{"texto": "¿qué sabes hacer? cuéntame", "intencion": "nyx_info", "datos": {}, "fuente": "claude-t1"}
+{"texto": "háblame un poco de ti, ¿qué eres?", "intencion": "nyx_info", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, ¿qué es Sorty?", "intencion": "nyx_info", "datos": {"topic": "Sorty"}, "fuente": "claude-t1"}
+{"texto": "¿y Decider qué es? cuéntame algo", "intencion": "nyx_info", "datos": {"topic": "Decider"}, "fuente": "claude-t1"}
+{"texto": "explícame para qué sirven las respuestas", "intencion": "nyx_info", "datos": {"topic": "respuestas"}, "fuente": "claude-t1"}
+{"texto": "reinicia Nyx", "intencion": "nyx_restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, reiníciate un momento", "intencion": "nyx_restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "vuelve a arrancarte", "intencion": "nyx_restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "reinicia el asistente", "intencion": "nyx_restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "te has quedado pillada, reiníciate", "intencion": "nyx_restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes reiniciarte?", "intencion": "nyx_restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "reinicia tu núcleo", "intencion": "nyx_restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "reiníciate, porfa, que no me haces caso", "intencion": "nyx_restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "haz un reinicio de ti misma", "intencion": "nyx_restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "reinicia el asistente de voz", "intencion": "nyx_restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, reinicia Nyx a ver si va mejor", "intencion": "nyx_restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "necesito que te reinicies", "intencion": "nyx_restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "reiníciate, anda", "intencion": "nyx_restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿te puedes reiniciar un segundito?", "intencion": "nyx_restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ahora reiníciate", "intencion": "nyx_restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "arráncate otra vez tú sola", "intencion": "nyx_restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "reinicia el programa de Nyx", "intencion": "nyx_restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "refréscate, reinicia tu servicio", "intencion": "nyx_restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, que vuelvas a empezar, reiníciate", "intencion": "nyx_restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "reinicia Nyx porfa, que va muy lenta", "intencion": "nyx_restart", "datos": {}, "fuente": "claude-t1"}
+{"texto": "abre Discord", "intencion": "open_app", "datos": {"name": "Discord"}, "fuente": "claude-t1"}
+{"texto": "oye, ábreme el Chrome", "intencion": "open_app", "datos": {"name": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "lanza Valorant", "intencion": "open_app", "datos": {"name": "Valorant"}, "fuente": "claude-t1"}
+{"texto": "ponme el Rocket League", "intencion": "open_app", "datos": {"name": "Rocket League"}, "fuente": "claude-t1"}
+{"texto": "¿me abres Steam, porfa?", "intencion": "open_app", "datos": {"name": "Steam"}, "fuente": "claude-t1"}
+{"texto": "arranca el Minecraft", "intencion": "open_app", "datos": {"name": "Minecraft"}, "fuente": "claude-t1"}
+{"texto": "venga, abre el lol", "intencion": "open_app", "datos": {"name": "lol"}, "fuente": "claude-t1"}
+{"texto": "quiero jugar al Fortnite, ábrelo", "intencion": "open_app", "datos": {"name": "Fortnite"}, "fuente": "claude-t1"}
+{"texto": "inicia OBS", "intencion": "open_app", "datos": {"name": "OBS"}, "fuente": "claude-t1"}
+{"texto": "a ver, abre Spotify y tráelo al frente", "intencion": "open_app", "datos": {"name": "Spotify", "focus": true}, "fuente": "claude-t1"}
+{"texto": "ábreme Word", "intencion": "open_app", "datos": {"name": "Word"}, "fuente": "claude-t1"}
+{"texto": "pon el Telegram", "intencion": "open_app", "datos": {"name": "Telegram"}, "fuente": "claude-t1"}
+{"texto": "¿puedes abrir Photoshop?", "intencion": "open_app", "datos": {"name": "Photoshop"}, "fuente": "claude-t1"}
+{"texto": "abre la app de WhatsApp", "intencion": "open_app", "datos": {"name": "WhatsApp"}, "fuente": "claude-t1"}
+{"texto": "ejecuta el Visual Studio Code", "intencion": "open_app", "datos": {"name": "Visual Studio Code"}, "fuente": "claude-t1"}
+{"texto": "abre el administrador de tareas", "intencion": "open_app", "datos": {"name": "administrador de tareas"}, "fuente": "claude-t1"}
+{"texto": "oye, que quiero el Apex, ábrelo", "intencion": "open_app", "datos": {"name": "Apex"}, "fuente": "claude-t1"}
+{"texto": "abre Excel", "intencion": "open_app", "datos": {"name": "Excel"}, "fuente": "claude-t1"}
+{"texto": "enséñame los ajustes de partida tuyos", "intencion": "open_nyx_settings", "datos": {"section": "partida"}, "fuente": "claude-t1"}
+{"texto": "abre tus ajustes de voz", "intencion": "open_nyx_settings", "datos": {"section": "voz"}, "fuente": "claude-t1"}
+{"texto": "quiero cambiar tu apariencia, ábreme esos ajustes", "intencion": "open_nyx_settings", "datos": {"section": "apariencia"}, "fuente": "claude-t1"}
+{"texto": "enséñame tu configuración", "intencion": "open_nyx_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, ve a los ajustes de privacidad de Nyx", "intencion": "open_nyx_settings", "datos": {"section": "privacidad"}, "fuente": "claude-t1"}
+{"texto": "abre los ajustes de las extensiones", "intencion": "open_nyx_settings", "datos": {"section": "extensiones"}, "fuente": "claude-t1"}
+{"texto": "llévame a tus ajustes de activación", "intencion": "open_nyx_settings", "datos": {"section": "activacion"}, "fuente": "claude-t1"}
+{"texto": "quiero tocar lo del cerebro en tus ajustes", "intencion": "open_nyx_settings", "datos": {"section": "cerebro"}, "fuente": "claude-t1"}
+{"texto": "abre tus ajustes de modos, porfa", "intencion": "open_nyx_settings", "datos": {"section": "modos"}, "fuente": "claude-t1"}
+{"texto": "pon la sección de respuestas de tus ajustes", "intencion": "open_nyx_settings", "datos": {"section": "respuestas"}, "fuente": "claude-t1"}
+{"texto": "ajustes de caché de Nyx", "intencion": "open_nyx_settings", "datos": {"section": "cache"}, "fuente": "claude-t1"}
+{"texto": "abre tu ayuda", "intencion": "open_nyx_settings", "datos": {"section": "ayuda"}, "fuente": "claude-t1"}
+{"texto": "tus ajustes generales, venga", "intencion": "open_nyx_settings", "datos": {"section": "general"}, "fuente": "claude-t1"}
+{"texto": "¿me abres la configuración de Nyx?", "intencion": "open_nyx_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quiero cambiarte la voz, abre tus ajustes de voz", "intencion": "open_nyx_settings", "datos": {"section": "voz"}, "fuente": "claude-t1"}
+{"texto": "abre las opciones del modo partida de Nyx", "intencion": "open_nyx_settings", "datos": {"section": "partida"}, "fuente": "claude-t1"}
+{"texto": "enséñame los ajustes de apariencia tuyos", "intencion": "open_nyx_settings", "datos": {"section": "apariencia"}, "fuente": "claude-t1"}
+{"texto": "ábreme la parte de privacidad de tus ajustes", "intencion": "open_nyx_settings", "datos": {"section": "privacidad"}, "fuente": "claude-t1"}
+{"texto": "oye, tus ajustes de extensiones", "intencion": "open_nyx_settings", "datos": {"section": "extensiones"}, "fuente": "claude-t1"}
+{"texto": "oye, abre el Escritorio", "intencion": "open_path", "datos": {"target": "Escritorio"}, "fuente": "claude-t1"}
+{"texto": "enséñame la carpeta de Imágenes", "intencion": "open_path", "datos": {"target": "Imágenes"}, "fuente": "claude-t1"}
+{"texto": "abre mi carpeta de Música", "intencion": "open_path", "datos": {"target": "Música"}, "fuente": "claude-t1"}
+{"texto": "ve a la carpeta Vídeos", "intencion": "open_path", "datos": {"target": "Vídeos"}, "fuente": "claude-t1"}
+{"texto": "¿me abres la carpeta de Capturas?", "intencion": "open_path", "datos": {"target": "Capturas"}, "fuente": "claude-t1"}
+{"texto": "abre la carpeta de Proyectos", "intencion": "open_path", "datos": {"target": "Proyectos"}, "fuente": "claude-t1"}
+{"texto": "a ver, ábreme Facturas", "intencion": "open_path", "datos": {"target": "Facturas"}, "fuente": "claude-t1"}
+{"texto": "abre la carpeta Juegos", "intencion": "open_path", "datos": {"target": "Juegos"}, "fuente": "claude-t1"}
+{"texto": "muéstrame la carpeta de Fotos", "intencion": "open_path", "datos": {"target": "Fotos"}, "fuente": "claude-t1"}
+{"texto": "abre el explorador en Descargas y ponlo delante", "intencion": "open_path", "datos": {"target": "Descargas", "focus": true}, "fuente": "claude-t1"}
+{"texto": "abre la carpeta del Instituto", "intencion": "open_path", "datos": {"target": "Instituto"}, "fuente": "claude-t1"}
+{"texto": "venga, la carpeta de Trabajo", "intencion": "open_path", "datos": {"target": "Trabajo"}, "fuente": "claude-t1"}
+{"texto": "abre la carpeta Mods del Minecraft", "intencion": "open_path", "datos": {"target": "Mods"}, "fuente": "claude-t1"}
+{"texto": "quiero ver la carpeta Recetas", "intencion": "open_path", "datos": {"target": "Recetas"}, "fuente": "claude-t1"}
+{"texto": "abre Escritorio, porfa", "intencion": "open_path", "datos": {"target": "Escritorio"}, "fuente": "claude-t1"}
+{"texto": "ábreme la carpeta de Documentos, que busco una cosa", "intencion": "open_path", "datos": {"target": "Documentos"}, "fuente": "claude-t1"}
+{"texto": "abre la carpeta de Clips", "intencion": "open_path", "datos": {"target": "Clips"}, "fuente": "claude-t1"}
+{"texto": "llévame a la carpeta Backups", "intencion": "open_path", "datos": {"target": "Backups"}, "fuente": "claude-t1"}
+{"texto": "ajustes de sonido, porfa", "intencion": "open_settings", "datos": {"page": "sonido"}, "fuente": "claude-t1"}
+{"texto": "abre la configuración del wifi", "intencion": "open_settings", "datos": {"page": "wifi"}, "fuente": "claude-t1"}
+{"texto": "oye, ábreme los ajustes de Bluetooth", "intencion": "open_settings", "datos": {"page": "Bluetooth"}, "fuente": "claude-t1"}
+{"texto": "quiero cambiar la resolución, abre los ajustes de pantalla", "intencion": "open_settings", "datos": {"page": "pantalla"}, "fuente": "claude-t1"}
+{"texto": "configuración del ratón", "intencion": "open_settings", "datos": {"page": "ratón"}, "fuente": "claude-t1"}
+{"texto": "abre las notificaciones de Windows", "intencion": "open_settings", "datos": {"page": "notificaciones"}, "fuente": "claude-t1"}
+{"texto": "enséñame los ajustes de batería", "intencion": "open_settings", "datos": {"page": "batería"}, "fuente": "claude-t1"}
+{"texto": "abre los ajustes del fondo de pantalla", "intencion": "open_settings", "datos": {"page": "fondo de pantalla"}, "fuente": "claude-t1"}
+{"texto": "a ver, las actualizaciones de Windows", "intencion": "open_settings", "datos": {"page": "actualizaciones"}, "fuente": "claude-t1"}
+{"texto": "ábreme los ajustes de red", "intencion": "open_settings", "datos": {"page": "red"}, "fuente": "claude-t1"}
+{"texto": "ajustes del teclado", "intencion": "open_settings", "datos": {"page": "teclado"}, "fuente": "claude-t1"}
+{"texto": "abre la configuración de las impresoras", "intencion": "open_settings", "datos": {"page": "impresoras"}, "fuente": "claude-t1"}
+{"texto": "¿me abres la configuración de almacenamiento?", "intencion": "open_settings", "datos": {"page": "almacenamiento"}, "fuente": "claude-t1"}
+{"texto": "abre los ajustes de apps instaladas", "intencion": "open_settings", "datos": {"page": "apps instaladas"}, "fuente": "claude-t1"}
+{"texto": "ajustes de privacidad de Windows", "intencion": "open_settings", "datos": {"page": "privacidad"}, "fuente": "claude-t1"}
+{"texto": "quiero cambiar el micrófono, abre los ajustes de sonido", "intencion": "open_settings", "datos": {"page": "sonido"}, "fuente": "claude-t1"}
+{"texto": "abre la configuración de Windows", "intencion": "open_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ábreme los ajustes del sistema", "intencion": "open_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ajustes de energía y suspensión", "intencion": "open_settings", "datos": {"page": "energía"}, "fuente": "claude-t1"}
+{"texto": "oye, ábreme Twitch", "intencion": "open_url", "datos": {"target": "Twitch"}, "fuente": "claude-t1"}
+{"texto": "ve a Netflix", "intencion": "open_url", "datos": {"target": "Netflix"}, "fuente": "claude-t1"}
+{"texto": "abre Gmail en el navegador", "intencion": "open_url", "datos": {"target": "Gmail"}, "fuente": "claude-t1"}
+{"texto": "ábreme GitHub, porfa", "intencion": "open_url", "datos": {"target": "GitHub"}, "fuente": "claude-t1"}
+{"texto": "mete la Wikipedia", "intencion": "open_url", "datos": {"target": "Wikipedia"}, "fuente": "claude-t1"}
+{"texto": "abre Reddit", "intencion": "open_url", "datos": {"target": "Reddit"}, "fuente": "claude-t1"}
+{"texto": "quiero entrar en Amazon", "intencion": "open_url", "datos": {"target": "Amazon"}, "fuente": "claude-t1"}
+{"texto": "abre la web de Marca", "intencion": "open_url", "datos": {"target": "Marca"}, "fuente": "claude-t1"}
+{"texto": "ábreme tepnyx.com", "intencion": "open_url", "datos": {"target": "tepnyx.com"}, "fuente": "claude-t1"}
+{"texto": "abre Google Maps", "intencion": "open_url", "datos": {"target": "Google Maps"}, "fuente": "claude-t1"}
+{"texto": "abre WhatsApp Web", "intencion": "open_url", "datos": {"target": "WhatsApp Web"}, "fuente": "claude-t1"}
+{"texto": "venga, abre Idealista", "intencion": "open_url", "datos": {"target": "Idealista"}, "fuente": "claude-t1"}
+{"texto": "ve a la página de Filmin", "intencion": "open_url", "datos": {"target": "Filmin"}, "fuente": "claude-t1"}
+{"texto": "abre elpais.com", "intencion": "open_url", "datos": {"target": "elpais.com"}, "fuente": "claude-t1"}
+{"texto": "abre Twitter y ponlo al frente", "intencion": "open_url", "datos": {"target": "Twitter", "focus": true}, "fuente": "claude-t1"}
+{"texto": "¿me abres Disney Plus?", "intencion": "open_url", "datos": {"target": "Disney Plus"}, "fuente": "claude-t1"}
+{"texto": "abre la página de Mercadona", "intencion": "open_url", "datos": {"target": "Mercadona"}, "fuente": "claude-t1"}
+{"texto": "entra en Stack Overflow", "intencion": "open_url", "datos": {"target": "Stack Overflow"}, "fuente": "claude-t1"}
+{"texto": "abre la web de Renfe", "intencion": "open_url", "datos": {"target": "Renfe"}, "fuente": "claude-t1"}
+{"texto": "¿qué tienes pendiente?", "intencion": "pending.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, ¿qué cosas tienes en cola?", "intencion": "pending.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dime lo que has dejado para luego", "intencion": "pending.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué tienes diferido de la partida?", "intencion": "pending.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, ¿qué te quedaba por hacer?", "intencion": "pending.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "lista lo pendiente", "intencion": "pending.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿me enseñas lo que está pendiente?", "intencion": "pending.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿has dejado algo pendiente mientras jugaba?", "intencion": "pending.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "qué órdenes tienes aplazadas", "intencion": "pending.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué queda en la lista de pendientes?", "intencion": "pending.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, léeme lo pendiente", "intencion": "pending.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿tienes algo guardado para cuando acabe la partida?", "intencion": "pending.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dime qué hay en espera", "intencion": "pending.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué te falta por hacer cuando termine de jugar?", "intencion": "pending.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "enséñame las cosas diferidas", "intencion": "pending.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, ¿hay algo pendiente de lo que te pedí?", "intencion": "pending.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué pendientes llevas?", "intencion": "pending.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dime todo lo que tienes pendiente, porfa", "intencion": "pending.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿y lo que habías dejado para después?", "intencion": "pending.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "repasa lo que tienes en cola", "intencion": "pending.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cancela lo pendiente", "intencion": "pending.cancel", "datos": {}, "fuente": "claude-t1"}
+{"texto": "olvídate de todo lo que tenías pendiente", "intencion": "pending.cancel", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, borra la cola de pendientes", "intencion": "pending.cancel", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cancela lo del volumen que dejaste para luego", "intencion": "pending.cancel", "datos": {"which": "volumen"}, "fuente": "claude-t1"}
+{"texto": "quita lo de abrir Spotify de los pendientes", "intencion": "pending.cancel", "datos": {"which": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "descarta todo lo diferido", "intencion": "pending.cancel", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ya no quiero lo pendiente, cancélalo", "intencion": "pending.cancel", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cancela lo de las capturas que tenías en cola", "intencion": "pending.cancel", "datos": {"which": "capturas"}, "fuente": "claude-t1"}
+{"texto": "venga, vacía los pendientes", "intencion": "pending.cancel", "datos": {}, "fuente": "claude-t1"}
+{"texto": "anula lo que tenías aplazado", "intencion": "pending.cancel", "datos": {}, "fuente": "claude-t1"}
+{"texto": "no hagas nada de lo que dejaste para después", "intencion": "pending.cancel", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quita de la cola lo del brillo", "intencion": "pending.cancel", "datos": {"which": "brillo"}, "fuente": "claude-t1"}
+{"texto": "cancela eso de abrir Discord que estaba pendiente", "intencion": "pending.cancel", "datos": {"which": "Discord"}, "fuente": "claude-t1"}
+{"texto": "¿puedes cancelar todo lo que tienes pendiente?", "intencion": "pending.cancel", "datos": {}, "fuente": "claude-t1"}
+{"texto": "elimina los pendientes de la partida", "intencion": "pending.cancel", "datos": {}, "fuente": "claude-t1"}
+{"texto": "tira lo que tengas en espera", "intencion": "pending.cancel", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cancela lo de la carpeta Descargas que dejaste pendiente", "intencion": "pending.cancel", "datos": {"which": "Descargas"}, "fuente": "claude-t1"}
+{"texto": "borra lo diferido, porfa", "intencion": "pending.cancel", "datos": {}, "fuente": "claude-t1"}
+{"texto": "deja sin efecto lo del wifi que estaba en cola", "intencion": "pending.cancel", "datos": {"which": "wifi"}, "fuente": "claude-t1"}
+{"texto": "olvida los pendientes", "intencion": "pending.cancel", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué apps están usando el micrófono?", "intencion": "privacy_check", "datos": {"device": "microphone"}, "fuente": "claude-t1"}
+{"texto": "oye, ¿quién está usando la cámara ahora mismo?", "intencion": "privacy_check", "datos": {"device": "camera", "when": "now"}, "fuente": "claude-t1"}
+{"texto": "¿qué ha usado la cámara hoy?", "intencion": "privacy_check", "datos": {"device": "camera", "when": "today"}, "fuente": "claude-t1"}
+{"texto": "dime qué programas han usado el micro esta semana", "intencion": "privacy_check", "datos": {"device": "microphone", "when": "recent"}, "fuente": "claude-t1"}
+{"texto": "¿hay alguien escuchándome ahora?", "intencion": "privacy_check", "datos": {"device": "microphone", "when": "now"}, "fuente": "claude-t1"}
+{"texto": "revisa la privacidad: micrófono y cámara", "intencion": "privacy_check", "datos": {"device": "both"}, "fuente": "claude-t1"}
+{"texto": "¿qué apps usan el micrófono o la cámara ahora?", "intencion": "privacy_check", "datos": {"device": "both", "when": "now"}, "fuente": "claude-t1"}
+{"texto": "a ver, ¿qué ha usado el micro hoy?", "intencion": "privacy_check", "datos": {"device": "microphone", "when": "today"}, "fuente": "claude-t1"}
+{"texto": "¿alguna app me está grabando?", "intencion": "privacy_check", "datos": {}, "fuente": "claude-t1"}
+{"texto": "me ha saltado la luz de la cámara, ¿qué la está usando?", "intencion": "privacy_check", "datos": {"device": "camera", "when": "now"}, "fuente": "claude-t1"}
+{"texto": "¿qué aplicaciones han accedido a la cámara últimamente?", "intencion": "privacy_check", "datos": {"device": "camera", "when": "recent"}, "fuente": "claude-t1"}
+{"texto": "comprueba la privacidad", "intencion": "privacy_check", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿quién ha tocado el micrófono y la cámara hoy?", "intencion": "privacy_check", "datos": {"device": "both", "when": "today"}, "fuente": "claude-t1"}
+{"texto": "oye, ¿Discord está usando el micro?", "intencion": "privacy_check", "datos": {"device": "microphone"}, "fuente": "claude-t1"}
+{"texto": "dime qué apps han usado la cámara y el micrófono en los últimos días", "intencion": "privacy_check", "datos": {"device": "both", "when": "recent"}, "fuente": "claude-t1"}
+{"texto": "¿alguien está mirando por mi webcam?", "intencion": "privacy_check", "datos": {"device": "camera", "when": "now"}, "fuente": "claude-t1"}
+{"texto": "revisa quién usa el micro ahora mismo", "intencion": "privacy_check", "datos": {"device": "microphone", "when": "now"}, "fuente": "claude-t1"}
+{"texto": "¿qué programas usan la webcam?", "intencion": "privacy_check", "datos": {"device": "camera"}, "fuente": "claude-t1"}
+{"texto": "venga, chequeo de privacidad del micrófono de hoy", "intencion": "privacy_check", "datos": {"device": "microphone", "when": "today"}, "fuente": "claude-t1"}
+{"texto": "¿se ha usado mi cámara estos días?", "intencion": "privacy_check", "datos": {"device": "camera", "when": "recent"}, "fuente": "claude-t1"}
+{"texto": "léeme lo que tengo seleccionado", "intencion": "read_text", "datos": {"source": "selection"}, "fuente": "claude-t1"}
+{"texto": "resúmeme este texto seleccionado", "intencion": "read_text", "datos": {"source": "selection"}, "fuente": "claude-t1"}
+{"texto": "oye, traduce lo que tengo marcado en pantalla", "intencion": "read_text", "datos": {"source": "selection"}, "fuente": "claude-t1"}
+{"texto": "lee el PDF contrato de la carpeta Descargas", "intencion": "read_text", "datos": {"source": "document", "file": "contrato", "folder": "Descargas", "kind": "pdf"}, "fuente": "claude-t1"}
+{"texto": "resúmeme el Word informe final que está en Documentos", "intencion": "read_text", "datos": {"source": "document", "file": "informe final", "folder": "Documentos", "kind": "word"}, "fuente": "claude-t1"}
+{"texto": "¿qué dice el documento apuntes de historia?", "intencion": "read_text", "datos": {"source": "document", "file": "apuntes de historia"}, "fuente": "claude-t1"}
+{"texto": "léeme el texto notas del Escritorio", "intencion": "read_text", "datos": {"source": "document", "file": "notas", "folder": "Escritorio", "kind": "text"}, "fuente": "claude-t1"}
+{"texto": "resume las páginas 5-10 del PDF manual", "intencion": "read_text", "datos": {"source": "document", "file": "manual", "kind": "pdf", "pages": "5-10"}, "fuente": "claude-t1"}
+{"texto": "¿me explicas lo que he seleccionado?", "intencion": "read_text", "datos": {"source": "selection"}, "fuente": "claude-t1"}
+{"texto": "a ver, lee en voz alta lo seleccionado", "intencion": "read_text", "datos": {"source": "selection"}, "fuente": "claude-t1"}
+{"texto": "resúmeme el PDF tesis de la carpeta Documentos", "intencion": "read_text", "datos": {"source": "document", "file": "tesis", "folder": "Documentos", "kind": "pdf"}, "fuente": "claude-t1"}
+{"texto": "dime de qué va el documento presupuesto", "intencion": "read_text", "datos": {"source": "document", "file": "presupuesto"}, "fuente": "claude-t1"}
+{"texto": "traduce al inglés lo que tengo seleccionado", "intencion": "read_text", "datos": {"source": "selection"}, "fuente": "claude-t1"}
+{"texto": "lee las páginas 3-8 del PDF guía de instalación", "intencion": "read_text", "datos": {"source": "document", "file": "guía de instalación", "kind": "pdf", "pages": "3-8"}, "fuente": "claude-t1"}
+{"texto": "¿puedes resumirme este párrafo que tengo marcado?", "intencion": "read_text", "datos": {"source": "selection"}, "fuente": "claude-t1"}
+{"texto": "abre y resume el Word carta de presentación", "intencion": "read_text", "datos": {"source": "document", "file": "carta de presentación", "kind": "word"}, "fuente": "claude-t1"}
+{"texto": "léeme el archivo de texto lista de la compra", "intencion": "read_text", "datos": {"source": "document", "file": "lista de la compra", "kind": "text"}, "fuente": "claude-t1"}
+{"texto": "explícame lo que he subrayado", "intencion": "read_text", "datos": {"source": "selection"}, "fuente": "claude-t1"}
+{"texto": "venga, resume el PDF factura de Descargas", "intencion": "read_text", "datos": {"source": "document", "file": "factura", "folder": "Descargas", "kind": "pdf"}, "fuente": "claude-t1"}
+{"texto": "dime qué pone en el documento horario de clases", "intencion": "read_text", "datos": {"source": "document", "file": "horario de clases"}, "fuente": "claude-t1"}
+{"texto": "oye, resume el texto que tengo seleccionado, que es muy largo", "intencion": "read_text", "datos": {"source": "selection"}, "fuente": "claude-t1"}
+{"texto": "ábreme el último Excel que usé", "intencion": "recent_files.open", "datos": {"kind": "excel"}, "fuente": "claude-t1"}
+{"texto": "abre el último PDF", "intencion": "recent_files.open", "datos": {"kind": "pdf"}, "fuente": "claude-t1"}
+{"texto": "oye, abre la última presentación de PowerPoint", "intencion": "recent_files.open", "datos": {"kind": "powerpoint"}, "fuente": "claude-t1"}
+{"texto": "abre el último documento que tenía abierto", "intencion": "recent_files.open", "datos": {"kind": "any"}, "fuente": "claude-t1"}
+{"texto": "ponme la última imagen que abrí", "intencion": "recent_files.open", "datos": {"kind": "image"}, "fuente": "claude-t1"}
+{"texto": "abre el último vídeo que vi", "intencion": "recent_files.open", "datos": {"kind": "video"}, "fuente": "claude-t1"}
+{"texto": "a ver, el último archivo de texto", "intencion": "recent_files.open", "datos": {"kind": "text"}, "fuente": "claude-t1"}
+{"texto": "ábreme lo último en lo que estuve trabajando", "intencion": "recent_files.open", "datos": {}, "fuente": "claude-t1"}
+{"texto": "abre el último Excel, porfa", "intencion": "recent_files.open", "datos": {"kind": "excel"}, "fuente": "claude-t1"}
+{"texto": "recupera el último PDF abierto", "intencion": "recent_files.open", "datos": {"kind": "pdf"}, "fuente": "claude-t1"}
+{"texto": "venga, el último Word que toqué", "intencion": "recent_files.open", "datos": {"kind": "word"}, "fuente": "claude-t1"}
+{"texto": "abre mi último archivo reciente", "intencion": "recent_files.open", "datos": {"kind": "any"}, "fuente": "claude-t1"}
+{"texto": "¿me abres la última foto que miré?", "intencion": "recent_files.open", "datos": {"kind": "image"}, "fuente": "claude-t1"}
+{"texto": "abre el vídeo más reciente", "intencion": "recent_files.open", "datos": {"kind": "video"}, "fuente": "claude-t1"}
+{"texto": "vuelve a abrir el último PowerPoint", "intencion": "recent_files.open", "datos": {"kind": "powerpoint"}, "fuente": "claude-t1"}
+{"texto": "oye, abre el último documento de Word que usé", "intencion": "recent_files.open", "datos": {"kind": "word"}, "fuente": "claude-t1"}
+{"texto": "ábreme el último documento", "intencion": "recent_files.open", "datos": {}, "fuente": "claude-t1"}
+{"texto": "el último txt que abrí, ábrelo", "intencion": "recent_files.open", "datos": {"kind": "text"}, "fuente": "claude-t1"}
+{"texto": "abre el PDF más reciente, anda", "intencion": "recent_files.open", "datos": {"kind": "pdf"}, "fuente": "claude-t1"}
+{"texto": "¿cuáles son mis últimos documentos?", "intencion": "recent_files.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dime los últimos 5 PDF que he abierto", "intencion": "recent_files.list", "datos": {"kind": "pdf", "count": 5}, "fuente": "claude-t1"}
+{"texto": "oye, ¿qué Word he abierto hace poco?", "intencion": "recent_files.list", "datos": {"kind": "word"}, "fuente": "claude-t1"}
+{"texto": "enséñame los 3 últimos archivos", "intencion": "recent_files.list", "datos": {"kind": "any", "count": 3}, "fuente": "claude-t1"}
+{"texto": "lista mis Excel recientes", "intencion": "recent_files.list", "datos": {"kind": "excel"}, "fuente": "claude-t1"}
+{"texto": "¿qué imágenes he abierto últimamente?", "intencion": "recent_files.list", "datos": {"kind": "image"}, "fuente": "claude-t1"}
+{"texto": "dime qué vídeos he visto últimamente", "intencion": "recent_files.list", "datos": {"kind": "video"}, "fuente": "claude-t1"}
+{"texto": "¿qué presentaciones he tocado hace poco?", "intencion": "recent_files.list", "datos": {"kind": "powerpoint"}, "fuente": "claude-t1"}
+{"texto": "a ver, los 10 últimos documentos que abrí", "intencion": "recent_files.list", "datos": {"kind": "any", "count": 10}, "fuente": "claude-t1"}
+{"texto": "¿qué archivos de texto he usado hace poco?", "intencion": "recent_files.list", "datos": {"kind": "text"}, "fuente": "claude-t1"}
+{"texto": "¿en qué he estado trabajando últimamente?", "intencion": "recent_files.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dime mis archivos recientes", "intencion": "recent_files.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, los 2 últimos Word", "intencion": "recent_files.list", "datos": {"kind": "word", "count": 2}, "fuente": "claude-t1"}
+{"texto": "¿cuáles fueron los últimos PDF que miré?", "intencion": "recent_files.list", "datos": {"kind": "pdf"}, "fuente": "claude-t1"}
+{"texto": "enséñame los últimos 4 Excel", "intencion": "recent_files.list", "datos": {"kind": "excel", "count": 4}, "fuente": "claude-t1"}
+{"texto": "¿me dices qué documentos he abierto hoy?", "intencion": "recent_files.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "léeme la lista de documentos recientes", "intencion": "recent_files.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué fotos he abierto hace poco?", "intencion": "recent_files.list", "datos": {"kind": "image"}, "fuente": "claude-t1"}
+{"texto": "dime los 6 últimos vídeos", "intencion": "recent_files.list", "datos": {"kind": "video", "count": 6}, "fuente": "claude-t1"}
+{"texto": "oye, ¿qué era lo último que tenía abierto?", "intencion": "recent_files.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "renombra informe a final en Descargas", "intencion": "rename_file", "datos": {"folder": "Descargas", "name": "informe", "new_name": "final"}, "fuente": "claude-t1"}
+{"texto": "oye, en Documentos cambia el nombre de presupuesto a presupuesto viejo", "intencion": "rename_file", "datos": {"folder": "Documentos", "name": "presupuesto", "new_name": "presupuesto viejo"}, "fuente": "claude-t1"}
+{"texto": "en el Escritorio, renombra foto a vacaciones", "intencion": "rename_file", "datos": {"folder": "Escritorio", "name": "foto", "new_name": "vacaciones"}, "fuente": "claude-t1"}
+{"texto": "cámbiale el nombre al archivo tesis de Documentos por tesis definitiva", "intencion": "rename_file", "datos": {"folder": "Documentos", "name": "tesis", "new_name": "tesis definitiva"}, "fuente": "claude-t1"}
+{"texto": "renombra la carpeta Proyectos de Escritorio a Trabajo", "intencion": "rename_file", "datos": {"folder": "Escritorio", "name": "Proyectos", "new_name": "Trabajo"}, "fuente": "claude-t1"}
+{"texto": "¿puedes renombrar captura1 a perfil en Imágenes?", "intencion": "rename_file", "datos": {"folder": "Imágenes", "name": "captura1", "new_name": "perfil"}, "fuente": "claude-t1"}
+{"texto": "en Descargas, ponle a setup el nombre instalador", "intencion": "rename_file", "datos": {"folder": "Descargas", "name": "setup", "new_name": "instalador"}, "fuente": "claude-t1"}
+{"texto": "renombra el archivo notas a apuntes en la carpeta Documentos", "intencion": "rename_file", "datos": {"folder": "Documentos", "name": "notas", "new_name": "apuntes"}, "fuente": "claude-t1"}
+{"texto": "venga, en Música renombra canción a favorita", "intencion": "rename_file", "datos": {"folder": "Música", "name": "canción", "new_name": "favorita"}, "fuente": "claude-t1"}
+{"texto": "cambia el nombre de factura a factura de noviembre en Facturas", "intencion": "rename_file", "datos": {"folder": "Facturas", "name": "factura", "new_name": "factura de noviembre"}, "fuente": "claude-t1"}
+{"texto": "a ver, en Vídeos renombra clip a mejor jugada", "intencion": "rename_file", "datos": {"folder": "Vídeos", "name": "clip", "new_name": "mejor jugada"}, "fuente": "claude-t1"}
+{"texto": "renombra el documento borrador a entrega final en Escritorio", "intencion": "rename_file", "datos": {"folder": "Escritorio", "name": "borrador", "new_name": "entrega final"}, "fuente": "claude-t1"}
+{"texto": "en Descargas, cambia hoja a calificaciones", "intencion": "rename_file", "datos": {"folder": "Descargas", "name": "hoja", "new_name": "calificaciones"}, "fuente": "claude-t1"}
+{"texto": "oye, renombra copia a original, está en Documentos", "intencion": "rename_file", "datos": {"folder": "Documentos", "name": "copia", "new_name": "original"}, "fuente": "claude-t1"}
+{"texto": "ponle a la carpeta Fotos de Imágenes el nombre Verano", "intencion": "rename_file", "datos": {"folder": "Imágenes", "name": "Fotos", "new_name": "Verano"}, "fuente": "claude-t1"}
+{"texto": "renombra currículum a CV en Documentos, porfa", "intencion": "rename_file", "datos": {"folder": "Documentos", "name": "currículum", "new_name": "CV"}, "fuente": "claude-t1"}
+{"texto": "en Descargas cámbiale el nombre a video1 por tutorial", "intencion": "rename_file", "datos": {"folder": "Descargas", "name": "video1", "new_name": "tutorial"}, "fuente": "claude-t1"}
+{"texto": "renombra el archivo plan a plan B en el Escritorio", "intencion": "rename_file", "datos": {"folder": "Escritorio", "name": "plan", "new_name": "plan B"}, "fuente": "claude-t1"}
+{"texto": "¿me cambias el nombre de lista a compra en Documentos?", "intencion": "rename_file", "datos": {"folder": "Documentos", "name": "lista", "new_name": "compra"}, "fuente": "claude-t1"}
+{"texto": "¿cuánto lleva encendido el ordenador?", "intencion": "run_powershell", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, ¿qué versión de Windows tengo?", "intencion": "run_powershell", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿cómo se llama mi equipo?", "intencion": "run_powershell", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿cuándo fue la última actualización de Windows?", "intencion": "run_powershell", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿cuántos procesos hay en marcha?", "intencion": "run_powershell", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dime qué tarjeta gráfica tengo", "intencion": "run_powershell", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué procesador llevo?", "intencion": "run_powershell", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿cuántos núcleos tiene mi procesador?", "intencion": "run_powershell", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, ¿qué modelo de placa base tengo?", "intencion": "run_powershell", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué versión de BIOS tiene el PC?", "intencion": "run_powershell", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué adaptadores de red tengo?", "intencion": "run_powershell", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dime cuántos servicios están corriendo", "intencion": "run_powershell", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué dispositivos USB tengo conectados?", "intencion": "run_powershell", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿cuándo se encendió el PC por última vez?", "intencion": "run_powershell", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿cuántos monitores detecta Windows?", "intencion": "run_powershell", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, ¿qué programas tengo instalados?", "intencion": "run_powershell", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué sistema operativo y qué compilación tengo?", "intencion": "run_powershell", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué usuario soy en este equipo?", "intencion": "run_powershell", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dime la fecha de instalación de Windows", "intencion": "run_powershell", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿cuántas conexiones de red hay abiertas ahora?", "intencion": "run_powershell", "datos": {}, "fuente": "claude-t1"}

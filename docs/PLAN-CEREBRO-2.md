@@ -472,3 +472,32 @@ Respuestas → «Preguntar antes de elegir») hasta medirlo con la batería.
   (C4.4) y el acuse corto mientras piensa (C4.5).
 - Umbrales provisionales: `DUDA_S` (12 s), `NAME_MIN` (80), `NAME_MARGIN` (8), a afinar con la
   batería de audio.
+
+## 13. C3, primera parte: esquema y primeras frases del NLU (hecho el 2026-12-03)
+
+También sin el PC. Nada de esto cambia cómo funciona Nyx: es la base para entrenar el NLU.
+
+- **Esquema (C3.1)**: `nyx/brain/nlu/esquema.py` lo saca del registro de herramientas y
+  `training/nlu/esquema.py` lo escribe en `training/nlu/intenciones.json` (133 intenciones:
+  una por herramienta o por acción, p. ej. `media_control.pause`, y `conversacion`,
+  `no_para_nyx` y `fuera_de_dominio`). Datos por tipo: `texto` (se copia de la frase),
+  `opcion`, `numero`, `si_no` y `formato` (hora, fecha, atajo de teclado). `to_call` e
+  `intent_name` pasan de intención a llamada y al revés. Una prueba avisa si el esquema se
+  queda atrás de las herramientas. `undo` se queda fuera (lo resuelven las reglas).
+- **Formato y comprobación de frases (C3.3)**: `nyx/brain/nlu/datos.py` y
+  `training/nlu/validar.py` (`--limpiar` quita las malas). Las frases de las baterías y del
+  guion de audio no pueden estar en el entrenamiento (son la prueba). README en
+  `training/nlu/README.md`.
+- **Tanda 1** (`training/nlu/datos/claude-t1-*.jsonl`, Claude como profesor, §5): 2.527
+  frases buenas, de 9 a 22 por intención (10 por acción de `app_action`, ~20 por las demás,
+  ~120 por cada una de las tres de fuera). El validador quitó 55 (casi todas, iguales a frases
+  de la batería). Revisadas a mano por muestreo.
+- Pruebas: `tests/test_nlu_datos.py` (9, incluida la que comprueba que todas las frases de
+  `datos/` son válidas).
+- Dudas para el usuario: los modos que no existen («estudio», «concentración») se han dejado
+  como datos (el NLU marca lo dicho; la herramienta dirá que no existe); `run_powershell` va
+  sin el dato `command` (no se dice en la frase).
+- Siguiente (C3.2–C3.3): más volumen (plantillas × nombres del equipo, paráfrasis del profesor
+  local), pasar las frases por el oído (voz sintética → ruido → Whisper) y elegir el
+  codificador. El entrenamiento y la medida, en el PC.
+

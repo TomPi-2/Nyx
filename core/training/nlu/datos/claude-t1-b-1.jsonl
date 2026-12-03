@@ -1,0 +1,297 @@
+{"texto": "cuando abra Discord recuérdame que le conteste a Marta", "intencion": "app_reminder.add", "datos": {"app": "Discord", "text": "le conteste a Marta"}, "fuente": "claude-t1"}
+{"texto": "oye, cuando abra Steam avísame de que hay que actualizar los drivers", "intencion": "app_reminder.add", "datos": {"app": "Steam", "text": "hay que actualizar los drivers"}, "fuente": "claude-t1"}
+{"texto": "que me recuerdes al abrir Excel que mande el informe", "intencion": "app_reminder.add", "datos": {"app": "Excel", "text": "mande el informe"}, "fuente": "claude-t1"}
+{"texto": "cada vez que abra Spotify dime que baje el volumen", "intencion": "app_reminder.add", "datos": {"app": "Spotify", "text": "baje el volumen"}, "fuente": "claude-t1"}
+{"texto": "porfa, al abrir Chrome recuérdame que renueve el seguro", "intencion": "app_reminder.add", "datos": {"app": "Chrome", "text": "renueve el seguro"}, "fuente": "claude-t1"}
+{"texto": "apunta un recordatorio para cuando abra Word: entregar el trabajo de historia", "intencion": "app_reminder.add", "datos": {"app": "Word", "text": "entregar el trabajo de historia"}, "fuente": "claude-t1"}
+{"texto": "cuando abra Minecraft me acuerdas de que prometí jugar con Lucas", "intencion": "app_reminder.add", "datos": {"app": "Minecraft", "text": "prometí jugar con Lucas"}, "fuente": "claude-t1"}
+{"texto": "al abrir Valorant recuérdame que estire las muñecas", "intencion": "app_reminder.add", "datos": {"app": "Valorant", "text": "estire las muñecas"}, "fuente": "claude-t1"}
+{"texto": "a ver, cuando entre en Fortnite recuérdame que cargue el mando", "intencion": "app_reminder.add", "datos": {"app": "Fortnite", "text": "cargue el mando"}, "fuente": "claude-t1"}
+{"texto": "crea un recordatorio al abrir Outlook de llamar al banco", "intencion": "app_reminder.add", "datos": {"app": "Outlook", "text": "llamar al banco"}, "fuente": "claude-t1"}
+{"texto": "recuérdame lo de la factura cuando abra Photoshop", "intencion": "app_reminder.add", "datos": {"app": "Photoshop", "text": "la factura"}, "fuente": "claude-t1"}
+{"texto": "cuando abra el Teams recuérdame la reunión del jueves", "intencion": "app_reminder.add", "datos": {"app": "Teams", "text": "la reunión del jueves"}, "fuente": "claude-t1"}
+{"texto": "venga, que al abrir OBS me recuerdes comprobar el micro", "intencion": "app_reminder.add", "datos": {"app": "OBS", "text": "comprobar el micro"}, "fuente": "claude-t1"}
+{"texto": "pon un aviso para cuando abra Rocket League: calentar antes de jugar", "intencion": "app_reminder.add", "datos": {"app": "Rocket League", "text": "calentar antes de jugar"}, "fuente": "claude-t1"}
+{"texto": "al abrir Visual Studio Code recuérdame hacer commit", "intencion": "app_reminder.add", "datos": {"app": "Visual Studio Code", "text": "hacer commit"}, "fuente": "claude-t1"}
+{"texto": "cuando abra el Telegram dime que responda a mi hermana", "intencion": "app_reminder.add", "datos": {"app": "Telegram", "text": "responda a mi hermana"}, "fuente": "claude-t1"}
+{"texto": "¿me recuerdas al abrir Firefox que cierre sesión en el banco?", "intencion": "app_reminder.add", "datos": {"app": "Firefox", "text": "cierre sesión en el banco"}, "fuente": "claude-t1"}
+{"texto": "cuando abra el LoL recuérdame que no juegue tarde", "intencion": "app_reminder.add", "datos": {"app": "LoL", "text": "no juegue tarde"}, "fuente": "claude-t1"}
+{"texto": "recordatorio para Notion: revisar las tareas de la semana", "intencion": "app_reminder.add", "datos": {"app": "Notion", "text": "revisar las tareas de la semana"}, "fuente": "claude-t1"}
+{"texto": "la próxima vez que abra WhatsApp recuérdame felicitar a Pablo", "intencion": "app_reminder.add", "datos": {"app": "WhatsApp", "text": "felicitar a Pablo"}, "fuente": "claude-t1"}
+{"texto": "¿qué recordatorios tengo para cuando abra Discord?", "intencion": "app_reminder.list", "datos": {"app": "Discord"}, "fuente": "claude-t1"}
+{"texto": "enséñame los recordatorios de apps", "intencion": "app_reminder.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, ¿qué avisos tengo puestos al abrir programas?", "intencion": "app_reminder.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dime los recordatorios que hay para Steam", "intencion": "app_reminder.list", "datos": {"app": "Steam"}, "fuente": "claude-t1"}
+{"texto": "¿tengo algún recordatorio para Excel?", "intencion": "app_reminder.list", "datos": {"app": "Excel"}, "fuente": "claude-t1"}
+{"texto": "lista los recordatorios por aplicación", "intencion": "app_reminder.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, ¿qué me ibas a recordar al abrir Chrome?", "intencion": "app_reminder.list", "datos": {"app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "léeme los recordatorios de Spotify", "intencion": "app_reminder.list", "datos": {"app": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "¿hay algo apuntado para cuando abra Word?", "intencion": "app_reminder.list", "datos": {"app": "Word"}, "fuente": "claude-t1"}
+{"texto": "qué recordatorios de apps tengo pendientes", "intencion": "app_reminder.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "muéstrame los avisos que saltan al abrir una app", "intencion": "app_reminder.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿me recuerdas algo cuando abra Minecraft?", "intencion": "app_reminder.list", "datos": {"app": "Minecraft"}, "fuente": "claude-t1"}
+{"texto": "porfa, dime los recordatorios de OBS", "intencion": "app_reminder.list", "datos": {"app": "OBS"}, "fuente": "claude-t1"}
+{"texto": "¿qué tengo apuntado para Teams?", "intencion": "app_reminder.list", "datos": {"app": "Teams"}, "fuente": "claude-t1"}
+{"texto": "los recordatorios de apps, a ver cuáles hay", "intencion": "app_reminder.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, repasa los avisos de las aplicaciones", "intencion": "app_reminder.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué recordatorios tengo en Fortnite?", "intencion": "app_reminder.list", "datos": {"app": "Fortnite"}, "fuente": "claude-t1"}
+{"texto": "dime qué recordatorios hay para Photoshop", "intencion": "app_reminder.list", "datos": {"app": "Photoshop"}, "fuente": "claude-t1"}
+{"texto": "quiero ver los recordatorios de apps que he creado", "intencion": "app_reminder.list", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿hay recordatorios para Telegram?", "intencion": "app_reminder.list", "datos": {"app": "Telegram"}, "fuente": "claude-t1"}
+{"texto": "borra el recordatorio de Discord", "intencion": "app_reminder.delete", "datos": {"app": "Discord"}, "fuente": "claude-t1"}
+{"texto": "quita los recordatorios que tengo para Steam", "intencion": "app_reminder.delete", "datos": {"app": "Steam"}, "fuente": "claude-t1"}
+{"texto": "oye, elimina el aviso de cuando abro Excel", "intencion": "app_reminder.delete", "datos": {"app": "Excel"}, "fuente": "claude-t1"}
+{"texto": "ya no quiero que me recuerdes nada al abrir Spotify", "intencion": "app_reminder.delete", "datos": {"app": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "quítame el recordatorio de Chrome", "intencion": "app_reminder.delete", "datos": {"app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "borra el aviso de la factura", "intencion": "app_reminder.delete", "datos": {"text": "la factura"}, "fuente": "claude-t1"}
+{"texto": "porfa, cancela el recordatorio de Word", "intencion": "app_reminder.delete", "datos": {"app": "Word"}, "fuente": "claude-t1"}
+{"texto": "elimina todos los recordatorios de Minecraft", "intencion": "app_reminder.delete", "datos": {"app": "Minecraft"}, "fuente": "claude-t1"}
+{"texto": "ya está hecho lo de estirar las muñecas, bórralo de Valorant", "intencion": "app_reminder.delete", "datos": {"app": "Valorant", "text": "estirar las muñecas"}, "fuente": "claude-t1"}
+{"texto": "borra el recordatorio de llamar al banco", "intencion": "app_reminder.delete", "datos": {"text": "llamar al banco"}, "fuente": "claude-t1"}
+{"texto": "deja de avisarme cuando abra OBS", "intencion": "app_reminder.delete", "datos": {"app": "OBS"}, "fuente": "claude-t1"}
+{"texto": "quita el aviso de Teams", "intencion": "app_reminder.delete", "datos": {"app": "Teams"}, "fuente": "claude-t1"}
+{"texto": "a ver, borra los recordatorios de apps", "intencion": "app_reminder.delete", "datos": {}, "fuente": "claude-t1"}
+{"texto": "elimina el recordatorio que puse para Fortnite", "intencion": "app_reminder.delete", "datos": {"app": "Fortnite"}, "fuente": "claude-t1"}
+{"texto": "¿puedes borrar el recordatorio de Photoshop?", "intencion": "app_reminder.delete", "datos": {"app": "Photoshop"}, "fuente": "claude-t1"}
+{"texto": "venga, quita el aviso de felicitar a Pablo", "intencion": "app_reminder.delete", "datos": {"text": "felicitar a Pablo"}, "fuente": "claude-t1"}
+{"texto": "ese recordatorio de Telegram ya sobra, quítalo", "intencion": "app_reminder.delete", "datos": {"app": "Telegram"}, "fuente": "claude-t1"}
+{"texto": "borra el recordatorio de Rocket League", "intencion": "app_reminder.delete", "datos": {"app": "Rocket League"}, "fuente": "claude-t1"}
+{"texto": "cancela el aviso que salta al abrir Outlook", "intencion": "app_reminder.delete", "datos": {"app": "Outlook"}, "fuente": "claude-t1"}
+{"texto": "limpia los recordatorios de WhatsApp", "intencion": "app_reminder.delete", "datos": {"app": "WhatsApp"}, "fuente": "claude-t1"}
+{"texto": "cambia la salida de audio a los altavoces", "intencion": "audio_output", "datos": {"device": "los altavoces"}, "fuente": "claude-t1"}
+{"texto": "oye, saca el sonido por los cascos", "intencion": "audio_output", "datos": {"device": "los cascos"}, "fuente": "claude-t1"}
+{"texto": "quiero oír por el monitor", "intencion": "audio_output", "datos": {"device": "el monitor"}, "fuente": "claude-t1"}
+{"texto": "pasa el audio a los auriculares bluetooth", "intencion": "audio_output", "datos": {"device": "los auriculares bluetooth"}, "fuente": "claude-t1"}
+{"texto": "porfa, ponme el sonido en los altavoces", "intencion": "audio_output", "datos": {"device": "los altavoces"}, "fuente": "claude-t1"}
+{"texto": "cambia el dispositivo de sonido", "intencion": "audio_output", "datos": {}, "fuente": "claude-t1"}
+{"texto": "que suene por la tele", "intencion": "audio_output", "datos": {"device": "la tele"}, "fuente": "claude-t1"}
+{"texto": "a ver, cambia la salida de sonido", "intencion": "audio_output", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pon el audio en los cascos del micro", "intencion": "audio_output", "datos": {"device": "los cascos"}, "fuente": "claude-t1"}
+{"texto": "¿me cambias el sonido a los auriculares?", "intencion": "audio_output", "datos": {"device": "los auriculares"}, "fuente": "claude-t1"}
+{"texto": "quiero cambiar de altavoces", "intencion": "audio_output", "datos": {}, "fuente": "claude-t1"}
+{"texto": "saca el audio por los altavoces del monitor", "intencion": "audio_output", "datos": {"device": "los altavoces del monitor"}, "fuente": "claude-t1"}
+{"texto": "venga, el sonido a los cascos", "intencion": "audio_output", "datos": {"device": "los cascos"}, "fuente": "claude-t1"}
+{"texto": "cambia la salida de audio, que no oigo nada por aquí", "intencion": "audio_output", "datos": {}, "fuente": "claude-t1"}
+{"texto": "abre los ajustes de salida de sonido", "intencion": "audio_output", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pon el sonido por el HDMI", "intencion": "audio_output", "datos": {"device": "el HDMI"}, "fuente": "claude-t1"}
+{"texto": "que el audio salga por la barra de sonido", "intencion": "audio_output", "datos": {"device": "la barra de sonido"}, "fuente": "claude-t1"}
+{"texto": "cámbiame a los auriculares", "intencion": "audio_output", "datos": {"device": "los auriculares"}, "fuente": "claude-t1"}
+{"texto": "quiero que el sonido salga por los altavoces de la tele", "intencion": "audio_output", "datos": {"device": "los altavoces de la tele"}, "fuente": "claude-t1"}
+{"texto": "apunta mañana a las 5 de la tarde dentista", "intencion": "calendar.add", "datos": {"title": "dentista", "day": "tomorrow", "time": "17:00"}, "fuente": "claude-t1"}
+{"texto": "oye, mete en el calendario cena con Laura el viernes a las 9 de la noche", "intencion": "calendar.add", "datos": {"title": "cena con Laura", "weekday": "friday", "time": "21:00"}, "fuente": "claude-t1"}
+{"texto": "añade una cita hoy a las 10 de la mañana con el fontanero", "intencion": "calendar.add", "datos": {"title": "el fontanero", "day": "today", "time": "10:00"}, "fuente": "claude-t1"}
+{"texto": "apúntame reunión de equipo el lunes a las 11", "intencion": "calendar.add", "datos": {"title": "reunión de equipo", "weekday": "monday", "time": "11:00"}, "fuente": "claude-t1"}
+{"texto": "pon en la agenda cumpleaños de mi madre el día 20", "intencion": "calendar.add", "datos": {"title": "cumpleaños de mi madre", "month_day": 20}, "fuente": "claude-t1"}
+{"texto": "crea un evento pasado mañana: revisión del coche", "intencion": "calendar.add", "datos": {"title": "revisión del coche", "day": "after_tomorrow"}, "fuente": "claude-t1"}
+{"texto": "porfa, apunta el 15 de diciembre comida de empresa", "intencion": "calendar.add", "datos": {"title": "comida de empresa", "date": "2026-12-15"}, "fuente": "claude-t1"}
+{"texto": "añade al calendario yoga todos los martes a las 7 y media de la tarde", "intencion": "calendar.add", "datos": {"title": "yoga", "repeat": "weekly", "weekday": "tuesday", "time": "19:30"}, "fuente": "claude-t1"}
+{"texto": "apunta clase de inglés mañana a las 18:00 durante una hora y avísame 15 minutos antes", "intencion": "calendar.add", "datos": {"title": "clase de inglés", "day": "tomorrow", "time": "18:00", "minutes": 60, "remind": 15}, "fuente": "claude-t1"}
+{"texto": "a ver, apúntame médico el jueves a las 8 y cuarto de la mañana", "intencion": "calendar.add", "datos": {"title": "médico", "weekday": "thursday", "time": "08:15"}, "fuente": "claude-t1"}
+{"texto": "mete en el calendario pagar el alquiler el día 1 todos los meses", "intencion": "calendar.add", "datos": {"title": "pagar el alquiler", "month_day": 1, "repeat": "monthly"}, "fuente": "claude-t1"}
+{"texto": "cada año el 3 de marzo apunta el aniversario", "intencion": "calendar.add", "datos": {"title": "el aniversario", "repeat": "yearly", "date": "2027-03-03"}, "fuente": "claude-t1"}
+{"texto": "agenda partida con los colegas el sábado a las 10 de la noche", "intencion": "calendar.add", "datos": {"title": "partida con los colegas", "weekday": "saturday", "time": "22:00"}, "fuente": "claude-t1"}
+{"texto": "¿me apuntas una tutoría mañana a las 12?", "intencion": "calendar.add", "datos": {"title": "tutoría", "day": "tomorrow", "time": "12:00"}, "fuente": "claude-t1"}
+{"texto": "añade peluquería hoy a las 4 de la tarde", "intencion": "calendar.add", "datos": {"title": "peluquería", "day": "today", "time": "16:00"}, "fuente": "claude-t1"}
+{"texto": "pon una cita el domingo a las 2 comida con los abuelos", "intencion": "calendar.add", "datos": {"title": "comida con los abuelos", "weekday": "sunday", "time": "14:00"}, "fuente": "claude-t1"}
+{"texto": "apunta examen de conducir el miércoles a las 9 y 30 de la mañana, dura 45 minutos", "intencion": "calendar.add", "datos": {"title": "examen de conducir", "weekday": "wednesday", "time": "09:30", "minutes": 45}, "fuente": "claude-t1"}
+{"texto": "crea un evento llamado revisión del banco para mañana", "intencion": "calendar.add", "datos": {"title": "revisión del banco", "day": "tomorrow"}, "fuente": "claude-t1"}
+{"texto": "venga, apunta entrenamiento hoy a las 8 de la tarde", "intencion": "calendar.add", "datos": {"title": "entrenamiento", "day": "today", "time": "20:00"}, "fuente": "claude-t1"}
+{"texto": "agéndame videollamada con Carlos el martes a las 3 y avísame 10 minutos antes", "intencion": "calendar.add", "datos": {"title": "videollamada con Carlos", "weekday": "tuesday", "time": "15:00", "remind": 10}, "fuente": "claude-t1"}
+{"texto": "¿qué tengo hoy en el calendario?", "intencion": "calendar.read", "datos": {"day": "today"}, "fuente": "claude-t1"}
+{"texto": "dime qué tengo mañana", "intencion": "calendar.read", "datos": {"day": "tomorrow"}, "fuente": "claude-t1"}
+{"texto": "oye, ¿qué hay en la agenda esta semana?", "intencion": "calendar.read", "datos": {"week": true}, "fuente": "claude-t1"}
+{"texto": "léeme las citas de pasado mañana", "intencion": "calendar.read", "datos": {"day": "after_tomorrow"}, "fuente": "claude-t1"}
+{"texto": "¿tengo algo apuntado el viernes?", "intencion": "calendar.read", "datos": {"weekday": "friday"}, "fuente": "claude-t1"}
+{"texto": "a ver, ¿qué cita tengo el lunes?", "intencion": "calendar.read", "datos": {"weekday": "monday"}, "fuente": "claude-t1"}
+{"texto": "¿qué planes tengo esta semana?", "intencion": "calendar.read", "datos": {"week": true}, "fuente": "claude-t1"}
+{"texto": "enséñame mi agenda de hoy", "intencion": "calendar.read", "datos": {"day": "today"}, "fuente": "claude-t1"}
+{"texto": "¿qué tengo apuntado el día 20?", "intencion": "calendar.read", "datos": {"month_day": 20}, "fuente": "claude-t1"}
+{"texto": "dime la agenda de la semana", "intencion": "calendar.read", "datos": {"week": true}, "fuente": "claude-t1"}
+{"texto": "¿tengo reuniones mañana?", "intencion": "calendar.read", "datos": {"day": "tomorrow"}, "fuente": "claude-t1"}
+{"texto": "¿qué hay el 15 de diciembre?", "intencion": "calendar.read", "datos": {"date": "2026-12-15"}, "fuente": "claude-t1"}
+{"texto": "porfa, ¿qué eventos tengo el sábado?", "intencion": "calendar.read", "datos": {"weekday": "saturday"}, "fuente": "claude-t1"}
+{"texto": "¿cómo tengo el día de hoy?", "intencion": "calendar.read", "datos": {"day": "today"}, "fuente": "claude-t1"}
+{"texto": "qué tengo en el calendario", "intencion": "calendar.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "repásame la semana", "intencion": "calendar.read", "datos": {"week": true}, "fuente": "claude-t1"}
+{"texto": "¿tengo algo el domingo por la tarde?", "intencion": "calendar.read", "datos": {"weekday": "sunday"}, "fuente": "claude-t1"}
+{"texto": "venga, dime qué tengo apuntado para el jueves", "intencion": "calendar.read", "datos": {"weekday": "thursday"}, "fuente": "claude-t1"}
+{"texto": "¿qué citas tengo pasado mañana?", "intencion": "calendar.read", "datos": {"day": "after_tomorrow"}, "fuente": "claude-t1"}
+{"texto": "¿hay algo en mi calendario para mañana a las 10?", "intencion": "calendar.read", "datos": {"day": "tomorrow", "time": "10:00"}, "fuente": "claude-t1"}
+{"texto": "mueve la cita del dentista al jueves", "intencion": "calendar.move", "datos": {"title": "dentista", "weekday": "thursday"}, "fuente": "claude-t1"}
+{"texto": "oye, pasa la reunión de equipo a mañana", "intencion": "calendar.move", "datos": {"title": "reunión de equipo", "day": "tomorrow"}, "fuente": "claude-t1"}
+{"texto": "cambia la comida de empresa al día 18", "intencion": "calendar.move", "datos": {"title": "comida de empresa", "month_day": 18}, "fuente": "claude-t1"}
+{"texto": "retrasa el yoga a las 8 de la tarde", "intencion": "calendar.move", "datos": {"title": "yoga", "time": "20:00"}, "fuente": "claude-t1"}
+{"texto": "pasa la peluquería para el viernes a las 5", "intencion": "calendar.move", "datos": {"title": "peluquería", "weekday": "friday", "time": "17:00"}, "fuente": "claude-t1"}
+{"texto": "porfa, mueve la tutoría a pasado mañana", "intencion": "calendar.move", "datos": {"title": "tutoría", "day": "after_tomorrow"}, "fuente": "claude-t1"}
+{"texto": "adelanta la videollamada con Carlos a las 11 de la mañana", "intencion": "calendar.move", "datos": {"title": "videollamada con Carlos", "time": "11:00"}, "fuente": "claude-t1"}
+{"texto": "cambia la cita del médico para hoy a las 6", "intencion": "calendar.move", "datos": {"title": "médico", "day": "today", "time": "18:00"}, "fuente": "claude-t1"}
+{"texto": "aplaza el entrenamiento al lunes", "intencion": "calendar.move", "datos": {"title": "entrenamiento", "weekday": "monday"}, "fuente": "claude-t1"}
+{"texto": "a ver, mueve la revisión del coche al 2 de enero", "intencion": "calendar.move", "datos": {"title": "revisión del coche", "date": "2027-01-02"}, "fuente": "claude-t1"}
+{"texto": "¿puedes mover el examen de conducir al martes a las 10?", "intencion": "calendar.move", "datos": {"title": "examen de conducir", "weekday": "tuesday", "time": "10:00"}, "fuente": "claude-t1"}
+{"texto": "pasa la cena con Laura al sábado", "intencion": "calendar.move", "datos": {"title": "cena con Laura", "weekday": "saturday"}, "fuente": "claude-t1"}
+{"texto": "cámbiame la clase de inglés a mañana a las 7 de la tarde", "intencion": "calendar.move", "datos": {"title": "clase de inglés", "day": "tomorrow", "time": "19:00"}, "fuente": "claude-t1"}
+{"texto": "mueve el cumpleaños de mi madre al día 22", "intencion": "calendar.move", "datos": {"title": "cumpleaños de mi madre", "month_day": 22}, "fuente": "claude-t1"}
+{"texto": "la partida con los colegas, pásala al domingo", "intencion": "calendar.move", "datos": {"title": "partida con los colegas", "weekday": "sunday"}, "fuente": "claude-t1"}
+{"texto": "venga, cambia el fontanero a las 9 de la mañana", "intencion": "calendar.move", "datos": {"title": "fontanero", "time": "09:00"}, "fuente": "claude-t1"}
+{"texto": "retrasa la reunión una hora, a las 12", "intencion": "calendar.move", "datos": {"time": "12:00"}, "fuente": "claude-t1"}
+{"texto": "mueve mi cita de mañana al miércoles", "intencion": "calendar.move", "datos": {"weekday": "wednesday"}, "fuente": "claude-t1"}
+{"texto": "pasa lo del banco para el día 5", "intencion": "calendar.move", "datos": {"title": "banco", "month_day": 5}, "fuente": "claude-t1"}
+{"texto": "cambia la comida con los abuelos al domingo a las 3", "intencion": "calendar.move", "datos": {"title": "comida con los abuelos", "weekday": "sunday", "time": "15:00"}, "fuente": "claude-t1"}
+{"texto": "borra la cita del dentista", "intencion": "calendar.delete", "datos": {"title": "dentista"}, "fuente": "claude-t1"}
+{"texto": "oye, quita la reunión de equipo del calendario", "intencion": "calendar.delete", "datos": {"title": "reunión de equipo"}, "fuente": "claude-t1"}
+{"texto": "elimina la cena con Laura", "intencion": "calendar.delete", "datos": {"title": "cena con Laura"}, "fuente": "claude-t1"}
+{"texto": "cancela lo del fontanero de hoy", "intencion": "calendar.delete", "datos": {"title": "fontanero", "day": "today"}, "fuente": "claude-t1"}
+{"texto": "borra todo lo de mañana", "intencion": "calendar.delete", "datos": {"day": "tomorrow"}, "fuente": "claude-t1"}
+{"texto": "porfa, quita el yoga de la agenda", "intencion": "calendar.delete", "datos": {"title": "yoga"}, "fuente": "claude-t1"}
+{"texto": "elimina la cita del viernes", "intencion": "calendar.delete", "datos": {"weekday": "friday"}, "fuente": "claude-t1"}
+{"texto": "a ver, borra la peluquería", "intencion": "calendar.delete", "datos": {"title": "peluquería"}, "fuente": "claude-t1"}
+{"texto": "quita el evento del día 20", "intencion": "calendar.delete", "datos": {"month_day": 20}, "fuente": "claude-t1"}
+{"texto": "borra la videollamada con Carlos", "intencion": "calendar.delete", "datos": {"title": "videollamada con Carlos"}, "fuente": "claude-t1"}
+{"texto": "cancela el examen de conducir", "intencion": "calendar.delete", "datos": {"title": "examen de conducir"}, "fuente": "claude-t1"}
+{"texto": "¿puedes quitar la tutoría de pasado mañana?", "intencion": "calendar.delete", "datos": {"title": "tutoría", "day": "after_tomorrow"}, "fuente": "claude-t1"}
+{"texto": "elimina la comida de empresa del 15 de diciembre", "intencion": "calendar.delete", "datos": {"title": "comida de empresa", "date": "2026-12-15"}, "fuente": "claude-t1"}
+{"texto": "venga, borra el entrenamiento del lunes", "intencion": "calendar.delete", "datos": {"title": "entrenamiento", "weekday": "monday"}, "fuente": "claude-t1"}
+{"texto": "quita el médico del jueves", "intencion": "calendar.delete", "datos": {"title": "médico", "weekday": "thursday"}, "fuente": "claude-t1"}
+{"texto": "borra la cita que tenía hoy a las 4", "intencion": "calendar.delete", "datos": {"day": "today", "time": "16:00"}, "fuente": "claude-t1"}
+{"texto": "elimina el cumpleaños de mi madre", "intencion": "calendar.delete", "datos": {"title": "cumpleaños de mi madre"}, "fuente": "claude-t1"}
+{"texto": "ya no voy a ir a la clase de inglés, bórrala", "intencion": "calendar.delete", "datos": {"title": "clase de inglés"}, "fuente": "claude-t1"}
+{"texto": "quítame lo de la revisión del coche", "intencion": "calendar.delete", "datos": {"title": "revisión del coche"}, "fuente": "claude-t1"}
+{"texto": "cancela la partida con los colegas del sábado", "intencion": "calendar.delete", "datos": {"title": "partida con los colegas", "weekday": "saturday"}, "fuente": "claude-t1"}
+{"texto": "importa el archivo del calendario", "intencion": "calendar.import", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, importa el ics que me he descargado", "intencion": "calendar.import", "datos": {}, "fuente": "claude-t1"}
+{"texto": "mete en mi calendario el archivo clases.ics", "intencion": "calendar.import", "datos": {"file": "clases.ics"}, "fuente": "claude-t1"}
+{"texto": "importa vacaciones.ics al calendario", "intencion": "calendar.import", "datos": {"file": "vacaciones.ics"}, "fuente": "claude-t1"}
+{"texto": "porfa, carga el calendario de la liga desde el archivo ics", "intencion": "calendar.import", "datos": {}, "fuente": "claude-t1"}
+{"texto": "añade los eventos del archivo trabajo.ics", "intencion": "calendar.import", "datos": {"file": "trabajo.ics"}, "fuente": "claude-t1"}
+{"texto": "importa el .ics de la universidad", "intencion": "calendar.import", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, importa el calendario que me pasó Marta", "intencion": "calendar.import", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quiero importar un archivo ics", "intencion": "calendar.import", "datos": {}, "fuente": "claude-t1"}
+{"texto": "sube los eventos de festivos.ics a mi agenda", "intencion": "calendar.import", "datos": {"file": "festivos.ics"}, "fuente": "claude-t1"}
+{"texto": "importa el calendario del gimnasio.ics", "intencion": "calendar.import", "datos": {"file": "gimnasio.ics"}, "fuente": "claude-t1"}
+{"texto": "¿puedes importar un calendario desde un archivo?", "intencion": "calendar.import", "datos": {}, "fuente": "claude-t1"}
+{"texto": "trae las citas de entrenos.ics", "intencion": "calendar.import", "datos": {"file": "entrenos.ics"}, "fuente": "claude-t1"}
+{"texto": "venga, importa el ics de Descargas", "intencion": "calendar.import", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pasa el archivo cumples.ics a mi calendario", "intencion": "calendar.import", "datos": {"file": "cumples.ics"}, "fuente": "claude-t1"}
+{"texto": "importa mi horario.ics", "intencion": "calendar.import", "datos": {"file": "horario.ics"}, "fuente": "claude-t1"}
+{"texto": "carga el archivo ics en la agenda", "intencion": "calendar.import", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quiero meter en el calendario un archivo de eventos .ics", "intencion": "calendar.import", "datos": {}, "fuente": "claude-t1"}
+{"texto": "importa los partidos.ics al calendario", "intencion": "calendar.import", "datos": {"file": "partidos.ics"}, "fuente": "claude-t1"}
+{"texto": "importa el calendario que descargué ayer", "intencion": "calendar.import", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cancela la alarma", "intencion": "cancel_alarm", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, borra todas las alarmas", "intencion": "cancel_alarm", "datos": {"which": "todas"}, "fuente": "claude-t1"}
+{"texto": "elimina la alarma de mañana", "intencion": "cancel_alarm", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ya no quiero la alarma, quítala", "intencion": "cancel_alarm", "datos": {}, "fuente": "claude-t1"}
+{"texto": "apaga todas las alarmas porfa", "intencion": "cancel_alarm", "datos": {"which": "todas"}, "fuente": "claude-t1"}
+{"texto": "cancela la alarma de las 8", "intencion": "cancel_alarm", "datos": {}, "fuente": "claude-t1"}
+{"texto": "borra la alarma que puse antes", "intencion": "cancel_alarm", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, quítame la alarma del gimnasio", "intencion": "cancel_alarm", "datos": {"which": "gimnasio"}, "fuente": "claude-t1"}
+{"texto": "¿puedes cancelar la alarma?", "intencion": "cancel_alarm", "datos": {}, "fuente": "claude-t1"}
+{"texto": "desactiva la alarma de las seis y media", "intencion": "cancel_alarm", "datos": {"which": "las seis y media"}, "fuente": "claude-t1"}
+{"texto": "quita la última alarma", "intencion": "cancel_alarm", "datos": {"which": "la última"}, "fuente": "claude-t1"}
+{"texto": "cancela todas las alarmas de hoy", "intencion": "cancel_alarm", "datos": {"which": "todas"}, "fuente": "claude-t1"}
+{"texto": "venga, borra la alarma de la siesta", "intencion": "cancel_alarm", "datos": {"which": "la siesta"}, "fuente": "claude-t1"}
+{"texto": "elimina la alarma", "intencion": "cancel_alarm", "datos": {}, "fuente": "claude-t1"}
+{"texto": "no hace falta la alarma de las 7, cancélala", "intencion": "cancel_alarm", "datos": {}, "fuente": "claude-t1"}
+{"texto": "borra todas mis alarmas", "intencion": "cancel_alarm", "datos": {"which": "todas"}, "fuente": "claude-t1"}
+{"texto": "quítame la alarma de las nueve", "intencion": "cancel_alarm", "datos": {"which": "las nueve"}, "fuente": "claude-t1"}
+{"texto": "cancela la alarma del móvil... bueno, la que tengo aquí", "intencion": "cancel_alarm", "datos": {}, "fuente": "claude-t1"}
+{"texto": "anula la alarma de esta tarde", "intencion": "cancel_alarm", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué tengo en el portapapeles?", "intencion": "clipboard.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "léeme lo que he copiado", "intencion": "clipboard.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, dime qué hay en el portapapeles", "intencion": "clipboard.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "lee el portapapeles", "intencion": "clipboard.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué es lo último que copié?", "intencion": "clipboard.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, léeme lo copiado", "intencion": "clipboard.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dime lo que tengo copiado", "intencion": "clipboard.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "porfa, ¿me lees el portapapeles?", "intencion": "clipboard.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué había copiado?", "intencion": "clipboard.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "enséñame el contenido del portapapeles", "intencion": "clipboard.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, lee lo que acabo de copiar", "intencion": "clipboard.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué llevo en el portapapeles?", "intencion": "clipboard.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "qué texto tengo copiado", "intencion": "clipboard.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "repíteme lo que copié antes", "intencion": "clipboard.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes decirme qué hay copiado?", "intencion": "clipboard.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "el portapapeles, ¿qué pone?", "intencion": "clipboard.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "léeme en voz alta lo que tengo en el portapapeles", "intencion": "clipboard.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "mira a ver qué tengo copiado", "intencion": "clipboard.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dime qué he copiado hace un momento", "intencion": "clipboard.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué contiene el portapapeles ahora mismo?", "intencion": "clipboard.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "copia al portapapeles hola, llego en diez minutos", "intencion": "clipboard.write", "datos": {"text": "hola, llego en diez minutos"}, "fuente": "claude-t1"}
+{"texto": "oye, copia esto: nos vemos a las ocho", "intencion": "clipboard.write", "datos": {"text": "nos vemos a las ocho"}, "fuente": "claude-t1"}
+{"texto": "mete en el portapapeles gracias por todo", "intencion": "clipboard.write", "datos": {"text": "gracias por todo"}, "fuente": "claude-t1"}
+{"texto": "copia el texto buenos días equipo", "intencion": "clipboard.write", "datos": {"text": "buenos días equipo"}, "fuente": "claude-t1"}
+{"texto": "pon en el portapapeles la dirección de la tienda", "intencion": "clipboard.write", "datos": {"text": "la dirección de la tienda"}, "fuente": "claude-t1"}
+{"texto": "porfa, copia ahora te llamo", "intencion": "clipboard.write", "datos": {"text": "ahora te llamo"}, "fuente": "claude-t1"}
+{"texto": "guarda en el portapapeles contraseña temporal", "intencion": "clipboard.write", "datos": {"text": "contraseña temporal"}, "fuente": "claude-t1"}
+{"texto": "copia al portapapeles: reunión a las cuatro", "intencion": "clipboard.write", "datos": {"text": "reunión a las cuatro"}, "fuente": "claude-t1"}
+{"texto": "a ver, copia esto, mañana no puedo ir", "intencion": "clipboard.write", "datos": {"text": "mañana no puedo ir"}, "fuente": "claude-t1"}
+{"texto": "copia lo siguiente: perfecto, quedamos así", "intencion": "clipboard.write", "datos": {"text": "perfecto, quedamos así"}, "fuente": "claude-t1"}
+{"texto": "pon en el portapapeles feliz cumpleaños", "intencion": "clipboard.write", "datos": {"text": "feliz cumpleaños"}, "fuente": "claude-t1"}
+{"texto": "copia gracias por la invitación", "intencion": "clipboard.write", "datos": {"text": "gracias por la invitación"}, "fuente": "claude-t1"}
+{"texto": "venga, al portapapeles: estoy en camino", "intencion": "clipboard.write", "datos": {"text": "estoy en camino"}, "fuente": "claude-t1"}
+{"texto": "cópiame esto: te mando el archivo luego", "intencion": "clipboard.write", "datos": {"text": "te mando el archivo luego"}, "fuente": "claude-t1"}
+{"texto": "mete en el portapapeles el título del vídeo nuevo", "intencion": "clipboard.write", "datos": {"text": "el título del vídeo nuevo"}, "fuente": "claude-t1"}
+{"texto": "copia esta frase: el que la sigue la consigue", "intencion": "clipboard.write", "datos": {"text": "el que la sigue la consigue"}, "fuente": "claude-t1"}
+{"texto": "deja copiado un saludo: buenas tardes a todos", "intencion": "clipboard.write", "datos": {"text": "buenas tardes a todos"}, "fuente": "claude-t1"}
+{"texto": "copia al portapapeles vamos con retraso", "intencion": "clipboard.write", "datos": {"text": "vamos con retraso"}, "fuente": "claude-t1"}
+{"texto": "¿puedes copiar esto? cena en casa de Ana", "intencion": "clipboard.write", "datos": {"text": "cena en casa de Ana"}, "fuente": "claude-t1"}
+{"texto": "pon en el portapapeles lo siento, no he visto el mensaje", "intencion": "clipboard.write", "datos": {"text": "lo siento, no he visto el mensaje"}, "fuente": "claude-t1"}
+{"texto": "cierra todo", "intencion": "close_all_apps", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, cierra todas las aplicaciones", "intencion": "close_all_apps", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra todas las apps", "intencion": "close_all_apps", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra todos los programas abiertos", "intencion": "close_all_apps", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, cierra todo lo que tengo abierto", "intencion": "close_all_apps", "datos": {}, "fuente": "claude-t1"}
+{"texto": "porfa, cierra todas las ventanas", "intencion": "close_all_apps", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quiero cerrar todo", "intencion": "close_all_apps", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra todo de golpe", "intencion": "close_all_apps", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, cierra todas las aplicaciones que haya abiertas", "intencion": "close_all_apps", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes cerrarme todo?", "intencion": "close_all_apps", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ciérralo todo", "intencion": "close_all_apps", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra todos los programas", "intencion": "close_all_apps", "datos": {}, "fuente": "claude-t1"}
+{"texto": "limpia el escritorio, cierra todas las apps", "intencion": "close_all_apps", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra todo lo que esté abierto", "intencion": "close_all_apps", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra todas las aplicaciones abiertas", "intencion": "close_all_apps", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quiero que cierres todos los programas", "intencion": "close_all_apps", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra todo, que me voy", "intencion": "close_all_apps", "datos": {}, "fuente": "claude-t1"}
+{"texto": "termina con todas las apps", "intencion": "close_all_apps", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra todas las ventanas abiertas", "intencion": "close_all_apps", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, ciérrame todo de una vez", "intencion": "close_all_apps", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra Discord", "intencion": "close_app", "datos": {"name": "Discord"}, "fuente": "claude-t1"}
+{"texto": "oye, cierra el Chrome", "intencion": "close_app", "datos": {"name": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "cierra Spotify porfa", "intencion": "close_app", "datos": {"name": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "cierra el Steam", "intencion": "close_app", "datos": {"name": "Steam"}, "fuente": "claude-t1"}
+{"texto": "a ver, cierra Word", "intencion": "close_app", "datos": {"name": "Word"}, "fuente": "claude-t1"}
+{"texto": "cierra el Minecraft", "intencion": "close_app", "datos": {"name": "Minecraft"}, "fuente": "claude-t1"}
+{"texto": "¿puedes cerrar el Excel?", "intencion": "close_app", "datos": {"name": "Excel"}, "fuente": "claude-t1"}
+{"texto": "venga, cierra Fortnite", "intencion": "close_app", "datos": {"name": "Fortnite"}, "fuente": "claude-t1"}
+{"texto": "cierra el OBS que ya no grabo", "intencion": "close_app", "datos": {"name": "OBS"}, "fuente": "claude-t1"}
+{"texto": "cierra la calculadora", "intencion": "close_app", "datos": {"name": "calculadora"}, "fuente": "claude-t1"}
+{"texto": "cierra Valorant", "intencion": "close_app", "datos": {"name": "Valorant"}, "fuente": "claude-t1"}
+{"texto": "ciérrame el Telegram", "intencion": "close_app", "datos": {"name": "Telegram"}, "fuente": "claude-t1"}
+{"texto": "cierra Photoshop", "intencion": "close_app", "datos": {"name": "Photoshop"}, "fuente": "claude-t1"}
+{"texto": "cierra el explorador de archivos", "intencion": "close_app", "datos": {"name": "explorador de archivos"}, "fuente": "claude-t1"}
+{"texto": "cierra el Firefox", "intencion": "close_app", "datos": {"name": "Firefox"}, "fuente": "claude-t1"}
+{"texto": "cierra el lol", "intencion": "close_app", "datos": {"name": "lol"}, "fuente": "claude-t1"}
+{"texto": "quiero que cierres Rocket League", "intencion": "close_app", "datos": {"name": "Rocket League"}, "fuente": "claude-t1"}
+{"texto": "cierra Teams, que ya acabó la reunión", "intencion": "close_app", "datos": {"name": "Teams"}, "fuente": "claude-t1"}
+{"texto": "cierra el WhatsApp", "intencion": "close_app", "datos": {"name": "WhatsApp"}, "fuente": "claude-t1"}
+{"texto": "cierra los ajustes", "intencion": "close_nyx_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra la configuración", "intencion": "close_nyx_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, cierra los ajustes de Nyx", "intencion": "close_nyx_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra tus ajustes", "intencion": "close_nyx_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ya está, cierra la ventana de configuración", "intencion": "close_nyx_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra los ajustes porfa", "intencion": "close_nyx_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quita los ajustes", "intencion": "close_nyx_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra el panel de ajustes", "intencion": "close_nyx_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "vale, cierra tus ajustes", "intencion": "close_nyx_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra la configuración de Nyx", "intencion": "close_nyx_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, cierra los ajustes", "intencion": "close_nyx_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ya puedes cerrar los ajustes", "intencion": "close_nyx_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra tu ventana de ajustes", "intencion": "close_nyx_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, cierra la configuración", "intencion": "close_nyx_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "esconde los ajustes", "intencion": "close_nyx_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "termina con los ajustes, ciérralos", "intencion": "close_nyx_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes cerrar los ajustes?", "intencion": "close_nyx_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra el menú de configuración", "intencion": "close_nyx_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ya no necesito los ajustes, ciérralos", "intencion": "close_nyx_settings", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra la pantalla de ajustes", "intencion": "close_nyx_settings", "datos": {}, "fuente": "claude-t1"}

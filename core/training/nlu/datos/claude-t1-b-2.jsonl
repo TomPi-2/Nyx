@@ -1,0 +1,275 @@
+{"texto": "oye, cópiame los pdf de Documentos al Escritorio", "intencion": "copy_files", "datos": {"folder": "Documentos", "extension": "pdf", "destination": "Escritorio"}, "fuente": "claude-t1"}
+{"texto": "copia todo lo de Descargas a Documentos", "intencion": "copy_files", "datos": {"folder": "Descargas", "all": true, "destination": "Documentos"}, "fuente": "claude-t1"}
+{"texto": "copia los tres últimos archivos de Descargas al Escritorio", "intencion": "copy_files", "datos": {"folder": "Descargas", "newest": 3, "destination": "Escritorio"}, "fuente": "claude-t1"}
+{"texto": "copia los vídeos de Escritorio a Vídeos", "intencion": "copy_files", "datos": {"folder": "Escritorio", "kind": "videos", "destination": "Vídeos"}, "fuente": "claude-t1"}
+{"texto": "porfa, copia el archivo CV.pdf de Documentos a Descargas", "intencion": "copy_files", "datos": {"folder": "Documentos", "names": "CV.pdf", "destination": "Descargas"}, "fuente": "claude-t1"}
+{"texto": "cópialo al Escritorio", "intencion": "copy_files", "datos": {"destination": "Escritorio"}, "fuente": "claude-t1"}
+{"texto": "copia las canciones de Descargas a Música", "intencion": "copy_files", "datos": {"folder": "Descargas", "kind": "audio", "destination": "Música"}, "fuente": "claude-t1"}
+{"texto": "a ver, copia los instaladores de Descargas a Documentos", "intencion": "copy_files", "datos": {"folder": "Descargas", "kind": "installers", "destination": "Documentos"}, "fuente": "claude-t1"}
+{"texto": "copia los documentos del Escritorio a la carpeta Trabajo", "intencion": "copy_files", "datos": {"folder": "Escritorio", "kind": "documents", "destination": "Trabajo"}, "fuente": "claude-t1"}
+{"texto": "copia los archivos zip de Descargas a Copias", "intencion": "copy_files", "datos": {"folder": "Descargas", "extension": "zip", "destination": "Copias"}, "fuente": "claude-t1"}
+{"texto": "copia el último archivo de Documentos al Escritorio", "intencion": "copy_files", "datos": {"folder": "Documentos", "newest": 1, "destination": "Escritorio"}, "fuente": "claude-t1"}
+{"texto": "copia todos los archivos de Imágenes a Fotos", "intencion": "copy_files", "datos": {"folder": "Imágenes", "all": true, "destination": "Fotos"}, "fuente": "claude-t1"}
+{"texto": "venga, copia las imágenes de Escritorio a Imágenes", "intencion": "copy_files", "datos": {"folder": "Escritorio", "kind": "images", "destination": "Imágenes"}, "fuente": "claude-t1"}
+{"texto": "copia presupuesto.xlsx de Documentos a Descargas", "intencion": "copy_files", "datos": {"folder": "Documentos", "names": "presupuesto.xlsx", "destination": "Descargas"}, "fuente": "claude-t1"}
+{"texto": "¿puedes copiar los archivos png de Descargas al Escritorio?", "intencion": "copy_files", "datos": {"folder": "Descargas", "extension": "png", "destination": "Escritorio"}, "fuente": "claude-t1"}
+{"texto": "copia las carpetas de Documentos a Copias", "intencion": "copy_files", "datos": {"folder": "Documentos", "kind": "folders", "destination": "Copias"}, "fuente": "claude-t1"}
+{"texto": "copia los cinco últimos de Descargas a Documentos", "intencion": "copy_files", "datos": {"folder": "Descargas", "newest": 5, "destination": "Documentos"}, "fuente": "claude-t1"}
+{"texto": "copia todo el contenido de Escritorio a Documentos incluyendo las carpetas", "intencion": "copy_files", "datos": {"folder": "Escritorio", "all": true, "include_folders": true, "destination": "Documentos"}, "fuente": "claude-t1"}
+{"texto": "copia los mp3 de Música a Descargas", "intencion": "copy_files", "datos": {"folder": "Música", "extension": "mp3", "destination": "Descargas"}, "fuente": "claude-t1"}
+{"texto": "crea una carpeta llamada Facturas", "intencion": "create_folder", "datos": {"name": "Facturas"}, "fuente": "claude-t1"}
+{"texto": "oye, hazme una carpeta que se llame Viajes en Documentos", "intencion": "create_folder", "datos": {"name": "Viajes", "parent": "Documentos"}, "fuente": "claude-t1"}
+{"texto": "crea la carpeta Proyectos en el Escritorio", "intencion": "create_folder", "datos": {"name": "Proyectos", "parent": "Escritorio"}, "fuente": "claude-t1"}
+{"texto": "nueva carpeta Fotos de verano", "intencion": "create_folder", "datos": {"name": "Fotos de verano"}, "fuente": "claude-t1"}
+{"texto": "porfa, crea una carpeta Clase en Descargas", "intencion": "create_folder", "datos": {"name": "Clase", "parent": "Descargas"}, "fuente": "claude-t1"}
+{"texto": "haz una carpeta nueva que se llame Recetas", "intencion": "create_folder", "datos": {"name": "Recetas"}, "fuente": "claude-t1"}
+{"texto": "crea una carpeta de Trabajo dentro de Documentos", "intencion": "create_folder", "datos": {"name": "Trabajo", "parent": "Documentos"}, "fuente": "claude-t1"}
+{"texto": "a ver, crea la carpeta Juegos en el Escritorio", "intencion": "create_folder", "datos": {"name": "Juegos", "parent": "Escritorio"}, "fuente": "claude-t1"}
+{"texto": "créame una carpeta llamada Memes", "intencion": "create_folder", "datos": {"name": "Memes"}, "fuente": "claude-t1"}
+{"texto": "crea una carpeta Copias de seguridad en Documentos", "intencion": "create_folder", "datos": {"name": "Copias de seguridad", "parent": "Documentos"}, "fuente": "claude-t1"}
+{"texto": "quiero una carpeta nueva que se llame Tesis", "intencion": "create_folder", "datos": {"name": "Tesis"}, "fuente": "claude-t1"}
+{"texto": "venga, nueva carpeta Capturas en Imágenes", "intencion": "create_folder", "datos": {"name": "Capturas", "parent": "Imágenes"}, "fuente": "claude-t1"}
+{"texto": "¿puedes crear una carpeta que se llame Presupuestos?", "intencion": "create_folder", "datos": {"name": "Presupuestos"}, "fuente": "claude-t1"}
+{"texto": "crea una carpeta con el nombre Música vieja", "intencion": "create_folder", "datos": {"name": "Música vieja"}, "fuente": "claude-t1"}
+{"texto": "hazme una carpeta Instaladores en Descargas", "intencion": "create_folder", "datos": {"name": "Instaladores", "parent": "Descargas"}, "fuente": "claude-t1"}
+{"texto": "crea carpeta Entradas", "intencion": "create_folder", "datos": {"name": "Entradas"}, "fuente": "claude-t1"}
+{"texto": "crea una carpeta Minecraft en Documentos", "intencion": "create_folder", "datos": {"name": "Minecraft", "parent": "Documentos"}, "fuente": "claude-t1"}
+{"texto": "monta una carpeta llamada Vacaciones 2027", "intencion": "create_folder", "datos": {"name": "Vacaciones 2027"}, "fuente": "claude-t1"}
+{"texto": "crea una carpeta nueva en el Escritorio llamada Pendientes", "intencion": "create_folder", "datos": {"name": "Pendientes", "parent": "Escritorio"}, "fuente": "claude-t1"}
+{"texto": "pon una carpeta nueva que se llame Apuntes", "intencion": "create_folder", "datos": {"name": "Apuntes"}, "fuente": "claude-t1"}
+{"texto": "borra los archivos de Descargas", "intencion": "delete_files", "datos": {"folder": "Descargas", "all": true}, "fuente": "claude-t1"}
+{"texto": "oye, elimina las fotos de Escritorio", "intencion": "delete_files", "datos": {"folder": "Escritorio", "kind": "images"}, "fuente": "claude-t1"}
+{"texto": "borra los pdf de Documentos", "intencion": "delete_files", "datos": {"folder": "Documentos", "extension": "pdf"}, "fuente": "claude-t1"}
+{"texto": "elimina los tres últimos archivos de Descargas", "intencion": "delete_files", "datos": {"folder": "Descargas", "newest": 3}, "fuente": "claude-t1"}
+{"texto": "porfa, borra los instaladores de Descargas", "intencion": "delete_files", "datos": {"folder": "Descargas", "kind": "installers"}, "fuente": "claude-t1"}
+{"texto": "borra el archivo viejo.txt de Documentos", "intencion": "delete_files", "datos": {"folder": "Documentos", "names": "viejo.txt"}, "fuente": "claude-t1"}
+{"texto": "a ver, elimina los vídeos de Descargas", "intencion": "delete_files", "datos": {"folder": "Descargas", "kind": "videos"}, "fuente": "claude-t1"}
+{"texto": "borra todo lo que hay en Escritorio", "intencion": "delete_files", "datos": {"folder": "Escritorio", "all": true}, "fuente": "claude-t1"}
+{"texto": "quita los zip de Descargas", "intencion": "delete_files", "datos": {"folder": "Descargas", "extension": "zip"}, "fuente": "claude-t1"}
+{"texto": "elimina el último archivo de Descargas", "intencion": "delete_files", "datos": {"folder": "Descargas", "newest": 1}, "fuente": "claude-t1"}
+{"texto": "borra las canciones de Descargas", "intencion": "delete_files", "datos": {"folder": "Descargas", "kind": "audio"}, "fuente": "claude-t1"}
+{"texto": "venga, borra los comprimidos de Documentos", "intencion": "delete_files", "datos": {"folder": "Documentos", "kind": "archives"}, "fuente": "claude-t1"}
+{"texto": "borra las carpetas de Escritorio", "intencion": "delete_files", "datos": {"folder": "Escritorio", "kind": "folders"}, "fuente": "claude-t1"}
+{"texto": "¿puedes eliminar los archivos tmp de Documentos?", "intencion": "delete_files", "datos": {"folder": "Documentos", "extension": "tmp"}, "fuente": "claude-t1"}
+{"texto": "borra los cinco últimos de Escritorio", "intencion": "delete_files", "datos": {"folder": "Escritorio", "newest": 5}, "fuente": "claude-t1"}
+{"texto": "elimina todos los archivos de Imágenes", "intencion": "delete_files", "datos": {"folder": "Imágenes", "all": true}, "fuente": "claude-t1"}
+{"texto": "borra presupuesto_viejo.xlsx de Documentos", "intencion": "delete_files", "datos": {"folder": "Documentos", "names": "presupuesto_viejo.xlsx"}, "fuente": "claude-t1"}
+{"texto": "quiero borrar las imágenes de Descargas", "intencion": "delete_files", "datos": {"folder": "Descargas", "kind": "images"}, "fuente": "claude-t1"}
+{"texto": "limpia Descargas, borra todo", "intencion": "delete_files", "datos": {"folder": "Descargas", "all": true}, "fuente": "claude-t1"}
+{"texto": "borra los documentos de Escritorio", "intencion": "delete_files", "datos": {"folder": "Escritorio", "kind": "documents"}, "fuente": "claude-t1"}
+{"texto": "empieza a dictar", "intencion": "dictation.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, dicta en el Word", "intencion": "dictation.start", "datos": {"app": "Word"}, "fuente": "claude-t1"}
+{"texto": "quiero dictar un texto", "intencion": "dictation.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "activa el dictado", "intencion": "dictation.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dicta en el bloc de notas", "intencion": "dictation.start", "datos": {"app": "bloc de notas"}, "fuente": "claude-t1"}
+{"texto": "porfa, ponte a dictar en Chrome", "intencion": "dictation.start", "datos": {"app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "modo dictado", "intencion": "dictation.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "empieza el dictado en Discord", "intencion": "dictation.start", "datos": {"app": "Discord"}, "fuente": "claude-t1"}
+{"texto": "a ver, dicta lo que te diga en Word", "intencion": "dictation.start", "datos": {"app": "Word"}, "fuente": "claude-t1"}
+{"texto": "venga, a dictar", "intencion": "dictation.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "vamos a dictar un correo", "intencion": "dictation.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "escribe lo que te vaya diciendo", "intencion": "dictation.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "empieza a escribir lo que diga en el bloc de notas", "intencion": "dictation.start", "datos": {"app": "bloc de notas"}, "fuente": "claude-t1"}
+{"texto": "activa el modo dictado en Telegram", "intencion": "dictation.start", "datos": {"app": "Telegram"}, "fuente": "claude-t1"}
+{"texto": "pon el dictado", "intencion": "dictation.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes ponerte a dictar?", "intencion": "dictation.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "inicia el dictado en WhatsApp", "intencion": "dictation.start", "datos": {"app": "WhatsApp"}, "fuente": "claude-t1"}
+{"texto": "quiero dictarte, empieza", "intencion": "dictation.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dictado en Notion", "intencion": "dictation.start", "datos": {"app": "Notion"}, "fuente": "claude-t1"}
+{"texto": "empieza a transcribir lo que hable", "intencion": "dictation.start", "datos": {}, "fuente": "claude-t1"}
+{"texto": "para de dictar", "intencion": "dictation.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, deja de dictar", "intencion": "dictation.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "termina el dictado", "intencion": "dictation.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "fin del dictado", "intencion": "dictation.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ya está, para el dictado", "intencion": "dictation.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "desactiva el dictado", "intencion": "dictation.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "deja de escribir lo que digo", "intencion": "dictation.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "porfa, detén el dictado", "intencion": "dictation.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "vale, ya no dictes más", "intencion": "dictation.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, para el dictado en Word", "intencion": "dictation.stop", "datos": {"app": "Word"}, "fuente": "claude-t1"}
+{"texto": "quita el modo dictado", "intencion": "dictation.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "para de transcribir", "intencion": "dictation.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ya he terminado de dictar", "intencion": "dictation.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "cierra el dictado", "intencion": "dictation.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, deja el dictado", "intencion": "dictation.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "sal del modo dictado", "intencion": "dictation.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "para el dictado en el bloc de notas", "intencion": "dictation.stop", "datos": {"app": "bloc de notas"}, "fuente": "claude-t1"}
+{"texto": "ya está bien de dictar", "intencion": "dictation.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "detén el dictado en Discord", "intencion": "dictation.stop", "datos": {"app": "Discord"}, "fuente": "claude-t1"}
+{"texto": "termina de dictar, gracias", "intencion": "dictation.stop", "datos": {}, "fuente": "claude-t1"}
+{"texto": "busca el archivo CV", "intencion": "find_files", "datos": {"query": "CV"}, "fuente": "claude-t1"}
+{"texto": "encuentra mis fotos de las vacaciones", "intencion": "find_files", "datos": {"query": "vacaciones", "kind": "images"}, "fuente": "claude-t1"}
+{"texto": "busca presupuesto en Descargas", "intencion": "find_files", "datos": {"query": "presupuesto", "folder": "Descargas"}, "fuente": "claude-t1"}
+{"texto": "a ver, busca los vídeos del Escritorio", "intencion": "find_files", "datos": {"kind": "videos", "folder": "Escritorio"}, "fuente": "claude-t1"}
+{"texto": "busca los últimos cinco archivos de Descargas", "intencion": "find_files", "datos": {"newest": true, "limit": 5, "folder": "Descargas"}, "fuente": "claude-t1"}
+{"texto": "¿dónde está el archivo de la factura?", "intencion": "find_files", "datos": {"query": "factura"}, "fuente": "claude-t1"}
+{"texto": "porfa, busca los archivos zip", "intencion": "find_files", "datos": {"extension": "zip"}, "fuente": "claude-t1"}
+{"texto": "busca algo que se llame contrato", "intencion": "find_files", "datos": {"query": "contrato"}, "fuente": "claude-t1"}
+{"texto": "encuéntrame los documentos de Documentos sobre el piso", "intencion": "find_files", "datos": {"kind": "documents", "folder": "Documentos", "query": "piso"}, "fuente": "claude-t1"}
+{"texto": "busca el último archivo que descargué", "intencion": "find_files", "datos": {"newest": true}, "fuente": "claude-t1"}
+{"texto": "venga, busca las canciones en Música", "intencion": "find_files", "datos": {"kind": "audio", "folder": "Música"}, "fuente": "claude-t1"}
+{"texto": "busca archivos llamados informe", "intencion": "find_files", "datos": {"query": "informe"}, "fuente": "claude-t1"}
+{"texto": "¿puedes buscar los instaladores?", "intencion": "find_files", "datos": {"kind": "installers"}, "fuente": "claude-t1"}
+{"texto": "busca los archivos png de Imágenes", "intencion": "find_files", "datos": {"extension": "png", "folder": "Imágenes"}, "fuente": "claude-t1"}
+{"texto": "localiza el archivo de la receta", "intencion": "find_files", "datos": {"query": "receta"}, "fuente": "claude-t1"}
+{"texto": "busca diez archivos con la palabra notas", "intencion": "find_files", "datos": {"query": "notas", "limit": 10}, "fuente": "claude-t1"}
+{"texto": "encuentra las imágenes de Escritorio", "intencion": "find_files", "datos": {"kind": "images", "folder": "Escritorio"}, "fuente": "claude-t1"}
+{"texto": "busca el excel de gastos", "intencion": "find_files", "datos": {"query": "gastos"}, "fuente": "claude-t1"}
+{"texto": "dónde tengo el archivo tesis", "intencion": "find_files", "datos": {"query": "tesis"}, "fuente": "claude-t1"}
+{"texto": "ponme el Chrome delante", "intencion": "focus_window", "datos": {"name": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "oye, pasa a Discord", "intencion": "focus_window", "datos": {"name": "Discord"}, "fuente": "claude-t1"}
+{"texto": "ve a la ventana de Spotify", "intencion": "focus_window", "datos": {"name": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "muéstrame el Word", "intencion": "focus_window", "datos": {"name": "Word"}, "fuente": "claude-t1"}
+{"texto": "cambia a Steam", "intencion": "focus_window", "datos": {"name": "Steam"}, "fuente": "claude-t1"}
+{"texto": "saca el Excel al frente", "intencion": "focus_window", "datos": {"name": "Excel"}, "fuente": "claude-t1"}
+{"texto": "porfa, ponme el Minecraft", "intencion": "focus_window", "datos": {"name": "Minecraft"}, "fuente": "claude-t1"}
+{"texto": "vuelve al navegador", "intencion": "focus_window", "datos": {"name": "navegador"}, "fuente": "claude-t1"}
+{"texto": "a ver, enséñame la ventana de OBS", "intencion": "focus_window", "datos": {"name": "OBS"}, "fuente": "claude-t1"}
+{"texto": "pasa a la ventana de Telegram", "intencion": "focus_window", "datos": {"name": "Telegram"}, "fuente": "claude-t1"}
+{"texto": "trae el bloc de notas", "intencion": "focus_window", "datos": {"name": "bloc de notas"}, "fuente": "claude-t1"}
+{"texto": "cámbiame a Teams", "intencion": "focus_window", "datos": {"name": "Teams"}, "fuente": "claude-t1"}
+{"texto": "ponme Visual Studio Code delante", "intencion": "focus_window", "datos": {"name": "Visual Studio Code"}, "fuente": "claude-t1"}
+{"texto": "venga, ve al Firefox", "intencion": "focus_window", "datos": {"name": "Firefox"}, "fuente": "claude-t1"}
+{"texto": "enfoca el explorador de archivos", "intencion": "focus_window", "datos": {"name": "explorador de archivos"}, "fuente": "claude-t1"}
+{"texto": "quiero ver el WhatsApp", "intencion": "focus_window", "datos": {"name": "WhatsApp"}, "fuente": "claude-t1"}
+{"texto": "pon delante el Photoshop", "intencion": "focus_window", "datos": {"name": "Photoshop"}, "fuente": "claude-t1"}
+{"texto": "cambia a la ventana de Outlook", "intencion": "focus_window", "datos": {"name": "Outlook"}, "fuente": "claude-t1"}
+{"texto": "saca la calculadora", "intencion": "focus_window", "datos": {"name": "calculadora"}, "fuente": "claude-t1"}
+{"texto": "vuelve a Valorant", "intencion": "focus_window", "datos": {"name": "Valorant"}, "fuente": "claude-t1"}
+{"texto": "¿qué tiempo hace?", "intencion": "get_weather", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, ¿va a llover mañana en Sevilla?", "intencion": "get_weather", "datos": {"city": "Sevilla"}, "fuente": "claude-t1"}
+{"texto": "dime el tiempo en Madrid", "intencion": "get_weather", "datos": {"city": "Madrid"}, "fuente": "claude-t1"}
+{"texto": "¿hace frío fuera?", "intencion": "get_weather", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué tiempo va a hacer el finde en Valencia?", "intencion": "get_weather", "datos": {"city": "Valencia"}, "fuente": "claude-t1"}
+{"texto": "a ver, ¿qué temperatura hace en Bilbao?", "intencion": "get_weather", "datos": {"city": "Bilbao"}, "fuente": "claude-t1"}
+{"texto": "¿necesito paraguas hoy?", "intencion": "get_weather", "datos": {}, "fuente": "claude-t1"}
+{"texto": "el tiempo en Barcelona, porfa", "intencion": "get_weather", "datos": {"city": "Barcelona"}, "fuente": "claude-t1"}
+{"texto": "¿cómo está el día?", "intencion": "get_weather", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿llueve en Zaragoza?", "intencion": "get_weather", "datos": {"city": "Zaragoza"}, "fuente": "claude-t1"}
+{"texto": "¿hará calor esta tarde?", "intencion": "get_weather", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, dime la previsión del tiempo", "intencion": "get_weather", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué tiempo hay en Málaga ahora?", "intencion": "get_weather", "datos": {"city": "Málaga"}, "fuente": "claude-t1"}
+{"texto": "¿cuántos grados hay ahora mismo?", "intencion": "get_weather", "datos": {}, "fuente": "claude-t1"}
+{"texto": "qué tal el tiempo hoy", "intencion": "get_weather", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿va a nevar en Granada?", "intencion": "get_weather", "datos": {"city": "Granada"}, "fuente": "claude-t1"}
+{"texto": "dime si va a hacer sol en Alicante", "intencion": "get_weather", "datos": {"city": "Alicante"}, "fuente": "claude-t1"}
+{"texto": "¿qué pronóstico hay para mañana?", "intencion": "get_weather", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, ¿cómo está el tiempo en Valladolid?", "intencion": "get_weather", "datos": {"city": "Valladolid"}, "fuente": "claude-t1"}
+{"texto": "¿me llevo chaqueta? ¿qué tiempo hace en Vigo?", "intencion": "get_weather", "datos": {"city": "Vigo"}, "fuente": "claude-t1"}
+{"texto": "oculta Discord", "intencion": "hide_apps.hide", "datos": {"app": "Discord"}, "fuente": "claude-t1"}
+{"texto": "oye, esconde el Spotify", "intencion": "hide_apps.hide", "datos": {"app": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "oculta todas las ventanas", "intencion": "hide_apps.hide", "datos": {}, "fuente": "claude-t1"}
+{"texto": "esconde las apps", "intencion": "hide_apps.hide", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oculta el Chrome un momento", "intencion": "hide_apps.hide", "datos": {"app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "porfa, esconde las ventanas, que viene mi jefe", "intencion": "hide_apps.hide", "datos": {}, "fuente": "claude-t1"}
+{"texto": "minimiza todo", "intencion": "hide_apps.hide", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oculta el Steam", "intencion": "hide_apps.hide", "datos": {"app": "Steam"}, "fuente": "claude-t1"}
+{"texto": "a ver, esconde el Telegram", "intencion": "hide_apps.hide", "datos": {"app": "Telegram"}, "fuente": "claude-t1"}
+{"texto": "oculta la ventana de WhatsApp", "intencion": "hide_apps.hide", "datos": {"app": "WhatsApp"}, "fuente": "claude-t1"}
+{"texto": "venga, oculta las aplicaciones", "intencion": "hide_apps.hide", "datos": {}, "fuente": "claude-t1"}
+{"texto": "esconde el Word", "intencion": "hide_apps.hide", "datos": {"app": "Word"}, "fuente": "claude-t1"}
+{"texto": "quita de en medio el OBS", "intencion": "hide_apps.hide", "datos": {"app": "OBS"}, "fuente": "claude-t1"}
+{"texto": "oculta las ventanas abiertas", "intencion": "hide_apps.hide", "datos": {}, "fuente": "claude-t1"}
+{"texto": "esconde Minecraft", "intencion": "hide_apps.hide", "datos": {"app": "Minecraft"}, "fuente": "claude-t1"}
+{"texto": "oculta el Teams", "intencion": "hide_apps.hide", "datos": {"app": "Teams"}, "fuente": "claude-t1"}
+{"texto": "¿puedes esconder las apps?", "intencion": "hide_apps.hide", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oculta Excel", "intencion": "hide_apps.hide", "datos": {"app": "Excel"}, "fuente": "claude-t1"}
+{"texto": "esconde el Firefox", "intencion": "hide_apps.hide", "datos": {"app": "Firefox"}, "fuente": "claude-t1"}
+{"texto": "oculta todo rápido", "intencion": "hide_apps.hide", "datos": {}, "fuente": "claude-t1"}
+{"texto": "muestra Discord", "intencion": "hide_apps.show", "datos": {"app": "Discord"}, "fuente": "claude-t1"}
+{"texto": "oye, vuelve a mostrar el Spotify", "intencion": "hide_apps.show", "datos": {"app": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "muestra las ventanas ocultas", "intencion": "hide_apps.show", "datos": {}, "fuente": "claude-t1"}
+{"texto": "devuélveme las apps", "intencion": "hide_apps.show", "datos": {}, "fuente": "claude-t1"}
+{"texto": "saca otra vez el Chrome", "intencion": "hide_apps.show", "datos": {"app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "porfa, muestra todo lo que escondiste", "intencion": "hide_apps.show", "datos": {}, "fuente": "claude-t1"}
+{"texto": "restaura las ventanas", "intencion": "hide_apps.show", "datos": {}, "fuente": "claude-t1"}
+{"texto": "muestra el Steam", "intencion": "hide_apps.show", "datos": {"app": "Steam"}, "fuente": "claude-t1"}
+{"texto": "a ver, enséñame otra vez el Telegram", "intencion": "hide_apps.show", "datos": {"app": "Telegram"}, "fuente": "claude-t1"}
+{"texto": "vuelve a mostrar la ventana de WhatsApp", "intencion": "hide_apps.show", "datos": {"app": "WhatsApp"}, "fuente": "claude-t1"}
+{"texto": "venga, muestra las aplicaciones", "intencion": "hide_apps.show", "datos": {}, "fuente": "claude-t1"}
+{"texto": "saca de nuevo el Word", "intencion": "hide_apps.show", "datos": {"app": "Word"}, "fuente": "claude-t1"}
+{"texto": "ya puedes mostrar las ventanas", "intencion": "hide_apps.show", "datos": {}, "fuente": "claude-t1"}
+{"texto": "muestra OBS otra vez", "intencion": "hide_apps.show", "datos": {"app": "OBS"}, "fuente": "claude-t1"}
+{"texto": "devuelve las ventanas que ocultaste", "intencion": "hide_apps.show", "datos": {}, "fuente": "claude-t1"}
+{"texto": "muestra el Teams", "intencion": "hide_apps.show", "datos": {"app": "Teams"}, "fuente": "claude-t1"}
+{"texto": "¿puedes volver a mostrar las apps?", "intencion": "hide_apps.show", "datos": {}, "fuente": "claude-t1"}
+{"texto": "muestra Excel", "intencion": "hide_apps.show", "datos": {"app": "Excel"}, "fuente": "claude-t1"}
+{"texto": "recupera el Firefox", "intencion": "hide_apps.show", "datos": {"app": "Firefox"}, "fuente": "claude-t1"}
+{"texto": "saca todo lo que estaba escondido", "intencion": "hide_apps.show", "datos": {}, "fuente": "claude-t1"}
+{"texto": "instala Discord", "intencion": "install_app.install", "datos": {"name": "Discord"}, "fuente": "claude-t1"}
+{"texto": "oye, instálame el VLC", "intencion": "install_app.install", "datos": {"name": "VLC"}, "fuente": "claude-t1"}
+{"texto": "instala Spotify", "intencion": "install_app.install", "datos": {"name": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "quiero instalar Steam", "intencion": "install_app.install", "datos": {"name": "Steam"}, "fuente": "claude-t1"}
+{"texto": "porfa, instala el 7-Zip", "intencion": "install_app.install", "datos": {"name": "7-Zip"}, "fuente": "claude-t1"}
+{"texto": "instala OBS Studio", "intencion": "install_app.install", "datos": {"name": "OBS Studio"}, "fuente": "claude-t1"}
+{"texto": "a ver, instala Telegram", "intencion": "install_app.install", "datos": {"name": "Telegram"}, "fuente": "claude-t1"}
+{"texto": "descarga e instala Firefox", "intencion": "install_app.install", "datos": {"name": "Firefox"}, "fuente": "claude-t1"}
+{"texto": "instálame el Notepad++", "intencion": "install_app.install", "datos": {"name": "Notepad++"}, "fuente": "claude-t1"}
+{"texto": "venga, instala Visual Studio Code", "intencion": "install_app.install", "datos": {"name": "Visual Studio Code"}, "fuente": "claude-t1"}
+{"texto": "¿puedes instalar Audacity?", "intencion": "install_app.install", "datos": {"name": "Audacity"}, "fuente": "claude-t1"}
+{"texto": "instala el Chrome", "intencion": "install_app.install", "datos": {"name": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "quiero tener GIMP, instálalo", "intencion": "install_app.install", "datos": {"name": "GIMP"}, "fuente": "claude-t1"}
+{"texto": "instala WhatsApp", "intencion": "install_app.install", "datos": {"name": "WhatsApp"}, "fuente": "claude-t1"}
+{"texto": "instálame Zoom", "intencion": "install_app.install", "datos": {"name": "Zoom"}, "fuente": "claude-t1"}
+{"texto": "instala el Epic Games", "intencion": "install_app.install", "datos": {"name": "Epic Games"}, "fuente": "claude-t1"}
+{"texto": "ponme instalado el Obsidian", "intencion": "install_app.install", "datos": {"name": "Obsidian"}, "fuente": "claude-t1"}
+{"texto": "instala Blender", "intencion": "install_app.install", "datos": {"name": "Blender"}, "fuente": "claude-t1"}
+{"texto": "instala el qBittorrent", "intencion": "install_app.install", "datos": {"name": "qBittorrent"}, "fuente": "claude-t1"}
+{"texto": "necesito instalar Python", "intencion": "install_app.install", "datos": {"name": "Python"}, "fuente": "claude-t1"}
+{"texto": "desinstala Discord", "intencion": "install_app.uninstall", "datos": {"name": "Discord"}, "fuente": "claude-t1"}
+{"texto": "oye, desinstálame el VLC", "intencion": "install_app.uninstall", "datos": {"name": "VLC"}, "fuente": "claude-t1"}
+{"texto": "desinstala Spotify", "intencion": "install_app.uninstall", "datos": {"name": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "quiero desinstalar Steam", "intencion": "install_app.uninstall", "datos": {"name": "Steam"}, "fuente": "claude-t1"}
+{"texto": "porfa, quita el 7-Zip del ordenador", "intencion": "install_app.uninstall", "datos": {"name": "7-Zip"}, "fuente": "claude-t1"}
+{"texto": "desinstala OBS Studio", "intencion": "install_app.uninstall", "datos": {"name": "OBS Studio"}, "fuente": "claude-t1"}
+{"texto": "a ver, desinstala Telegram", "intencion": "install_app.uninstall", "datos": {"name": "Telegram"}, "fuente": "claude-t1"}
+{"texto": "borra el programa Firefox del equipo", "intencion": "install_app.uninstall", "datos": {"name": "Firefox"}, "fuente": "claude-t1"}
+{"texto": "desinstálame el Notepad++", "intencion": "install_app.uninstall", "datos": {"name": "Notepad++"}, "fuente": "claude-t1"}
+{"texto": "venga, desinstala Minecraft", "intencion": "install_app.uninstall", "datos": {"name": "Minecraft"}, "fuente": "claude-t1"}
+{"texto": "¿puedes desinstalar Audacity?", "intencion": "install_app.uninstall", "datos": {"name": "Audacity"}, "fuente": "claude-t1"}
+{"texto": "desinstala el Chrome", "intencion": "install_app.uninstall", "datos": {"name": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "ya no uso GIMP, desinstálalo", "intencion": "install_app.uninstall", "datos": {"name": "GIMP"}, "fuente": "claude-t1"}
+{"texto": "desinstala Fortnite", "intencion": "install_app.uninstall", "datos": {"name": "Fortnite"}, "fuente": "claude-t1"}
+{"texto": "desinstálame Zoom", "intencion": "install_app.uninstall", "datos": {"name": "Zoom"}, "fuente": "claude-t1"}
+{"texto": "desinstala el Epic Games", "intencion": "install_app.uninstall", "datos": {"name": "Epic Games"}, "fuente": "claude-t1"}
+{"texto": "quita Valorant del PC", "intencion": "install_app.uninstall", "datos": {"name": "Valorant"}, "fuente": "claude-t1"}
+{"texto": "desinstala Blender", "intencion": "install_app.uninstall", "datos": {"name": "Blender"}, "fuente": "claude-t1"}
+{"texto": "desinstala el qBittorrent", "intencion": "install_app.uninstall", "datos": {"name": "qBittorrent"}, "fuente": "claude-t1"}
+{"texto": "elimina la aplicación Skype", "intencion": "install_app.uninstall", "datos": {"name": "Skype"}, "fuente": "claude-t1"}
+{"texto": "oye, dime las alarmas que tengo puestas", "intencion": "list_alarms", "datos": {}, "fuente": "claude-t1"}
+{"texto": "lista mis alarmas", "intencion": "list_alarms", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿tengo alguna alarma?", "intencion": "list_alarms", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, ¿qué alarmas hay?", "intencion": "list_alarms", "datos": {}, "fuente": "claude-t1"}
+{"texto": "enséñame las alarmas", "intencion": "list_alarms", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué alarmas tengo activas?", "intencion": "list_alarms", "datos": {}, "fuente": "claude-t1"}
+{"texto": "léeme las alarmas", "intencion": "list_alarms", "datos": {}, "fuente": "claude-t1"}
+{"texto": "porfa, dime qué alarmas tengo para mañana", "intencion": "list_alarms", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿hay alguna alarma puesta?", "intencion": "list_alarms", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, repasa las alarmas", "intencion": "list_alarms", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿a qué hora suena la próxima alarma?", "intencion": "list_alarms", "datos": {}, "fuente": "claude-t1"}
+{"texto": "dime todas las alarmas", "intencion": "list_alarms", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿cuántas alarmas tengo?", "intencion": "list_alarms", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿me dices las alarmas que tengo?", "intencion": "list_alarms", "datos": {}, "fuente": "claude-t1"}
+{"texto": "muéstrame las alarmas programadas", "intencion": "list_alarms", "datos": {}, "fuente": "claude-t1"}
+{"texto": "qué alarmas hay puestas", "intencion": "list_alarms", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿tengo alarmas para esta tarde?", "intencion": "list_alarms", "datos": {}, "fuente": "claude-t1"}
+{"texto": "comprueba si tengo alguna alarma", "intencion": "list_alarms", "datos": {}, "fuente": "claude-t1"}
+{"texto": "mis alarmas, a ver cuáles son", "intencion": "list_alarms", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, lista lo que hay en Documentos", "intencion": "list_files", "datos": {"folder": "Documentos", "all": true}, "fuente": "claude-t1"}
+{"texto": "enséñame los pdf de Documentos", "intencion": "list_files", "datos": {"folder": "Documentos", "extension": "pdf"}, "fuente": "claude-t1"}
+{"texto": "dime los últimos cinco archivos de Descargas", "intencion": "list_files", "datos": {"folder": "Descargas", "newest": 5}, "fuente": "claude-t1"}
+{"texto": "a ver, ¿qué tengo en el Escritorio?", "intencion": "list_files", "datos": {"folder": "Escritorio"}, "fuente": "claude-t1"}
+{"texto": "lista los vídeos de Vídeos", "intencion": "list_files", "datos": {"folder": "Vídeos", "kind": "videos"}, "fuente": "claude-t1"}
+{"texto": "porfa, dime qué carpetas hay en Documentos", "intencion": "list_files", "datos": {"folder": "Documentos", "kind": "folders"}, "fuente": "claude-t1"}
+{"texto": "muéstrame los instaladores de Descargas", "intencion": "list_files", "datos": {"folder": "Descargas", "kind": "installers"}, "fuente": "claude-t1"}
+{"texto": "¿cuáles son los últimos archivos del Escritorio?", "intencion": "list_files", "datos": {"folder": "Escritorio"}, "fuente": "claude-t1"}
+{"texto": "qué documentos hay en Documentos", "intencion": "list_files", "datos": {"folder": "Documentos", "kind": "documents"}, "fuente": "claude-t1"}
+{"texto": "venga, lista todo lo de Música", "intencion": "list_files", "datos": {"folder": "Música", "all": true}, "fuente": "claude-t1"}
+{"texto": "¿qué canciones tengo en Música?", "intencion": "list_files", "datos": {"folder": "Música", "kind": "audio"}, "fuente": "claude-t1"}
+{"texto": "léeme los archivos de Descargas incluyendo carpetas", "intencion": "list_files", "datos": {"folder": "Descargas", "include_folders": true}, "fuente": "claude-t1"}
+{"texto": "¿qué hay dentro de la carpeta Trabajo?", "intencion": "list_files", "datos": {"folder": "Trabajo"}, "fuente": "claude-t1"}
+{"texto": "dime los archivos zip de Descargas", "intencion": "list_files", "datos": {"folder": "Descargas", "extension": "zip"}, "fuente": "claude-t1"}
+{"texto": "lista el último archivo de Documentos", "intencion": "list_files", "datos": {"folder": "Documentos", "newest": 1}, "fuente": "claude-t1"}
+{"texto": "¿qué comprimidos hay en Descargas?", "intencion": "list_files", "datos": {"folder": "Descargas", "kind": "archives"}, "fuente": "claude-t1"}
+{"texto": "abre la lista de archivos de Escritorio", "intencion": "list_files", "datos": {"folder": "Escritorio"}, "fuente": "claude-t1"}
+{"texto": "¿qué contiene la carpeta Proyectos?", "intencion": "list_files", "datos": {"folder": "Proyectos"}, "fuente": "claude-t1"}
