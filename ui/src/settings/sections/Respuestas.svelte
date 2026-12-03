@@ -46,4 +46,17 @@
       />
     </Row>
   </Card>
+
+  <Card title="Cuando no está segura">
+    <Row
+      label="Preguntar antes de elegir"
+      hint="Si lo que dices se parece casi igual a dos o tres cosas (por ejemplo, Steam y Teams), Nyx pregunta cuál quieres. Puedes contestar «la segunda», «la de Steam» o «ninguna», y justo después «no, el otro» cambia a la otra."
+    >
+      <Toggle
+        label="Preguntar antes de elegir"
+        checked={data.responses.ask_when_unsure}
+        onchange={(ask_when_unsure) => settings.set({ responses: { ask_when_unsure } })}
+      />
+    </Row>
+  </Card>
 {/if}

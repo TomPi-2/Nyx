@@ -408,6 +408,8 @@
             expiresMs={bubble.expiresMs ?? 15000}
             onconfirm={() => primary && choose(primary.id)}
             oncancel={() => secondaryAction && choose(secondaryAction.id)}
+            choices={bubble.actions.length > 2 ? bubble.actions : null}
+            onchoose={choose}
           />
         {:else if bubble.kind === "undo"}
           <UndoPanel

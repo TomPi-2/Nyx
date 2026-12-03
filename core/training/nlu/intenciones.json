@@ -1,0 +1,3161 @@
+{
+  "version": 1,
+  "intenciones": [
+    {
+      "intencion": "app_action.answer_call",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "answer_call",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.back",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "back",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.bookmark",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "bookmark",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.close_tab",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "close_tab",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.command_palette",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "command_palette",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.downloads",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "downloads",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.find",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "find",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.forward",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "forward",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.fullscreen",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "fullscreen",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.history",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "history",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.incognito",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "incognito",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.like",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "like",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.mark_read",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "mark_read",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.new_tab",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "new_tab",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.new_window",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "new_window",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.next_tab",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "next_tab",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.previous_tab",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "previous_tab",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.print",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "print",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.quick_open",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "quick_open",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.quick_switcher",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "quick_switcher",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.reload",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "reload",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.reopen_tab",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "reopen_tab",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.repeat",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "repeat",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.save",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "save",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.save_as",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "save_as",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.search",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "search",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.shuffle",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "shuffle",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.toggle_deafen",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "toggle_deafen",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.toggle_mute",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "toggle_mute",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.toggle_sidebar",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "toggle_sidebar",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.up",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "up",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.volume_down",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "volume_down",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.volume_up",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "volume_up",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.zoom_in",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "zoom_in",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.zoom_out",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "zoom_out",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_action.zoom_reset",
+      "descripcion": "Acción dentro de una app abierta. Ej.: «amplía la página» (action=zoom_in), «busca un canal en Discord» (app=Discord, action=quick_switcher).",
+      "herramienta": "app_action",
+      "accion": "zoom_reset",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        },
+        {
+          "nombre": "times",
+          "tipo": "numero",
+          "descripcion": "Cuántas veces"
+        }
+      ]
+    },
+    {
+      "intencion": "app_reminder.add",
+      "descripcion": "Recordatorio que salta al abrir una app («cuando abra Discord, recuérdame…»).",
+      "herramienta": "app_reminder",
+      "accion": "add",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "La app que se abre"
+        },
+        {
+          "nombre": "text",
+          "tipo": "texto",
+          "descripcion": "Lo que hay que recordar"
+        }
+      ]
+    },
+    {
+      "intencion": "app_reminder.list",
+      "descripcion": "Recordatorio que salta al abrir una app («cuando abra Discord, recuérdame…»).",
+      "herramienta": "app_reminder",
+      "accion": "list",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "La app que se abre"
+        },
+        {
+          "nombre": "text",
+          "tipo": "texto",
+          "descripcion": "Lo que hay que recordar"
+        }
+      ]
+    },
+    {
+      "intencion": "app_reminder.delete",
+      "descripcion": "Recordatorio que salta al abrir una app («cuando abra Discord, recuérdame…»).",
+      "herramienta": "app_reminder",
+      "accion": "delete",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "La app que se abre"
+        },
+        {
+          "nombre": "text",
+          "tipo": "texto",
+          "descripcion": "Lo que hay que recordar"
+        }
+      ]
+    },
+    {
+      "intencion": "audio_output",
+      "descripcion": "Abre ajustes de sonido para cambiar la salida (Windows no deja hacerlo solo). Ej.: «pon el sonido en los auriculares».",
+      "herramienta": "audio_output",
+      "riesgo": "green",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "device",
+          "tipo": "texto",
+          "descripcion": "Dispositivo pedido (si se indica)"
+        }
+      ],
+      "ejemplos": [
+        "pon el sonido en los auriculares"
+      ]
+    },
+    {
+      "intencion": "calendar.add",
+      "descripcion": "Calendario: apuntar citas, ver un día o la semana, mover, borrar o importar .ics.",
+      "herramienta": "calendar",
+      "accion": "add",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "title",
+          "tipo": "texto",
+          "descripcion": "La cita, sin la fecha"
+        },
+        {
+          "nombre": "day",
+          "tipo": "opcion",
+          "descripcion": "Hoy, mañana o pasado",
+          "opciones": [
+            "today",
+            "tomorrow",
+            "after_tomorrow"
+          ]
+        },
+        {
+          "nombre": "weekday",
+          "tipo": "opcion",
+          "descripcion": "El próximo lunes, martes…",
+          "opciones": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday",
+            "saturday",
+            "sunday"
+          ]
+        },
+        {
+          "nombre": "date",
+          "tipo": "formato",
+          "descripcion": "Otro día (AAAA-MM-DD)",
+          "patron": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        {
+          "nombre": "month_day",
+          "tipo": "numero",
+          "descripcion": "«El día 20»"
+        },
+        {
+          "nombre": "time",
+          "tipo": "formato",
+          "descripcion": "Hora 24 h (HH:MM)",
+          "patron": "^([01]?\\d|2[0-3]):[0-5]\\d$"
+        },
+        {
+          "nombre": "minutes",
+          "tipo": "numero",
+          "descripcion": "Duración en minutos"
+        },
+        {
+          "nombre": "remind",
+          "tipo": "numero",
+          "descripcion": "Avisar estos minutos antes"
+        },
+        {
+          "nombre": "repeat",
+          "tipo": "opcion",
+          "descripcion": "Repetir cada semana, mes o año",
+          "opciones": [
+            "none",
+            "weekly",
+            "monthly",
+            "yearly"
+          ]
+        },
+        {
+          "nombre": "week",
+          "tipo": "si_no",
+          "descripcion": "read: toda la semana"
+        },
+        {
+          "nombre": "file",
+          "tipo": "texto",
+          "descripcion": "import: el .ics"
+        }
+      ]
+    },
+    {
+      "intencion": "calendar.read",
+      "descripcion": "Calendario: apuntar citas, ver un día o la semana, mover, borrar o importar .ics.",
+      "herramienta": "calendar",
+      "accion": "read",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "title",
+          "tipo": "texto",
+          "descripcion": "La cita, sin la fecha"
+        },
+        {
+          "nombre": "day",
+          "tipo": "opcion",
+          "descripcion": "Hoy, mañana o pasado",
+          "opciones": [
+            "today",
+            "tomorrow",
+            "after_tomorrow"
+          ]
+        },
+        {
+          "nombre": "weekday",
+          "tipo": "opcion",
+          "descripcion": "El próximo lunes, martes…",
+          "opciones": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday",
+            "saturday",
+            "sunday"
+          ]
+        },
+        {
+          "nombre": "date",
+          "tipo": "formato",
+          "descripcion": "Otro día (AAAA-MM-DD)",
+          "patron": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        {
+          "nombre": "month_day",
+          "tipo": "numero",
+          "descripcion": "«El día 20»"
+        },
+        {
+          "nombre": "time",
+          "tipo": "formato",
+          "descripcion": "Hora 24 h (HH:MM)",
+          "patron": "^([01]?\\d|2[0-3]):[0-5]\\d$"
+        },
+        {
+          "nombre": "minutes",
+          "tipo": "numero",
+          "descripcion": "Duración en minutos"
+        },
+        {
+          "nombre": "remind",
+          "tipo": "numero",
+          "descripcion": "Avisar estos minutos antes"
+        },
+        {
+          "nombre": "repeat",
+          "tipo": "opcion",
+          "descripcion": "Repetir cada semana, mes o año",
+          "opciones": [
+            "none",
+            "weekly",
+            "monthly",
+            "yearly"
+          ]
+        },
+        {
+          "nombre": "week",
+          "tipo": "si_no",
+          "descripcion": "read: toda la semana"
+        },
+        {
+          "nombre": "file",
+          "tipo": "texto",
+          "descripcion": "import: el .ics"
+        }
+      ]
+    },
+    {
+      "intencion": "calendar.move",
+      "descripcion": "Calendario: apuntar citas, ver un día o la semana, mover, borrar o importar .ics.",
+      "herramienta": "calendar",
+      "accion": "move",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "title",
+          "tipo": "texto",
+          "descripcion": "La cita, sin la fecha"
+        },
+        {
+          "nombre": "day",
+          "tipo": "opcion",
+          "descripcion": "Hoy, mañana o pasado",
+          "opciones": [
+            "today",
+            "tomorrow",
+            "after_tomorrow"
+          ]
+        },
+        {
+          "nombre": "weekday",
+          "tipo": "opcion",
+          "descripcion": "El próximo lunes, martes…",
+          "opciones": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday",
+            "saturday",
+            "sunday"
+          ]
+        },
+        {
+          "nombre": "date",
+          "tipo": "formato",
+          "descripcion": "Otro día (AAAA-MM-DD)",
+          "patron": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        {
+          "nombre": "month_day",
+          "tipo": "numero",
+          "descripcion": "«El día 20»"
+        },
+        {
+          "nombre": "time",
+          "tipo": "formato",
+          "descripcion": "Hora 24 h (HH:MM)",
+          "patron": "^([01]?\\d|2[0-3]):[0-5]\\d$"
+        },
+        {
+          "nombre": "minutes",
+          "tipo": "numero",
+          "descripcion": "Duración en minutos"
+        },
+        {
+          "nombre": "remind",
+          "tipo": "numero",
+          "descripcion": "Avisar estos minutos antes"
+        },
+        {
+          "nombre": "repeat",
+          "tipo": "opcion",
+          "descripcion": "Repetir cada semana, mes o año",
+          "opciones": [
+            "none",
+            "weekly",
+            "monthly",
+            "yearly"
+          ]
+        },
+        {
+          "nombre": "week",
+          "tipo": "si_no",
+          "descripcion": "read: toda la semana"
+        },
+        {
+          "nombre": "file",
+          "tipo": "texto",
+          "descripcion": "import: el .ics"
+        }
+      ]
+    },
+    {
+      "intencion": "calendar.delete",
+      "descripcion": "Calendario: apuntar citas, ver un día o la semana, mover, borrar o importar .ics.",
+      "herramienta": "calendar",
+      "accion": "delete",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "title",
+          "tipo": "texto",
+          "descripcion": "La cita, sin la fecha"
+        },
+        {
+          "nombre": "day",
+          "tipo": "opcion",
+          "descripcion": "Hoy, mañana o pasado",
+          "opciones": [
+            "today",
+            "tomorrow",
+            "after_tomorrow"
+          ]
+        },
+        {
+          "nombre": "weekday",
+          "tipo": "opcion",
+          "descripcion": "El próximo lunes, martes…",
+          "opciones": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday",
+            "saturday",
+            "sunday"
+          ]
+        },
+        {
+          "nombre": "date",
+          "tipo": "formato",
+          "descripcion": "Otro día (AAAA-MM-DD)",
+          "patron": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        {
+          "nombre": "month_day",
+          "tipo": "numero",
+          "descripcion": "«El día 20»"
+        },
+        {
+          "nombre": "time",
+          "tipo": "formato",
+          "descripcion": "Hora 24 h (HH:MM)",
+          "patron": "^([01]?\\d|2[0-3]):[0-5]\\d$"
+        },
+        {
+          "nombre": "minutes",
+          "tipo": "numero",
+          "descripcion": "Duración en minutos"
+        },
+        {
+          "nombre": "remind",
+          "tipo": "numero",
+          "descripcion": "Avisar estos minutos antes"
+        },
+        {
+          "nombre": "repeat",
+          "tipo": "opcion",
+          "descripcion": "Repetir cada semana, mes o año",
+          "opciones": [
+            "none",
+            "weekly",
+            "monthly",
+            "yearly"
+          ]
+        },
+        {
+          "nombre": "week",
+          "tipo": "si_no",
+          "descripcion": "read: toda la semana"
+        },
+        {
+          "nombre": "file",
+          "tipo": "texto",
+          "descripcion": "import: el .ics"
+        }
+      ]
+    },
+    {
+      "intencion": "calendar.import",
+      "descripcion": "Calendario: apuntar citas, ver un día o la semana, mover, borrar o importar .ics.",
+      "herramienta": "calendar",
+      "accion": "import",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "title",
+          "tipo": "texto",
+          "descripcion": "La cita, sin la fecha"
+        },
+        {
+          "nombre": "day",
+          "tipo": "opcion",
+          "descripcion": "Hoy, mañana o pasado",
+          "opciones": [
+            "today",
+            "tomorrow",
+            "after_tomorrow"
+          ]
+        },
+        {
+          "nombre": "weekday",
+          "tipo": "opcion",
+          "descripcion": "El próximo lunes, martes…",
+          "opciones": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday",
+            "saturday",
+            "sunday"
+          ]
+        },
+        {
+          "nombre": "date",
+          "tipo": "formato",
+          "descripcion": "Otro día (AAAA-MM-DD)",
+          "patron": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        {
+          "nombre": "month_day",
+          "tipo": "numero",
+          "descripcion": "«El día 20»"
+        },
+        {
+          "nombre": "time",
+          "tipo": "formato",
+          "descripcion": "Hora 24 h (HH:MM)",
+          "patron": "^([01]?\\d|2[0-3]):[0-5]\\d$"
+        },
+        {
+          "nombre": "minutes",
+          "tipo": "numero",
+          "descripcion": "Duración en minutos"
+        },
+        {
+          "nombre": "remind",
+          "tipo": "numero",
+          "descripcion": "Avisar estos minutos antes"
+        },
+        {
+          "nombre": "repeat",
+          "tipo": "opcion",
+          "descripcion": "Repetir cada semana, mes o año",
+          "opciones": [
+            "none",
+            "weekly",
+            "monthly",
+            "yearly"
+          ]
+        },
+        {
+          "nombre": "week",
+          "tipo": "si_no",
+          "descripcion": "read: toda la semana"
+        },
+        {
+          "nombre": "file",
+          "tipo": "texto",
+          "descripcion": "import: el .ics"
+        }
+      ]
+    },
+    {
+      "intencion": "cancel_alarm",
+      "descripcion": "Quita alarma o temporizador. Ej.: «quita la alarma de las 7» (which=07:00).",
+      "herramienta": "cancel_alarm",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "which",
+          "tipo": "texto",
+          "descripcion": "Hora, texto o «todas»"
+        }
+      ],
+      "ejemplos": [
+        "quita la alarma de las 7"
+      ]
+    },
+    {
+      "intencion": "clipboard.read",
+      "descripcion": "Lee o copia texto en el portapapeles. Ej.: «¿qué tengo copiado?» (action=read), «copia hola al portapapeles» (action=write, text=hola).",
+      "herramienta": "clipboard",
+      "accion": "read",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "text",
+          "tipo": "texto",
+          "descripcion": "Texto a copiar (para write)"
+        }
+      ]
+    },
+    {
+      "intencion": "clipboard.write",
+      "descripcion": "Lee o copia texto en el portapapeles. Ej.: «¿qué tengo copiado?» (action=read), «copia hola al portapapeles» (action=write, text=hola).",
+      "herramienta": "clipboard",
+      "accion": "write",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "text",
+          "tipo": "texto",
+          "descripcion": "Texto a copiar (para write)"
+        }
+      ]
+    },
+    {
+      "intencion": "close_all_apps",
+      "descripcion": "Cierra todas las apps abiertas (pide confirmación). Ej.: «cierra todo», «cierra todas las aplicaciones». Para una sola, close_app.",
+      "herramienta": "close_all_apps",
+      "riesgo": "red",
+      "en_partida": "blocked",
+      "datos": [],
+      "ejemplos": [
+        "cierra todo",
+        "cierra todas las aplicaciones"
+      ]
+    },
+    {
+      "intencion": "close_app",
+      "descripcion": "Cierra una aplicación. Ej.: «cierra Spotify» (name=Spotify).",
+      "herramienta": "close_app",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "name",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        }
+      ],
+      "ejemplos": [
+        "cierra Spotify"
+      ]
+    },
+    {
+      "intencion": "close_nyx_settings",
+      "descripcion": "Cierra la ventana de Ajustes de Nyx («cierra tus ajustes»).",
+      "herramienta": "close_nyx_settings",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [],
+      "ejemplos": [
+        "cierra tus ajustes"
+      ]
+    },
+    {
+      "intencion": "copy_files",
+      "descripcion": "Copia archivos a otra carpeta. Ej.: «copia las fotos a Imágenes» (kind=images); «cópialo al Escritorio» tras ver CV.pdf (names=[CV.pdf]).",
+      "herramienta": "copy_files",
+      "riesgo": "yellow",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "folder",
+          "tipo": "texto",
+          "descripcion": "Carpeta",
+          "obligatorio": true
+        },
+        {
+          "nombre": "names",
+          "tipo": "texto",
+          "descripcion": "Nombres"
+        },
+        {
+          "nombre": "newest",
+          "tipo": "numero",
+          "descripcion": "Últimos N"
+        },
+        {
+          "nombre": "kind",
+          "tipo": "opcion",
+          "descripcion": "Tipo",
+          "opciones": [
+            "images",
+            "videos",
+            "documents",
+            "audio",
+            "archives",
+            "installers",
+            "folders"
+          ]
+        },
+        {
+          "nombre": "extension",
+          "tipo": "texto",
+          "descripcion": "Extensión"
+        },
+        {
+          "nombre": "all",
+          "tipo": "si_no",
+          "descripcion": "Todos"
+        },
+        {
+          "nombre": "include_folders",
+          "tipo": "si_no",
+          "descripcion": "Incluir carpetas"
+        },
+        {
+          "nombre": "destination",
+          "tipo": "texto",
+          "descripcion": "Carpeta de destino",
+          "obligatorio": true
+        }
+      ],
+      "ejemplos": [
+        "copia las fotos a Imágenes",
+        "cópialo al Escritorio"
+      ]
+    },
+    {
+      "intencion": "create_folder",
+      "descripcion": "Crea una carpeta (nunca sirve para crear archivos). Ej.: «crea Fondos en Imágenes» (name=Fondos, parent=Imágenes).",
+      "herramienta": "create_folder",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "name",
+          "tipo": "texto",
+          "descripcion": "Nombre de la carpeta",
+          "obligatorio": true
+        },
+        {
+          "nombre": "parent",
+          "tipo": "texto",
+          "descripcion": "Carpeta donde crearla"
+        }
+      ],
+      "ejemplos": [
+        "crea Fondos en Imágenes"
+      ]
+    },
+    {
+      "intencion": "delete_files",
+      "descripcion": "Manda archivos o carpetas a la papelera. Ej.: «borra Fondos de Imágenes» (folder=Imágenes, names=[Fondos], include_folders=true) o «borra las carpetas de Descargas» (folder=Descargas, kind=folders).",
+      "herramienta": "delete_files",
+      "riesgo": "red",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "folder",
+          "tipo": "texto",
+          "descripcion": "Carpeta",
+          "obligatorio": true
+        },
+        {
+          "nombre": "names",
+          "tipo": "texto",
+          "descripcion": "Nombres"
+        },
+        {
+          "nombre": "newest",
+          "tipo": "numero",
+          "descripcion": "Últimos N"
+        },
+        {
+          "nombre": "kind",
+          "tipo": "opcion",
+          "descripcion": "Tipo",
+          "opciones": [
+            "images",
+            "videos",
+            "documents",
+            "audio",
+            "archives",
+            "installers",
+            "folders"
+          ]
+        },
+        {
+          "nombre": "extension",
+          "tipo": "texto",
+          "descripcion": "Extensión"
+        },
+        {
+          "nombre": "all",
+          "tipo": "si_no",
+          "descripcion": "Todos"
+        },
+        {
+          "nombre": "include_folders",
+          "tipo": "si_no",
+          "descripcion": "Incluir carpetas"
+        }
+      ],
+      "ejemplos": [
+        "borra Fondos de Imágenes",
+        "borra las carpetas de Descargas"
+      ]
+    },
+    {
+      "intencion": "dictation.start",
+      "descripcion": "Dictado: escribe en la app lo que el usuario vaya diciendo hasta «ya está».",
+      "herramienta": "dictation",
+      "accion": "start",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = la activa)"
+        }
+      ]
+    },
+    {
+      "intencion": "dictation.stop",
+      "descripcion": "Dictado: escribe en la app lo que el usuario vaya diciendo hasta «ya está».",
+      "herramienta": "dictation",
+      "accion": "stop",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = la activa)"
+        }
+      ]
+    },
+    {
+      "intencion": "find_files",
+      "descripcion": "Busca archivos por nombre. Ej.: «busca el contrato en Documentos» (query=contrato, folder=Documentos).",
+      "herramienta": "find_files",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "query",
+          "tipo": "texto",
+          "descripcion": "Parte del nombre"
+        },
+        {
+          "nombre": "kind",
+          "tipo": "opcion",
+          "descripcion": "Tipo",
+          "opciones": [
+            "images",
+            "videos",
+            "documents",
+            "audio",
+            "archives",
+            "installers",
+            "folders"
+          ]
+        },
+        {
+          "nombre": "extension",
+          "tipo": "texto",
+          "descripcion": "Extensión (pdf)"
+        },
+        {
+          "nombre": "folder",
+          "tipo": "texto",
+          "descripcion": "Carpeta"
+        },
+        {
+          "nombre": "limit",
+          "tipo": "numero"
+        },
+        {
+          "nombre": "newest",
+          "tipo": "si_no",
+          "descripcion": "Más recientes primero"
+        }
+      ],
+      "ejemplos": [
+        "busca el contrato en Documentos"
+      ]
+    },
+    {
+      "intencion": "focus_window",
+      "descripcion": "Trae al frente una ventana abierta. Ej.: «cambia a Chrome» (name=Chrome).",
+      "herramienta": "focus_window",
+      "riesgo": "green",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "name",
+          "tipo": "texto",
+          "descripcion": "App o título",
+          "obligatorio": true
+        }
+      ],
+      "ejemplos": [
+        "cambia a Chrome"
+      ]
+    },
+    {
+      "intencion": "get_weather",
+      "descripcion": "Consulta el tiempo y la previsión (Open-Meteo). Ej.: «¿va a llover mañana?», «¿qué temperatura hace en Madrid?» (city=Madrid).",
+      "herramienta": "get_weather",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "city",
+          "tipo": "texto",
+          "descripcion": "Ciudad (vacío = la de Ajustes)"
+        }
+      ],
+      "ejemplos": [
+        "¿va a llover mañana?",
+        "¿qué temperatura hace en Madrid?"
+      ]
+    },
+    {
+      "intencion": "hide_apps.hide",
+      "descripcion": "Oculta del todo una app (ni en la barra) o vuelve a enseñar las ocultas.",
+      "herramienta": "hide_apps",
+      "accion": "hide",
+      "riesgo": "yellow",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (show: vacío = todas)"
+        }
+      ]
+    },
+    {
+      "intencion": "hide_apps.show",
+      "descripcion": "Oculta del todo una app (ni en la barra) o vuelve a enseñar las ocultas.",
+      "herramienta": "hide_apps",
+      "accion": "show",
+      "riesgo": "yellow",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (show: vacío = todas)"
+        }
+      ]
+    },
+    {
+      "intencion": "install_app.install",
+      "descripcion": "Instala o desinstala un programa con winget, siempre con confirmación. Ej.: «instala VLC» (action=install, name=VLC), «desinstala Zoom» (action=uninstall).",
+      "herramienta": "install_app",
+      "accion": "install",
+      "riesgo": "red",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "name",
+          "tipo": "texto",
+          "descripcion": "Nombre del programa",
+          "obligatorio": true
+        }
+      ]
+    },
+    {
+      "intencion": "install_app.uninstall",
+      "descripcion": "Instala o desinstala un programa con winget, siempre con confirmación. Ej.: «instala VLC» (action=install, name=VLC), «desinstala Zoom» (action=uninstall).",
+      "herramienta": "install_app",
+      "accion": "uninstall",
+      "riesgo": "red",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "name",
+          "tipo": "texto",
+          "descripcion": "Nombre del programa",
+          "obligatorio": true
+        }
+      ]
+    },
+    {
+      "intencion": "list_alarms",
+      "descripcion": "Lista alarmas y temporizadores pendientes. Ej.: «¿qué alarmas tengo?».",
+      "herramienta": "list_alarms",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [],
+      "ejemplos": [
+        "¿qué alarmas tengo?"
+      ]
+    },
+    {
+      "intencion": "list_files",
+      "descripcion": "Lista archivos de una carpeta. Ej.: «los últimos 5 de Descargas» (folder=Descargas, newest=5).",
+      "herramienta": "list_files",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "folder",
+          "tipo": "texto",
+          "descripcion": "Carpeta",
+          "obligatorio": true
+        },
+        {
+          "nombre": "names",
+          "tipo": "texto",
+          "descripcion": "Nombres"
+        },
+        {
+          "nombre": "newest",
+          "tipo": "numero",
+          "descripcion": "Últimos N"
+        },
+        {
+          "nombre": "kind",
+          "tipo": "opcion",
+          "descripcion": "Tipo",
+          "opciones": [
+            "images",
+            "videos",
+            "documents",
+            "audio",
+            "archives",
+            "installers",
+            "folders"
+          ]
+        },
+        {
+          "nombre": "extension",
+          "tipo": "texto",
+          "descripcion": "Extensión"
+        },
+        {
+          "nombre": "all",
+          "tipo": "si_no",
+          "descripcion": "Todos"
+        },
+        {
+          "nombre": "include_folders",
+          "tipo": "si_no",
+          "descripcion": "Incluir carpetas"
+        }
+      ],
+      "ejemplos": [
+        "los últimos 5 de Descargas"
+      ]
+    },
+    {
+      "intencion": "list_items.add",
+      "descripcion": "Listas de Nyx (la compra…): añadir, quitar, leer, tachar o vaciar.",
+      "herramienta": "list_items",
+      "accion": "add",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "list",
+          "tipo": "texto",
+          "descripcion": "La lista: compra, pendientes…"
+        },
+        {
+          "nombre": "items",
+          "tipo": "texto",
+          "descripcion": "Lo que se añade o se quita"
+        }
+      ]
+    },
+    {
+      "intencion": "list_items.remove",
+      "descripcion": "Listas de Nyx (la compra…): añadir, quitar, leer, tachar o vaciar.",
+      "herramienta": "list_items",
+      "accion": "remove",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "list",
+          "tipo": "texto",
+          "descripcion": "La lista: compra, pendientes…"
+        },
+        {
+          "nombre": "items",
+          "tipo": "texto",
+          "descripcion": "Lo que se añade o se quita"
+        }
+      ]
+    },
+    {
+      "intencion": "list_items.read",
+      "descripcion": "Listas de Nyx (la compra…): añadir, quitar, leer, tachar o vaciar.",
+      "herramienta": "list_items",
+      "accion": "read",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "list",
+          "tipo": "texto",
+          "descripcion": "La lista: compra, pendientes…"
+        },
+        {
+          "nombre": "items",
+          "tipo": "texto",
+          "descripcion": "Lo que se añade o se quita"
+        }
+      ]
+    },
+    {
+      "intencion": "list_items.clear",
+      "descripcion": "Listas de Nyx (la compra…): añadir, quitar, leer, tachar o vaciar.",
+      "herramienta": "list_items",
+      "accion": "clear",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "list",
+          "tipo": "texto",
+          "descripcion": "La lista: compra, pendientes…"
+        },
+        {
+          "nombre": "items",
+          "tipo": "texto",
+          "descripcion": "Lo que se añade o se quita"
+        }
+      ]
+    },
+    {
+      "intencion": "list_items.done",
+      "descripcion": "Listas de Nyx (la compra…): añadir, quitar, leer, tachar o vaciar.",
+      "herramienta": "list_items",
+      "accion": "done",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "list",
+          "tipo": "texto",
+          "descripcion": "La lista: compra, pendientes…"
+        },
+        {
+          "nombre": "items",
+          "tipo": "texto",
+          "descripcion": "Lo que se añade o se quita"
+        }
+      ]
+    },
+    {
+      "intencion": "list_items.lists",
+      "descripcion": "Listas de Nyx (la compra…): añadir, quitar, leer, tachar o vaciar.",
+      "herramienta": "list_items",
+      "accion": "lists",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "list",
+          "tipo": "texto",
+          "descripcion": "La lista: compra, pendientes…"
+        },
+        {
+          "nombre": "items",
+          "tipo": "texto",
+          "descripcion": "Lo que se añade o se quita"
+        }
+      ]
+    },
+    {
+      "intencion": "media_control.pause",
+      "descripcion": "Controla música o vídeo. Ej.: «pausa YouTube» (action=pause, source=youtube).",
+      "herramienta": "media_control",
+      "accion": "pause",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "source",
+          "tipo": "texto",
+          "descripcion": "App o web (youtube…)"
+        },
+        {
+          "nombre": "music",
+          "tipo": "si_no",
+          "descripcion": "true en «pon música»"
+        }
+      ]
+    },
+    {
+      "intencion": "media_control.play",
+      "descripcion": "Controla música o vídeo. Ej.: «pausa YouTube» (action=pause, source=youtube).",
+      "herramienta": "media_control",
+      "accion": "play",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "source",
+          "tipo": "texto",
+          "descripcion": "App o web (youtube…)"
+        },
+        {
+          "nombre": "music",
+          "tipo": "si_no",
+          "descripcion": "true en «pon música»"
+        }
+      ]
+    },
+    {
+      "intencion": "media_control.play_pause",
+      "descripcion": "Controla música o vídeo. Ej.: «pausa YouTube» (action=pause, source=youtube).",
+      "herramienta": "media_control",
+      "accion": "play_pause",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "source",
+          "tipo": "texto",
+          "descripcion": "App o web (youtube…)"
+        },
+        {
+          "nombre": "music",
+          "tipo": "si_no",
+          "descripcion": "true en «pon música»"
+        }
+      ]
+    },
+    {
+      "intencion": "media_control.next",
+      "descripcion": "Controla música o vídeo. Ej.: «pausa YouTube» (action=pause, source=youtube).",
+      "herramienta": "media_control",
+      "accion": "next",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "source",
+          "tipo": "texto",
+          "descripcion": "App o web (youtube…)"
+        },
+        {
+          "nombre": "music",
+          "tipo": "si_no",
+          "descripcion": "true en «pon música»"
+        }
+      ]
+    },
+    {
+      "intencion": "media_control.previous",
+      "descripcion": "Controla música o vídeo. Ej.: «pausa YouTube» (action=pause, source=youtube).",
+      "herramienta": "media_control",
+      "accion": "previous",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "source",
+          "tipo": "texto",
+          "descripcion": "App o web (youtube…)"
+        },
+        {
+          "nombre": "music",
+          "tipo": "si_no",
+          "descripcion": "true en «pon música»"
+        }
+      ]
+    },
+    {
+      "intencion": "media_control.stop",
+      "descripcion": "Controla música o vídeo. Ej.: «pausa YouTube» (action=pause, source=youtube).",
+      "herramienta": "media_control",
+      "accion": "stop",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "source",
+          "tipo": "texto",
+          "descripcion": "App o web (youtube…)"
+        },
+        {
+          "nombre": "music",
+          "tipo": "si_no",
+          "descripcion": "true en «pon música»"
+        }
+      ]
+    },
+    {
+      "intencion": "mode.enter",
+      "descripcion": "Modos de Nyx: entrar (trabajo, noche, privacidad), salir o decir cuál hay.",
+      "herramienta": "mode",
+      "accion": "enter",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "mode",
+          "tipo": "texto",
+          "descripcion": "trabajo, noche, privacidad…"
+        }
+      ]
+    },
+    {
+      "intencion": "mode.exit",
+      "descripcion": "Modos de Nyx: entrar (trabajo, noche, privacidad), salir o decir cuál hay.",
+      "herramienta": "mode",
+      "accion": "exit",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "mode",
+          "tipo": "texto",
+          "descripcion": "trabajo, noche, privacidad…"
+        }
+      ]
+    },
+    {
+      "intencion": "mode.status",
+      "descripcion": "Modos de Nyx: entrar (trabajo, noche, privacidad), salir o decir cuál hay.",
+      "herramienta": "mode",
+      "accion": "status",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "mode",
+          "tipo": "texto",
+          "descripcion": "trabajo, noche, privacidad…"
+        }
+      ]
+    },
+    {
+      "intencion": "move_files",
+      "descripcion": "Mueve archivos a otra carpeta. Ej.: «mueve los 5 últimos a Documentos» (newest=5); «muévelo a Imágenes» tras ver foto.png (names=[foto.png]).",
+      "herramienta": "move_files",
+      "riesgo": "yellow",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "folder",
+          "tipo": "texto",
+          "descripcion": "Carpeta",
+          "obligatorio": true
+        },
+        {
+          "nombre": "names",
+          "tipo": "texto",
+          "descripcion": "Nombres"
+        },
+        {
+          "nombre": "newest",
+          "tipo": "numero",
+          "descripcion": "Últimos N"
+        },
+        {
+          "nombre": "kind",
+          "tipo": "opcion",
+          "descripcion": "Tipo",
+          "opciones": [
+            "images",
+            "videos",
+            "documents",
+            "audio",
+            "archives",
+            "installers",
+            "folders"
+          ]
+        },
+        {
+          "nombre": "extension",
+          "tipo": "texto",
+          "descripcion": "Extensión"
+        },
+        {
+          "nombre": "all",
+          "tipo": "si_no",
+          "descripcion": "Todos"
+        },
+        {
+          "nombre": "include_folders",
+          "tipo": "si_no",
+          "descripcion": "Incluir carpetas"
+        },
+        {
+          "nombre": "destination",
+          "tipo": "texto",
+          "descripcion": "Carpeta de destino",
+          "obligatorio": true
+        }
+      ],
+      "ejemplos": [
+        "mueve los 5 últimos a Documentos",
+        "muévelo a Imágenes"
+      ]
+    },
+    {
+      "intencion": "now_playing",
+      "descripcion": "Dice qué canción o vídeo suena ahora. Ej.: «¿qué suena?», «¿quién canta esto?».",
+      "herramienta": "now_playing",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [],
+      "ejemplos": [
+        "¿qué suena?",
+        "¿quién canta esto?"
+      ]
+    },
+    {
+      "intencion": "nyx_control",
+      "descripcion": "Cambia un ajuste tuyo, de Nyx. Ej.: «habla más despacio» (setting=velocidad de la voz, value=más despacio), «hazte más grande» (setting=tamaño, value=más grande), «cuando juegue, solo por voz» (setting=modo partida, value=solo voz).",
+      "herramienta": "nyx_control",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "setting",
+          "tipo": "opcion",
+          "descripcion": "Ajuste de Nyx",
+          "opciones": [
+            "calidad del cristal",
+            "velocidad de la voz",
+            "respuestas habladas",
+            "voz al escribir",
+            "modo partida",
+            "cerebro en partida",
+            "tamaño",
+            "sensibilidad",
+            "color",
+            "tono de los paneles",
+            "ciudad"
+          ],
+          "obligatorio": true
+        },
+        {
+          "nombre": "value",
+          "tipo": "texto",
+          "descripcion": "Valor dicho: «mínimo», «más despacio», «solo voz», «turquesa»…",
+          "obligatorio": true
+        }
+      ],
+      "ejemplos": [
+        "habla más despacio",
+        "hazte más grande",
+        "cuando juegue, solo por voz"
+      ]
+    },
+    {
+      "intencion": "nyx_info",
+      "descripcion": "Explica qué hace Nyx, sus ajustes o Tepnyx. Ej.: «explícame tu modo partida» (topic=modo partida).",
+      "herramienta": "nyx_info",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "topic",
+          "tipo": "texto",
+          "descripcion": "Apartado (modo partida, ajustes, privacidad…)"
+        }
+      ],
+      "ejemplos": [
+        "explícame tu modo partida"
+      ]
+    },
+    {
+      "intencion": "nyx_restart",
+      "descripcion": "Reinicia Nyx (no el ordenador). Ej.: «reiníciate».",
+      "herramienta": "nyx_restart",
+      "riesgo": "green",
+      "en_partida": "deferred",
+      "datos": [],
+      "ejemplos": [
+        "reiníciate"
+      ]
+    },
+    {
+      "intencion": "open_app",
+      "descripcion": "Abre una app o juego instalado. Ej.: «abre Spotify» (name=Spotify).",
+      "herramienta": "open_app",
+      "riesgo": "green",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "name",
+          "tipo": "texto",
+          "descripcion": "Nombre de la app",
+          "obligatorio": true
+        },
+        {
+          "nombre": "focus",
+          "tipo": "si_no",
+          "descripcion": "Traer al frente"
+        }
+      ],
+      "ejemplos": [
+        "abre Spotify"
+      ]
+    },
+    {
+      "intencion": "open_nyx_settings",
+      "descripcion": "Abre los Ajustes de Nyx. Ej.: «tus ajustes de partida» (section=partida).",
+      "herramienta": "open_nyx_settings",
+      "riesgo": "green",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "section",
+          "tipo": "opcion",
+          "descripcion": "Sección",
+          "opciones": [
+            "",
+            "general",
+            "apariencia",
+            "activacion",
+            "voz",
+            "respuestas",
+            "partida",
+            "modos",
+            "cerebro",
+            "extensiones",
+            "cache",
+            "privacidad",
+            "ayuda"
+          ]
+        }
+      ],
+      "ejemplos": [
+        "tus ajustes de partida"
+      ]
+    },
+    {
+      "intencion": "open_path",
+      "descripcion": "Abre una carpeta o archivo. Ej.: «abre Descargas» (target=Descargas).",
+      "herramienta": "open_path",
+      "riesgo": "green",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "target",
+          "tipo": "texto",
+          "descripcion": "Carpeta o ruta",
+          "obligatorio": true
+        },
+        {
+          "nombre": "focus",
+          "tipo": "si_no",
+          "descripcion": "Traer al frente"
+        }
+      ],
+      "ejemplos": [
+        "abre Descargas"
+      ]
+    },
+    {
+      "intencion": "open_settings",
+      "descripcion": "Abre la Configuración de Windows. Ej.: «ajustes de sonido» (page=sonido).",
+      "herramienta": "open_settings",
+      "riesgo": "green",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "page",
+          "tipo": "texto",
+          "descripcion": "Página (sonido, wifi, ratón…)"
+        },
+        {
+          "nombre": "focus",
+          "tipo": "si_no",
+          "descripcion": "Traer al frente"
+        }
+      ],
+      "ejemplos": [
+        "ajustes de sonido"
+      ]
+    },
+    {
+      "intencion": "open_url",
+      "descripcion": "Abre una web en el navegador. Ej.: «abre YouTube» (target=YouTube).",
+      "herramienta": "open_url",
+      "riesgo": "green",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "target",
+          "tipo": "texto",
+          "descripcion": "Web o dirección",
+          "obligatorio": true
+        },
+        {
+          "nombre": "focus",
+          "tipo": "si_no",
+          "descripcion": "Traer al frente"
+        }
+      ],
+      "ejemplos": [
+        "abre YouTube"
+      ]
+    },
+    {
+      "intencion": "pending.list",
+      "descripcion": "Ve o cancela lo diferido de la partida. Ej.: «¿qué tienes pendiente?» (action=list).",
+      "herramienta": "pending",
+      "accion": "list",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "which",
+          "tipo": "texto",
+          "descripcion": "Qué cancelar (vacío = todo)"
+        }
+      ]
+    },
+    {
+      "intencion": "pending.cancel",
+      "descripcion": "Ve o cancela lo diferido de la partida. Ej.: «¿qué tienes pendiente?» (action=list).",
+      "herramienta": "pending",
+      "accion": "cancel",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "which",
+          "tipo": "texto",
+          "descripcion": "Qué cancelar (vacío = todo)"
+        }
+      ]
+    },
+    {
+      "intencion": "privacy_check",
+      "descripcion": "Dice qué apps usan ahora (o han usado) el micrófono o la cámara.",
+      "herramienta": "privacy_check",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "device",
+          "tipo": "opcion",
+          "descripcion": "microphone, camera o both",
+          "opciones": [
+            "microphone",
+            "camera",
+            "both"
+          ]
+        },
+        {
+          "nombre": "when",
+          "tipo": "opcion",
+          "descripcion": "now (ahora), today (hoy) o recent (7 días)",
+          "opciones": [
+            "now",
+            "today",
+            "recent"
+          ]
+        }
+      ]
+    },
+    {
+      "intencion": "read_text",
+      "descripcion": "Lee lo seleccionado o un documento (PDF, Word, texto) para resumirlo, traducirlo o contestar sobre él.",
+      "herramienta": "read_text",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "source",
+          "tipo": "opcion",
+          "descripcion": "selection (lo seleccionado en pantalla) o document (un archivo)",
+          "opciones": [
+            "selection",
+            "document"
+          ],
+          "obligatorio": true
+        },
+        {
+          "nombre": "file",
+          "tipo": "texto",
+          "descripcion": "Nombre del documento"
+        },
+        {
+          "nombre": "folder",
+          "tipo": "texto",
+          "descripcion": "Carpeta (Descargas…)"
+        },
+        {
+          "nombre": "kind",
+          "tipo": "opcion",
+          "descripcion": "Tipo",
+          "opciones": [
+            "pdf",
+            "word",
+            "text"
+          ]
+        },
+        {
+          "nombre": "pages",
+          "tipo": "texto",
+          "descripcion": "Páginas: «5-10»"
+        }
+      ]
+    },
+    {
+      "intencion": "recent_files.open",
+      "descripcion": "Documentos abiertos hace poco: abrir el último o decir cuáles. Ej.: «abre el último Word».",
+      "herramienta": "recent_files",
+      "accion": "open",
+      "riesgo": "green",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "kind",
+          "tipo": "opcion",
+          "descripcion": "any, word, excel, powerpoint, pdf, image, video, text",
+          "opciones": [
+            "any",
+            "word",
+            "excel",
+            "powerpoint",
+            "pdf",
+            "image",
+            "video",
+            "text"
+          ]
+        },
+        {
+          "nombre": "count",
+          "tipo": "numero",
+          "descripcion": "Cuántos (list)"
+        }
+      ]
+    },
+    {
+      "intencion": "recent_files.list",
+      "descripcion": "Documentos abiertos hace poco: abrir el último o decir cuáles. Ej.: «abre el último Word».",
+      "herramienta": "recent_files",
+      "accion": "list",
+      "riesgo": "green",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "kind",
+          "tipo": "opcion",
+          "descripcion": "any, word, excel, powerpoint, pdf, image, video, text",
+          "opciones": [
+            "any",
+            "word",
+            "excel",
+            "powerpoint",
+            "pdf",
+            "image",
+            "video",
+            "text"
+          ]
+        },
+        {
+          "nombre": "count",
+          "tipo": "numero",
+          "descripcion": "Cuántos (list)"
+        }
+      ]
+    },
+    {
+      "intencion": "rename_file",
+      "descripcion": "Renombra archivo o carpeta. Ej.: «renombra informe a final» (folder=Descargas, name=informe, new_name=final).",
+      "herramienta": "rename_file",
+      "riesgo": "yellow",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "folder",
+          "tipo": "texto",
+          "descripcion": "Carpeta donde está",
+          "obligatorio": true
+        },
+        {
+          "nombre": "name",
+          "tipo": "texto",
+          "descripcion": "Nombre actual",
+          "obligatorio": true
+        },
+        {
+          "nombre": "new_name",
+          "tipo": "texto",
+          "descripcion": "Nombre nuevo",
+          "obligatorio": true
+        }
+      ],
+      "ejemplos": [
+        "renombra informe a final"
+      ]
+    },
+    {
+      "intencion": "run_powershell",
+      "descripcion": "Ejecuta un comando de PowerShell. Solo si ninguna otra herramienta sirve. Ej.: «¿qué IP tengo?» (Get-NetIPAddress), «¿cuánto lleva encendido el PC?» ((Get-Date) - (Get-CimInstance Win32_OperatingSystem).LastBootUpTime).",
+      "herramienta": "run_powershell",
+      "riesgo": "red",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "command",
+          "tipo": "texto",
+          "descripcion": "Comando de PowerShell exacto (solo si ninguna otra herramienta sirve)",
+          "obligatorio": true
+        }
+      ],
+      "ejemplos": [
+        "¿qué IP tengo?",
+        "¿cuánto lleva encendido el PC?"
+      ]
+    },
+    {
+      "intencion": "save_note",
+      "descripcion": "Guarda un texto en una nota nueva.",
+      "herramienta": "save_note",
+      "riesgo": "yellow",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "title",
+          "tipo": "texto",
+          "obligatorio": true
+        },
+        {
+          "nombre": "text",
+          "tipo": "texto",
+          "obligatorio": true
+        }
+      ]
+    },
+    {
+      "intencion": "screenshot",
+      "descripcion": "Hace una captura de pantalla. Ej.: «captura esta ventana» (target=window).",
+      "herramienta": "screenshot",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "target",
+          "tipo": "opcion",
+          "descripcion": "Monitor o ventana",
+          "opciones": [
+            "current",
+            "primary",
+            "all",
+            "window"
+          ]
+        }
+      ],
+      "ejemplos": [
+        "captura esta ventana"
+      ]
+    },
+    {
+      "intencion": "send_hotkey",
+      "descripcion": "Pulsa un atajo de teclado en una app. Ej.: «pulsa control s» (keys=ctrl+s).",
+      "herramienta": "send_hotkey",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "keys",
+          "tipo": "formato",
+          "descripcion": "Atajo (p. ej. ctrl+s)",
+          "patron": "^[a-z0-9]+(?:\\+[a-z0-9]+)*$",
+          "obligatorio": true
+        },
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        }
+      ],
+      "ejemplos": [
+        "pulsa control s"
+      ]
+    },
+    {
+      "intencion": "set_alarm",
+      "descripcion": "Pone alarma o recordatorio. Ej.: «alarma a las 7:30» (time=07:30).",
+      "herramienta": "set_alarm",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "time",
+          "tipo": "formato",
+          "descripcion": "Hora 24 h (HH:MM)",
+          "patron": "^([01]?\\d|2[0-3]):[0-5]\\d$",
+          "obligatorio": true
+        },
+        {
+          "nombre": "day",
+          "tipo": "opcion",
+          "descripcion": "Día (hoy o mañana)",
+          "opciones": [
+            "today",
+            "tomorrow"
+          ]
+        },
+        {
+          "nombre": "label",
+          "tipo": "texto",
+          "descripcion": "Texto del recordatorio"
+        },
+        {
+          "nombre": "repeat",
+          "tipo": "opcion",
+          "descripcion": "Repetir: daily, weekdays o weekends",
+          "opciones": [
+            "none",
+            "daily",
+            "weekdays",
+            "weekends"
+          ]
+        }
+      ],
+      "ejemplos": [
+        "alarma a las 7:30"
+      ]
+    },
+    {
+      "intencion": "set_brightness",
+      "descripcion": "Cambia el brillo de la pantalla. Ej.: «pon el brillo al 50» (level=50), «baja el brillo» (change=-20).",
+      "herramienta": "set_brightness",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "level",
+          "tipo": "numero",
+          "descripcion": "Nivel (0–100)"
+        },
+        {
+          "nombre": "change",
+          "tipo": "numero",
+          "descripcion": "Subir o bajar"
+        }
+      ],
+      "ejemplos": [
+        "pon el brillo al 50",
+        "baja el brillo"
+      ]
+    },
+    {
+      "intencion": "set_timer",
+      "descripcion": "Pone un temporizador. Ej.: «recuérdame en 10 min sacar la pizza» (minutes=10, label=sacar la pizza).",
+      "herramienta": "set_timer",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "hours",
+          "tipo": "numero"
+        },
+        {
+          "nombre": "minutes",
+          "tipo": "numero"
+        },
+        {
+          "nombre": "seconds",
+          "tipo": "numero"
+        },
+        {
+          "nombre": "label",
+          "tipo": "texto",
+          "descripcion": "Texto del recordatorio"
+        }
+      ],
+      "ejemplos": [
+        "recuérdame en 10 min sacar la pizza"
+      ]
+    },
+    {
+      "intencion": "set_volume",
+      "descripcion": "Cambia o silencia el volumen. Ej.: «pon el volumen al 40» (level=40).",
+      "herramienta": "set_volume",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "level",
+          "tipo": "numero",
+          "descripcion": "Nivel (0–100)"
+        },
+        {
+          "nombre": "change",
+          "tipo": "numero",
+          "descripcion": "Subir o bajar"
+        },
+        {
+          "nombre": "mute",
+          "tipo": "si_no",
+          "descripcion": "Silenciar"
+        },
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "Solo esta app"
+        }
+      ],
+      "ejemplos": [
+        "pon el volumen al 40"
+      ]
+    },
+    {
+      "intencion": "stopwatch.start",
+      "descripcion": "Controla un cronómetro. Ej.: «empieza un cronómetro» (action=start), «¿cuánto lleva?» (action=status), «para el cronómetro» (action=stop).",
+      "herramienta": "stopwatch",
+      "accion": "start",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": []
+    },
+    {
+      "intencion": "stopwatch.stop",
+      "descripcion": "Controla un cronómetro. Ej.: «empieza un cronómetro» (action=start), «¿cuánto lleva?» (action=status), «para el cronómetro» (action=stop).",
+      "herramienta": "stopwatch",
+      "accion": "stop",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": []
+    },
+    {
+      "intencion": "stopwatch.status",
+      "descripcion": "Controla un cronómetro. Ej.: «empieza un cronómetro» (action=start), «¿cuánto lleva?» (action=status), «para el cronómetro» (action=stop).",
+      "herramienta": "stopwatch",
+      "accion": "status",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": []
+    },
+    {
+      "intencion": "system_info",
+      "descripcion": "Consulta batería, CPU, RAM, disco libre, IP local o el proceso que más consume. Ej.: «¿cuánta RAM uso?» (what=ram), «¿qué consume más CPU?» (what=top).",
+      "herramienta": "system_info",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "what",
+          "tipo": "opcion",
+          "descripcion": "Qué dato",
+          "opciones": [
+            "battery",
+            "cpu",
+            "ram",
+            "disk",
+            "top",
+            "ip"
+          ],
+          "obligatorio": true
+        }
+      ],
+      "ejemplos": [
+        "¿cuánta RAM uso?",
+        "¿qué consume más CPU?"
+      ]
+    },
+    {
+      "intencion": "system_power.lock",
+      "descripcion": "Bloquea, suspende, reinicia o apaga el PC. Ej.: «bloquea el PC» (action=lock), «apaga el ordenador» (action=shutdown).",
+      "herramienta": "system_power",
+      "accion": "lock",
+      "riesgo": "green",
+      "en_partida": "blocked",
+      "datos": []
+    },
+    {
+      "intencion": "system_power.sleep",
+      "descripcion": "Bloquea, suspende, reinicia o apaga el PC. Ej.: «bloquea el PC» (action=lock), «apaga el ordenador» (action=shutdown).",
+      "herramienta": "system_power",
+      "accion": "sleep",
+      "riesgo": "green",
+      "en_partida": "blocked",
+      "datos": []
+    },
+    {
+      "intencion": "system_power.restart",
+      "descripcion": "Bloquea, suspende, reinicia o apaga el PC. Ej.: «bloquea el PC» (action=lock), «apaga el ordenador» (action=shutdown).",
+      "herramienta": "system_power",
+      "accion": "restart",
+      "riesgo": "green",
+      "en_partida": "blocked",
+      "datos": []
+    },
+    {
+      "intencion": "system_power.shutdown",
+      "descripcion": "Bloquea, suspende, reinicia o apaga el PC. Ej.: «bloquea el PC» (action=lock), «apaga el ordenador» (action=shutdown).",
+      "herramienta": "system_power",
+      "accion": "shutdown",
+      "riesgo": "green",
+      "en_partida": "blocked",
+      "datos": []
+    },
+    {
+      "intencion": "task.add",
+      "descripcion": "Tareas: apuntar (con día y hora opcionales), marcar hecha, ver o borrar.",
+      "herramienta": "task",
+      "accion": "add",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "text",
+          "tipo": "texto",
+          "descripcion": "La tarea, sin la fecha"
+        },
+        {
+          "nombre": "day",
+          "tipo": "opcion",
+          "descripcion": "Hoy o mañana",
+          "opciones": [
+            "today",
+            "tomorrow"
+          ]
+        },
+        {
+          "nombre": "date",
+          "tipo": "formato",
+          "descripcion": "Otro día (AAAA-MM-DD)",
+          "patron": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        {
+          "nombre": "time",
+          "tipo": "formato",
+          "descripcion": "Hora 24 h (HH:MM)",
+          "patron": "^([01]?\\d|2[0-3]):[0-5]\\d$"
+        }
+      ]
+    },
+    {
+      "intencion": "task.done",
+      "descripcion": "Tareas: apuntar (con día y hora opcionales), marcar hecha, ver o borrar.",
+      "herramienta": "task",
+      "accion": "done",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "text",
+          "tipo": "texto",
+          "descripcion": "La tarea, sin la fecha"
+        },
+        {
+          "nombre": "day",
+          "tipo": "opcion",
+          "descripcion": "Hoy o mañana",
+          "opciones": [
+            "today",
+            "tomorrow"
+          ]
+        },
+        {
+          "nombre": "date",
+          "tipo": "formato",
+          "descripcion": "Otro día (AAAA-MM-DD)",
+          "patron": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        {
+          "nombre": "time",
+          "tipo": "formato",
+          "descripcion": "Hora 24 h (HH:MM)",
+          "patron": "^([01]?\\d|2[0-3]):[0-5]\\d$"
+        }
+      ]
+    },
+    {
+      "intencion": "task.read",
+      "descripcion": "Tareas: apuntar (con día y hora opcionales), marcar hecha, ver o borrar.",
+      "herramienta": "task",
+      "accion": "read",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "text",
+          "tipo": "texto",
+          "descripcion": "La tarea, sin la fecha"
+        },
+        {
+          "nombre": "day",
+          "tipo": "opcion",
+          "descripcion": "Hoy o mañana",
+          "opciones": [
+            "today",
+            "tomorrow"
+          ]
+        },
+        {
+          "nombre": "date",
+          "tipo": "formato",
+          "descripcion": "Otro día (AAAA-MM-DD)",
+          "patron": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        {
+          "nombre": "time",
+          "tipo": "formato",
+          "descripcion": "Hora 24 h (HH:MM)",
+          "patron": "^([01]?\\d|2[0-3]):[0-5]\\d$"
+        }
+      ]
+    },
+    {
+      "intencion": "task.delete",
+      "descripcion": "Tareas: apuntar (con día y hora opcionales), marcar hecha, ver o borrar.",
+      "herramienta": "task",
+      "accion": "delete",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "text",
+          "tipo": "texto",
+          "descripcion": "La tarea, sin la fecha"
+        },
+        {
+          "nombre": "day",
+          "tipo": "opcion",
+          "descripcion": "Hoy o mañana",
+          "opciones": [
+            "today",
+            "tomorrow"
+          ]
+        },
+        {
+          "nombre": "date",
+          "tipo": "formato",
+          "descripcion": "Otro día (AAAA-MM-DD)",
+          "patron": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        {
+          "nombre": "time",
+          "tipo": "formato",
+          "descripcion": "Hora 24 h (HH:MM)",
+          "patron": "^([01]?\\d|2[0-3]):[0-5]\\d$"
+        }
+      ]
+    },
+    {
+      "intencion": "toggle_bluetooth",
+      "descripcion": "Activa o desactiva el Bluetooth. Ej.: «apaga el bluetooth» (enabled=false), «enciende el bluetooth» (enabled=true).",
+      "herramienta": "toggle_bluetooth",
+      "riesgo": "yellow",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "enabled",
+          "tipo": "si_no",
+          "descripcion": "True=activar, False=desactivar (vacío=alternar)"
+        }
+      ],
+      "ejemplos": [
+        "apaga el bluetooth",
+        "enciende el bluetooth"
+      ]
+    },
+    {
+      "intencion": "toggle_wifi",
+      "descripcion": "Activa o desactiva el Wi-Fi. Ej.: «desactiva el wifi» (enabled=false), «activa el wifi» (enabled=true).",
+      "herramienta": "toggle_wifi",
+      "riesgo": "yellow",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "enabled",
+          "tipo": "si_no",
+          "descripcion": "True=activar, False=desactivar (vacío=alternar)"
+        }
+      ],
+      "ejemplos": [
+        "desactiva el wifi",
+        "activa el wifi"
+      ]
+    },
+    {
+      "intencion": "type_text",
+      "descripcion": "Escribe texto en la app activa o en la app indicada. Ej.: «escribe en el Bloc de notas hola» (app=Bloc de notas, text=hola).",
+      "herramienta": "type_text",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "text",
+          "tipo": "texto",
+          "descripcion": "Texto a escribir",
+          "obligatorio": true
+        },
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        }
+      ],
+      "ejemplos": [
+        "escribe en el Bloc de notas hola"
+      ]
+    },
+    {
+      "intencion": "ui_action.click",
+      "descripcion": "Pulsa un botón, marca una casilla o lee un texto de una app por su nombre. Ej.: «pulsa Aceptar» (action=click, control=Aceptar), «marca Recordarme» (action=toggle), «¿qué pone en el aviso?» (action=read).",
+      "herramienta": "ui_action",
+      "accion": "click",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "control",
+          "tipo": "texto",
+          "descripcion": "Nombre del botón o texto",
+          "obligatorio": true
+        },
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        }
+      ]
+    },
+    {
+      "intencion": "ui_action.toggle",
+      "descripcion": "Pulsa un botón, marca una casilla o lee un texto de una app por su nombre. Ej.: «pulsa Aceptar» (action=click, control=Aceptar), «marca Recordarme» (action=toggle), «¿qué pone en el aviso?» (action=read).",
+      "herramienta": "ui_action",
+      "accion": "toggle",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "control",
+          "tipo": "texto",
+          "descripcion": "Nombre del botón o texto",
+          "obligatorio": true
+        },
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        }
+      ]
+    },
+    {
+      "intencion": "ui_action.read",
+      "descripcion": "Pulsa un botón, marca una casilla o lee un texto de una app por su nombre. Ej.: «pulsa Aceptar» (action=click, control=Aceptar), «marca Recordarme» (action=toggle), «¿qué pone en el aviso?» (action=read).",
+      "herramienta": "ui_action",
+      "accion": "read",
+      "riesgo": "yellow",
+      "en_partida": "blocked",
+      "datos": [
+        {
+          "nombre": "control",
+          "tipo": "texto",
+          "descripcion": "Nombre del botón o texto",
+          "obligatorio": true
+        },
+        {
+          "nombre": "app",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        }
+      ]
+    },
+    {
+      "intencion": "web_search",
+      "descripcion": "Busca en internet lo que no sabes o no recuerdas bien. Ej.: «busca quién fundó Tepnyx», «búscalo en el navegador» (how=navegador).",
+      "herramienta": "web_search",
+      "riesgo": "green",
+      "en_partida": "allowed",
+      "datos": [
+        {
+          "nombre": "query",
+          "tipo": "texto",
+          "descripcion": "Lo que hay que buscar",
+          "obligatorio": true
+        },
+        {
+          "nombre": "how",
+          "tipo": "opcion",
+          "descripcion": "resumen (lo cuenta Nyx) o navegador (lo abre)",
+          "opciones": [
+            "resumen",
+            "navegador"
+          ]
+        }
+      ],
+      "ejemplos": [
+        "busca quién fundó Tepnyx",
+        "búscalo en el navegador"
+      ]
+    },
+    {
+      "intencion": "window_layout.maximize",
+      "descripcion": "Coloca o mueve una ventana. Ej.: «Discord al otro monitor» (name=Discord, action=next_monitor).",
+      "herramienta": "window_layout",
+      "accion": "maximize",
+      "riesgo": "green",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "name",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        }
+      ]
+    },
+    {
+      "intencion": "window_layout.minimize",
+      "descripcion": "Coloca o mueve una ventana. Ej.: «Discord al otro monitor» (name=Discord, action=next_monitor).",
+      "herramienta": "window_layout",
+      "accion": "minimize",
+      "riesgo": "green",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "name",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        }
+      ]
+    },
+    {
+      "intencion": "window_layout.restore",
+      "descripcion": "Coloca o mueve una ventana. Ej.: «Discord al otro monitor» (name=Discord, action=next_monitor).",
+      "herramienta": "window_layout",
+      "accion": "restore",
+      "riesgo": "green",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "name",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        }
+      ]
+    },
+    {
+      "intencion": "window_layout.left",
+      "descripcion": "Coloca o mueve una ventana. Ej.: «Discord al otro monitor» (name=Discord, action=next_monitor).",
+      "herramienta": "window_layout",
+      "accion": "left",
+      "riesgo": "green",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "name",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        }
+      ]
+    },
+    {
+      "intencion": "window_layout.right",
+      "descripcion": "Coloca o mueve una ventana. Ej.: «Discord al otro monitor» (name=Discord, action=next_monitor).",
+      "herramienta": "window_layout",
+      "accion": "right",
+      "riesgo": "green",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "name",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        }
+      ]
+    },
+    {
+      "intencion": "window_layout.next_monitor",
+      "descripcion": "Coloca o mueve una ventana. Ej.: «Discord al otro monitor» (name=Discord, action=next_monitor).",
+      "herramienta": "window_layout",
+      "accion": "next_monitor",
+      "riesgo": "green",
+      "en_partida": "deferred",
+      "datos": [
+        {
+          "nombre": "name",
+          "tipo": "texto",
+          "descripcion": "App (vacío = activa)"
+        }
+      ]
+    },
+    {
+      "intencion": "conversacion",
+      "descripcion": "Preguntas, charla o lo que necesita pensar: lo contesta el LLM.",
+      "datos": []
+    },
+    {
+      "intencion": "no_para_nyx",
+      "descripcion": "No va para Nyx: habla con otra persona, piensa en voz alta, lee algo.",
+      "datos": []
+    },
+    {
+      "intencion": "fuera_de_dominio",
+      "descripcion": "Pide algo que Nyx no tiene ni puede hacer (pedir comida, llamar…).",
+      "datos": []
+    }
+  ]
+}

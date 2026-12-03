@@ -1,0 +1,332 @@
+{"texto": "apunta una tarea: comprar pan", "intencion": "task.add", "datos": {"text": "comprar pan"}, "fuente": "claude-t1"}
+{"texto": "añade a mis tareas llamar al dentista mañana", "intencion": "task.add", "datos": {"text": "llamar al dentista", "day": "tomorrow"}, "fuente": "claude-t1"}
+{"texto": "oye, apunta que tengo que pagar el alquiler hoy", "intencion": "task.add", "datos": {"text": "pagar el alquiler", "day": "today"}, "fuente": "claude-t1"}
+{"texto": "nueva tarea, entregar el trabajo de historia mañana a las 9", "intencion": "task.add", "datos": {"text": "entregar el trabajo de historia", "day": "tomorrow", "time": "09:00"}, "fuente": "claude-t1"}
+{"texto": "apúntame en la lista regar las plantas", "intencion": "task.add", "datos": {"text": "regar las plantas"}, "fuente": "claude-t1"}
+{"texto": "añade una tarea para hoy a las 18:30: ir al gimnasio", "intencion": "task.add", "datos": {"text": "ir al gimnasio", "day": "today", "time": "18:30"}, "fuente": "claude-t1"}
+{"texto": "tengo que acordarme de sacar la basura, apúntalo", "intencion": "task.add", "datos": {"text": "sacar la basura"}, "fuente": "claude-t1"}
+{"texto": "apunta tarea para el 15 de diciembre: renovar el seguro", "intencion": "task.add", "datos": {"text": "renovar el seguro", "date": "2026-12-15"}, "fuente": "claude-t1"}
+{"texto": "mete en mis tareas comprar regalos de Navidad", "intencion": "task.add", "datos": {"text": "comprar regalos de Navidad"}, "fuente": "claude-t1"}
+{"texto": "a ver, apúntame mañana revisar el correo", "intencion": "task.add", "datos": {"text": "revisar el correo", "day": "tomorrow"}, "fuente": "claude-t1"}
+{"texto": "añade tarea: preparar la presentación de Excel", "intencion": "task.add", "datos": {"text": "preparar la presentación de Excel"}, "fuente": "claude-t1"}
+{"texto": "porfa, apunta hoy a las 20:00 llamar a mi abuela", "intencion": "task.add", "datos": {"text": "llamar a mi abuela", "day": "today", "time": "20:00"}, "fuente": "claude-t1"}
+{"texto": "¿me apuntas una tarea? lavar el coche", "intencion": "task.add", "datos": {"text": "lavar el coche"}, "fuente": "claude-t1"}
+{"texto": "apunta para el 3 de enero hacer la declaración", "intencion": "task.add", "datos": {"text": "hacer la declaración", "date": "2027-01-03"}, "fuente": "claude-t1"}
+{"texto": "oye, añade a la lista de tareas devolver el paquete de Amazon", "intencion": "task.add", "datos": {"text": "devolver el paquete de Amazon"}, "fuente": "claude-t1"}
+{"texto": "nueva tarea mañana a las 7:15 hacer ejercicio", "intencion": "task.add", "datos": {"text": "hacer ejercicio", "day": "tomorrow", "time": "07:15"}, "fuente": "claude-t1"}
+{"texto": "apúntame que tengo que estudiar para el examen", "intencion": "task.add", "datos": {"text": "estudiar para el examen"}, "fuente": "claude-t1"}
+{"texto": "añade hoy comprar leche", "intencion": "task.add", "datos": {"text": "comprar leche", "day": "today"}, "fuente": "claude-t1"}
+{"texto": "venga, apunta recoger las llaves del taller", "intencion": "task.add", "datos": {"text": "recoger las llaves del taller"}, "fuente": "claude-t1"}
+{"texto": "guarda como tarea actualizar los drivers", "intencion": "task.add", "datos": {"text": "actualizar los drivers"}, "fuente": "claude-t1"}
+{"texto": "marca como hecha la tarea de comprar pan", "intencion": "task.done", "datos": {"text": "comprar pan"}, "fuente": "claude-t1"}
+{"texto": "ya he regado las plantas, táchalo", "intencion": "task.done", "datos": {"text": "regado las plantas"}, "fuente": "claude-t1"}
+{"texto": "oye, da por hecha la tarea de llamar al dentista", "intencion": "task.done", "datos": {"text": "llamar al dentista"}, "fuente": "claude-t1"}
+{"texto": "completa la tarea sacar la basura", "intencion": "task.done", "datos": {"text": "sacar la basura"}, "fuente": "claude-t1"}
+{"texto": "tacha lo de pagar el alquiler", "intencion": "task.done", "datos": {"text": "pagar el alquiler"}, "fuente": "claude-t1"}
+{"texto": "ya he hecho lo de ir al gimnasio", "intencion": "task.done", "datos": {"text": "ir al gimnasio"}, "fuente": "claude-t1"}
+{"texto": "marca como terminada la tarea de revisar el correo", "intencion": "task.done", "datos": {"text": "revisar el correo"}, "fuente": "claude-t1"}
+{"texto": "a ver, marca hecha lavar el coche", "intencion": "task.done", "datos": {"text": "lavar el coche"}, "fuente": "claude-t1"}
+{"texto": "ya está la tarea de entregar el trabajo de historia", "intencion": "task.done", "datos": {"text": "entregar el trabajo de historia"}, "fuente": "claude-t1"}
+{"texto": "dale por hecho lo de actualizar los drivers", "intencion": "task.done", "datos": {"text": "actualizar los drivers"}, "fuente": "claude-t1"}
+{"texto": "marca completada la tarea de comprar leche de hoy", "intencion": "task.done", "datos": {"text": "comprar leche", "day": "today"}, "fuente": "claude-t1"}
+{"texto": "oye, ya he terminado de preparar la presentación", "intencion": "task.done", "datos": {"text": "preparar la presentación"}, "fuente": "claude-t1"}
+{"texto": "tacha llamar a mi abuela de las tareas", "intencion": "task.done", "datos": {"text": "llamar a mi abuela"}, "fuente": "claude-t1"}
+{"texto": "porfa, marca como hecha estudiar para el examen", "intencion": "task.done", "datos": {"text": "estudiar para el examen"}, "fuente": "claude-t1"}
+{"texto": "ya recogí las llaves del taller, ponlo como hecho", "intencion": "task.done", "datos": {"text": "llaves del taller"}, "fuente": "claude-t1"}
+{"texto": "hecha la tarea de renovar el seguro", "intencion": "task.done", "datos": {"text": "renovar el seguro"}, "fuente": "claude-t1"}
+{"texto": "marca como lista la tarea de devolver el paquete", "intencion": "task.done", "datos": {"text": "devolver el paquete"}, "fuente": "claude-t1"}
+{"texto": "venga, completa hacer ejercicio", "intencion": "task.done", "datos": {"text": "hacer ejercicio"}, "fuente": "claude-t1"}
+{"texto": "ya he comprado los regalos de Navidad, táchalo", "intencion": "task.done", "datos": {"text": "regalos de Navidad"}, "fuente": "claude-t1"}
+{"texto": "da por terminada la tarea de hacer la declaración", "intencion": "task.done", "datos": {"text": "hacer la declaración"}, "fuente": "claude-t1"}
+{"texto": "¿qué tareas tengo?", "intencion": "task.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, ¿qué tengo pendiente para hoy?", "intencion": "task.read", "datos": {"day": "today"}, "fuente": "claude-t1"}
+{"texto": "léeme mis tareas de mañana", "intencion": "task.read", "datos": {"day": "tomorrow"}, "fuente": "claude-t1"}
+{"texto": "dime la lista de tareas", "intencion": "task.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, ¿qué tengo que hacer hoy?", "intencion": "task.read", "datos": {"day": "today"}, "fuente": "claude-t1"}
+{"texto": "¿qué tareas tengo apuntadas para mañana?", "intencion": "task.read", "datos": {"day": "tomorrow"}, "fuente": "claude-t1"}
+{"texto": "enséñame mis tareas", "intencion": "task.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué apunté para el 15 de diciembre?", "intencion": "task.read", "datos": {"date": "2026-12-15"}, "fuente": "claude-t1"}
+{"texto": "léeme lo que tengo por hacer", "intencion": "task.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "venga, repásame las tareas de hoy", "intencion": "task.read", "datos": {"day": "today"}, "fuente": "claude-t1"}
+{"texto": "¿tengo algo apuntado para mañana?", "intencion": "task.read", "datos": {"day": "tomorrow"}, "fuente": "claude-t1"}
+{"texto": "dime mis tareas pendientes, porfa", "intencion": "task.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿cuántas tareas me quedan?", "intencion": "task.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, ¿qué hay en mi lista de tareas?", "intencion": "task.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué tengo que hacer esta tarde? léeme las tareas de hoy", "intencion": "task.read", "datos": {"day": "today"}, "fuente": "claude-t1"}
+{"texto": "dime las tareas que tengo para el 3 de enero", "intencion": "task.read", "datos": {"date": "2027-01-03"}, "fuente": "claude-t1"}
+{"texto": "repasa mi agenda de tareas", "intencion": "task.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿qué me falta por hacer?", "intencion": "task.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "léeme las tareas de mañana por la mañana", "intencion": "task.read", "datos": {"day": "tomorrow"}, "fuente": "claude-t1"}
+{"texto": "a ver, ¿qué tareas hay para hoy a las 18:00?", "intencion": "task.read", "datos": {"day": "today", "time": "18:00"}, "fuente": "claude-t1"}
+{"texto": "borra la tarea de comprar pan", "intencion": "task.delete", "datos": {"text": "comprar pan"}, "fuente": "claude-t1"}
+{"texto": "elimina de mis tareas lo de llamar al dentista", "intencion": "task.delete", "datos": {"text": "llamar al dentista"}, "fuente": "claude-t1"}
+{"texto": "oye, quita la tarea de regar las plantas", "intencion": "task.delete", "datos": {"text": "regar las plantas"}, "fuente": "claude-t1"}
+{"texto": "borra lo de sacar la basura", "intencion": "task.delete", "datos": {"text": "sacar la basura"}, "fuente": "claude-t1"}
+{"texto": "elimina la tarea de pagar el alquiler", "intencion": "task.delete", "datos": {"text": "pagar el alquiler"}, "fuente": "claude-t1"}
+{"texto": "a ver, quita de la lista lavar el coche", "intencion": "task.delete", "datos": {"text": "lavar el coche"}, "fuente": "claude-t1"}
+{"texto": "borra la tarea que apunté para mañana: revisar el correo", "intencion": "task.delete", "datos": {"text": "revisar el correo", "day": "tomorrow"}, "fuente": "claude-t1"}
+{"texto": "ya no hace falta, borra lo de ir al gimnasio", "intencion": "task.delete", "datos": {"text": "ir al gimnasio"}, "fuente": "claude-t1"}
+{"texto": "elimina la tarea de estudiar para el examen", "intencion": "task.delete", "datos": {"text": "estudiar para el examen"}, "fuente": "claude-t1"}
+{"texto": "quita la tarea de hoy de comprar leche", "intencion": "task.delete", "datos": {"text": "comprar leche", "day": "today"}, "fuente": "claude-t1"}
+{"texto": "venga, borra lo de devolver el paquete de Amazon", "intencion": "task.delete", "datos": {"text": "devolver el paquete de Amazon"}, "fuente": "claude-t1"}
+{"texto": "porfa, elimina de las tareas actualizar los drivers", "intencion": "task.delete", "datos": {"text": "actualizar los drivers"}, "fuente": "claude-t1"}
+{"texto": "borra la tarea llamar a mi abuela", "intencion": "task.delete", "datos": {"text": "llamar a mi abuela"}, "fuente": "claude-t1"}
+{"texto": "quítame lo de preparar la presentación de Excel", "intencion": "task.delete", "datos": {"text": "preparar la presentación de Excel"}, "fuente": "claude-t1"}
+{"texto": "oye, elimina la tarea de hacer ejercicio de mañana", "intencion": "task.delete", "datos": {"text": "hacer ejercicio", "day": "tomorrow"}, "fuente": "claude-t1"}
+{"texto": "borra la de comprar regalos de Navidad", "intencion": "task.delete", "datos": {"text": "comprar regalos de Navidad"}, "fuente": "claude-t1"}
+{"texto": "elimina de la lista lo de renovar el seguro", "intencion": "task.delete", "datos": {"text": "renovar el seguro"}, "fuente": "claude-t1"}
+{"texto": "descarta la tarea de recoger las llaves del taller", "intencion": "task.delete", "datos": {"text": "recoger las llaves del taller"}, "fuente": "claude-t1"}
+{"texto": "quita eso de hacer la declaración de mis tareas", "intencion": "task.delete", "datos": {"text": "hacer la declaración"}, "fuente": "claude-t1"}
+{"texto": "borra la tarea de entregar el trabajo de historia", "intencion": "task.delete", "datos": {"text": "entregar el trabajo de historia"}, "fuente": "claude-t1"}
+{"texto": "activa el Bluetooth", "intencion": "toggle_bluetooth", "datos": {"enabled": true}, "fuente": "claude-t1"}
+{"texto": "oye, enciende el bluetooth, porfa", "intencion": "toggle_bluetooth", "datos": {"enabled": true}, "fuente": "claude-t1"}
+{"texto": "desactiva el bluetooth", "intencion": "toggle_bluetooth", "datos": {"enabled": false}, "fuente": "claude-t1"}
+{"texto": "quiero conectar los cascos, pon el bluetooth", "intencion": "toggle_bluetooth", "datos": {"enabled": true}, "fuente": "claude-t1"}
+{"texto": "cambia el bluetooth", "intencion": "toggle_bluetooth", "datos": {}, "fuente": "claude-t1"}
+{"texto": "quita el bluetooth, que no lo uso", "intencion": "toggle_bluetooth", "datos": {"enabled": false}, "fuente": "claude-t1"}
+{"texto": "a ver, ¿puedes encender el bluetooth?", "intencion": "toggle_bluetooth", "datos": {"enabled": true}, "fuente": "claude-t1"}
+{"texto": "apágame el bluetooth un rato", "intencion": "toggle_bluetooth", "datos": {"enabled": false}, "fuente": "claude-t1"}
+{"texto": "venga, activa el bluetooth del PC", "intencion": "toggle_bluetooth", "datos": {"enabled": true}, "fuente": "claude-t1"}
+{"texto": "pon el bluetooth en marcha", "intencion": "toggle_bluetooth", "datos": {"enabled": true}, "fuente": "claude-t1"}
+{"texto": "corta el bluetooth", "intencion": "toggle_bluetooth", "datos": {"enabled": false}, "fuente": "claude-t1"}
+{"texto": "alterna el bluetooth", "intencion": "toggle_bluetooth", "datos": {}, "fuente": "claude-t1"}
+{"texto": "enciéndeme el bluetooth que voy a poner el mando", "intencion": "toggle_bluetooth", "datos": {"enabled": true}, "fuente": "claude-t1"}
+{"texto": "oye, desconecta el bluetooth", "intencion": "toggle_bluetooth", "datos": {"enabled": false}, "fuente": "claude-t1"}
+{"texto": "dale al bluetooth", "intencion": "toggle_bluetooth", "datos": {}, "fuente": "claude-t1"}
+{"texto": "activa el bluetooth, anda", "intencion": "toggle_bluetooth", "datos": {"enabled": true}, "fuente": "claude-t1"}
+{"texto": "desactívame el bluetooth, porfa", "intencion": "toggle_bluetooth", "datos": {"enabled": false}, "fuente": "claude-t1"}
+{"texto": "pon el bluetooth para emparejar el ratón", "intencion": "toggle_bluetooth", "datos": {"enabled": true}, "fuente": "claude-t1"}
+{"texto": "apaga el bluetooth del ordenador", "intencion": "toggle_bluetooth", "datos": {"enabled": false}, "fuente": "claude-t1"}
+{"texto": "activa el wifi", "intencion": "toggle_wifi", "datos": {"enabled": true}, "fuente": "claude-t1"}
+{"texto": "oye, enciende el wifi", "intencion": "toggle_wifi", "datos": {"enabled": true}, "fuente": "claude-t1"}
+{"texto": "apaga el wifi, porfa", "intencion": "toggle_wifi", "datos": {"enabled": false}, "fuente": "claude-t1"}
+{"texto": "quita el wifi un momento", "intencion": "toggle_wifi", "datos": {"enabled": false}, "fuente": "claude-t1"}
+{"texto": "pon el wifi, que no tengo internet", "intencion": "toggle_wifi", "datos": {"enabled": true}, "fuente": "claude-t1"}
+{"texto": "cambia el wifi", "intencion": "toggle_wifi", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, ¿puedes activar el wifi?", "intencion": "toggle_wifi", "datos": {"enabled": true}, "fuente": "claude-t1"}
+{"texto": "desactívame el wifi", "intencion": "toggle_wifi", "datos": {"enabled": false}, "fuente": "claude-t1"}
+{"texto": "venga, enciende el wifi del portátil", "intencion": "toggle_wifi", "datos": {"enabled": true}, "fuente": "claude-t1"}
+{"texto": "corta el wifi", "intencion": "toggle_wifi", "datos": {"enabled": false}, "fuente": "claude-t1"}
+{"texto": "alterna el wifi", "intencion": "toggle_wifi", "datos": {}, "fuente": "claude-t1"}
+{"texto": "apaga la wifi que me ralentiza el ping", "intencion": "toggle_wifi", "datos": {"enabled": false}, "fuente": "claude-t1"}
+{"texto": "oye, activa la wifi otra vez", "intencion": "toggle_wifi", "datos": {"enabled": true}, "fuente": "claude-t1"}
+{"texto": "dale al wifi", "intencion": "toggle_wifi", "datos": {}, "fuente": "claude-t1"}
+{"texto": "desconecta el wifi", "intencion": "toggle_wifi", "datos": {"enabled": false}, "fuente": "claude-t1"}
+{"texto": "enciéndeme el wifi, anda", "intencion": "toggle_wifi", "datos": {"enabled": true}, "fuente": "claude-t1"}
+{"texto": "porfa, desactiva el wifi del equipo", "intencion": "toggle_wifi", "datos": {"enabled": false}, "fuente": "claude-t1"}
+{"texto": "activa el wifi, que lo tengo apagado", "intencion": "toggle_wifi", "datos": {"enabled": true}, "fuente": "claude-t1"}
+{"texto": "pon el wifi en marcha", "intencion": "toggle_wifi", "datos": {"enabled": true}, "fuente": "claude-t1"}
+{"texto": "escribe en el Bloc de notas hola", "intencion": "type_text", "datos": {"app": "Bloc de notas", "text": "hola"}, "fuente": "claude-t1"}
+{"texto": "oye, escribe buenos días a todos", "intencion": "type_text", "datos": {"text": "buenos días a todos"}, "fuente": "claude-t1"}
+{"texto": "teclea en Word nos vemos mañana a las cinco", "intencion": "type_text", "datos": {"app": "Word", "text": "nos vemos mañana a las cinco"}, "fuente": "claude-t1"}
+{"texto": "escribe en Discord ahora voy, esperadme", "intencion": "type_text", "datos": {"app": "Discord", "text": "ahora voy, esperadme"}, "fuente": "claude-t1"}
+{"texto": "escribe gracias por todo", "intencion": "type_text", "datos": {"text": "gracias por todo"}, "fuente": "claude-t1"}
+{"texto": "a ver, escribe en el Bloc de notas lista de la compra", "intencion": "type_text", "datos": {"app": "Bloc de notas", "text": "lista de la compra"}, "fuente": "claude-t1"}
+{"texto": "pon en WhatsApp ya estoy llegando", "intencion": "type_text", "datos": {"app": "WhatsApp", "text": "ya estoy llegando"}, "fuente": "claude-t1"}
+{"texto": "teclea un saludo: hola qué tal", "intencion": "type_text", "datos": {"text": "hola qué tal"}, "fuente": "claude-t1"}
+{"texto": "escribe en Chrome recetas de lentejas", "intencion": "type_text", "datos": {"app": "Chrome", "text": "recetas de lentejas"}, "fuente": "claude-t1"}
+{"texto": "venga, escribe en Telegram ahora te llamo", "intencion": "type_text", "datos": {"app": "Telegram", "text": "ahora te llamo"}, "fuente": "claude-t1"}
+{"texto": "escríbeme en el Bloc de notas apuntes de la reunión", "intencion": "type_text", "datos": {"app": "Bloc de notas", "text": "apuntes de la reunión"}, "fuente": "claude-t1"}
+{"texto": "escribe ok, perfecto", "intencion": "type_text", "datos": {"text": "ok, perfecto"}, "fuente": "claude-t1"}
+{"texto": "porfa, teclea en Word querido cliente", "intencion": "type_text", "datos": {"app": "Word", "text": "querido cliente"}, "fuente": "claude-t1"}
+{"texto": "escribe en Visual Studio Code hola mundo", "intencion": "type_text", "datos": {"app": "Visual Studio Code", "text": "hola mundo"}, "fuente": "claude-t1"}
+{"texto": "oye, escribe ahora mismo te contesto", "intencion": "type_text", "datos": {"text": "ahora mismo te contesto"}, "fuente": "claude-t1"}
+{"texto": "dicta en Discord buena partida chicos", "intencion": "type_text", "datos": {"app": "Discord", "text": "buena partida chicos"}, "fuente": "claude-t1"}
+{"texto": "escribe me voy a dormir, hasta mañana", "intencion": "type_text", "datos": {"text": "me voy a dormir, hasta mañana"}, "fuente": "claude-t1"}
+{"texto": "escribe en Excel total de enero", "intencion": "type_text", "datos": {"app": "Excel", "text": "total de enero"}, "fuente": "claude-t1"}
+{"texto": "teclea en el Bloc de notas ideas para el canal", "intencion": "type_text", "datos": {"app": "Bloc de notas", "text": "ideas para el canal"}, "fuente": "claude-t1"}
+{"texto": "¿puedes escribir un gracias en Slack?", "intencion": "type_text", "datos": {"app": "Slack", "text": "gracias"}, "fuente": "claude-t1"}
+{"texto": "pulsa Aceptar", "intencion": "ui_action.click", "datos": {"control": "Aceptar"}, "fuente": "claude-t1"}
+{"texto": "oye, dale al botón Guardar", "intencion": "ui_action.click", "datos": {"control": "Guardar"}, "fuente": "claude-t1"}
+{"texto": "haz clic en Cancelar", "intencion": "ui_action.click", "datos": {"control": "Cancelar"}, "fuente": "claude-t1"}
+{"texto": "pulsa Siguiente en el instalador", "intencion": "ui_action.click", "datos": {"control": "Siguiente", "app": "instalador"}, "fuente": "claude-t1"}
+{"texto": "dale a Enviar", "intencion": "ui_action.click", "datos": {"control": "Enviar"}, "fuente": "claude-t1"}
+{"texto": "a ver, pulsa el botón Reproducir en Spotify", "intencion": "ui_action.click", "datos": {"control": "Reproducir", "app": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "haz clic en el botón Iniciar sesión de Discord", "intencion": "ui_action.click", "datos": {"control": "Iniciar sesión", "app": "Discord"}, "fuente": "claude-t1"}
+{"texto": "aprieta el botón Aplicar", "intencion": "ui_action.click", "datos": {"control": "Aplicar"}, "fuente": "claude-t1"}
+{"texto": "venga, dale a Aceptar", "intencion": "ui_action.click", "datos": {"control": "Aceptar"}, "fuente": "claude-t1"}
+{"texto": "pulsa Instalar", "intencion": "ui_action.click", "datos": {"control": "Instalar"}, "fuente": "claude-t1"}
+{"texto": "clica en Descargar en Chrome", "intencion": "ui_action.click", "datos": {"control": "Descargar", "app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "pulsa el botón Sí", "intencion": "ui_action.click", "datos": {"control": "Sí"}, "fuente": "claude-t1"}
+{"texto": "porfa, dale al botón Omitir", "intencion": "ui_action.click", "datos": {"control": "Omitir"}, "fuente": "claude-t1"}
+{"texto": "pulsa Finalizar", "intencion": "ui_action.click", "datos": {"control": "Finalizar"}, "fuente": "claude-t1"}
+{"texto": "oye, haz clic en Abrir en el Explorador", "intencion": "ui_action.click", "datos": {"control": "Abrir", "app": "Explorador"}, "fuente": "claude-t1"}
+{"texto": "dale a Nueva partida en el Minecraft", "intencion": "ui_action.click", "datos": {"control": "Nueva partida", "app": "Minecraft"}, "fuente": "claude-t1"}
+{"texto": "pulsa Más tarde", "intencion": "ui_action.click", "datos": {"control": "Más tarde"}, "fuente": "claude-t1"}
+{"texto": "clic en el botón Cerrar", "intencion": "ui_action.click", "datos": {"control": "Cerrar"}, "fuente": "claude-t1"}
+{"texto": "dale a Reintentar", "intencion": "ui_action.click", "datos": {"control": "Reintentar"}, "fuente": "claude-t1"}
+{"texto": "marca Recordarme", "intencion": "ui_action.toggle", "datos": {"control": "Recordarme"}, "fuente": "claude-t1"}
+{"texto": "oye, marca la casilla Acepto los términos", "intencion": "ui_action.toggle", "datos": {"control": "Acepto los términos"}, "fuente": "claude-t1"}
+{"texto": "activa la casilla Iniciar con Windows", "intencion": "ui_action.toggle", "datos": {"control": "Iniciar con Windows"}, "fuente": "claude-t1"}
+{"texto": "desmarca Recordar contraseña", "intencion": "ui_action.toggle", "datos": {"control": "Recordar contraseña"}, "fuente": "claude-t1"}
+{"texto": "marca la opción Pantalla completa en el Valorant", "intencion": "ui_action.toggle", "datos": {"control": "Pantalla completa", "app": "Valorant"}, "fuente": "claude-t1"}
+{"texto": "a ver, marca la casilla Mantener sesión iniciada", "intencion": "ui_action.toggle", "datos": {"control": "Mantener sesión iniciada"}, "fuente": "claude-t1"}
+{"texto": "quita la marca de Enviar estadísticas", "intencion": "ui_action.toggle", "datos": {"control": "Enviar estadísticas"}, "fuente": "claude-t1"}
+{"texto": "activa la opción Modo oscuro en Discord", "intencion": "ui_action.toggle", "datos": {"control": "Modo oscuro", "app": "Discord"}, "fuente": "claude-t1"}
+{"texto": "marca la casilla de No volver a mostrar", "intencion": "ui_action.toggle", "datos": {"control": "No volver a mostrar"}, "fuente": "claude-t1"}
+{"texto": "venga, marca Sincronizar", "intencion": "ui_action.toggle", "datos": {"control": "Sincronizar"}, "fuente": "claude-t1"}
+{"texto": "desactiva la casilla Notificaciones en Spotify", "intencion": "ui_action.toggle", "datos": {"control": "Notificaciones", "app": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "pon la marca en Sincronizar la nube", "intencion": "ui_action.toggle", "datos": {"control": "Sincronizar la nube"}, "fuente": "claude-t1"}
+{"texto": "marca la opción Vsync en los ajustes del Fortnite", "intencion": "ui_action.toggle", "datos": {"control": "Vsync", "app": "Fortnite"}, "fuente": "claude-t1"}
+{"texto": "oye, desmarca Abrir al iniciar", "intencion": "ui_action.toggle", "datos": {"control": "Abrir al iniciar"}, "fuente": "claude-t1"}
+{"texto": "marca la casilla Modo avión", "intencion": "ui_action.toggle", "datos": {"control": "Modo avión"}, "fuente": "claude-t1"}
+{"texto": "activa Reproducción automática", "intencion": "ui_action.toggle", "datos": {"control": "Reproducción automática"}, "fuente": "claude-t1"}
+{"texto": "porfa, marca Aceptar cookies", "intencion": "ui_action.toggle", "datos": {"control": "Aceptar cookies"}, "fuente": "claude-t1"}
+{"texto": "desmarca la casilla Mostrar FPS", "intencion": "ui_action.toggle", "datos": {"control": "Mostrar FPS"}, "fuente": "claude-t1"}
+{"texto": "marca la opción Ejecutar como administrador", "intencion": "ui_action.toggle", "datos": {"control": "Ejecutar como administrador"}, "fuente": "claude-t1"}
+{"texto": "activa el interruptor Subtítulos en Netflix", "intencion": "ui_action.toggle", "datos": {"control": "Subtítulos", "app": "Netflix"}, "fuente": "claude-t1"}
+{"texto": "¿qué pone en el aviso?", "intencion": "ui_action.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, léeme lo que dice el mensaje de error", "intencion": "ui_action.read", "datos": {"control": "mensaje de error"}, "fuente": "claude-t1"}
+{"texto": "¿qué dice la ventana que ha salido?", "intencion": "ui_action.read", "datos": {}, "fuente": "claude-t1"}
+{"texto": "léeme el aviso de Windows", "intencion": "ui_action.read", "datos": {"control": "aviso", "app": "Windows"}, "fuente": "claude-t1"}
+{"texto": "¿qué pone en el botón de abajo?", "intencion": "ui_action.read", "datos": {"control": "botón"}, "fuente": "claude-t1"}
+{"texto": "a ver, ¿qué dice la notificación de Discord?", "intencion": "ui_action.read", "datos": {"control": "notificación", "app": "Discord"}, "fuente": "claude-t1"}
+{"texto": "léeme el texto del cuadro de diálogo", "intencion": "ui_action.read", "datos": {"control": "cuadro de diálogo"}, "fuente": "claude-t1"}
+{"texto": "¿qué pone en el mensaje que me ha salido?", "intencion": "ui_action.read", "datos": {"control": "mensaje"}, "fuente": "claude-t1"}
+{"texto": "dime qué dice el error de Steam", "intencion": "ui_action.read", "datos": {"control": "error", "app": "Steam"}, "fuente": "claude-t1"}
+{"texto": "venga, léeme el título de la ventana", "intencion": "ui_action.read", "datos": {"control": "título"}, "fuente": "claude-t1"}
+{"texto": "¿qué pone en la barra de estado?", "intencion": "ui_action.read", "datos": {"control": "barra de estado"}, "fuente": "claude-t1"}
+{"texto": "léeme el aviso del antivirus", "intencion": "ui_action.read", "datos": {"control": "aviso", "app": "antivirus"}, "fuente": "claude-t1"}
+{"texto": "¿qué dice el cartel de la pantalla?", "intencion": "ui_action.read", "datos": {"control": "cartel"}, "fuente": "claude-t1"}
+{"texto": "oye, ¿qué pone en el aviso de actualización?", "intencion": "ui_action.read", "datos": {"control": "aviso de actualización"}, "fuente": "claude-t1"}
+{"texto": "léeme lo que pone en la ventana emergente", "intencion": "ui_action.read", "datos": {"control": "ventana emergente"}, "fuente": "claude-t1"}
+{"texto": "¿qué texto sale en el campo de nombre?", "intencion": "ui_action.read", "datos": {"control": "campo de nombre"}, "fuente": "claude-t1"}
+{"texto": "porfa, dime qué pone en el mensaje de Chrome", "intencion": "ui_action.read", "datos": {"control": "mensaje", "app": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "lee el aviso que ha saltado", "intencion": "ui_action.read", "datos": {"control": "aviso"}, "fuente": "claude-t1"}
+{"texto": "¿qué dice el mensaje en pantalla? no lo entiendo", "intencion": "ui_action.read", "datos": {"control": "mensaje"}, "fuente": "claude-t1"}
+{"texto": "léeme qué pone en el botón de Spotify", "intencion": "ui_action.read", "datos": {"control": "botón", "app": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "busca quién fundó Tepnyx", "intencion": "web_search", "datos": {"query": "quién fundó Tepnyx"}, "fuente": "claude-t1"}
+{"texto": "oye, busca cuántos jugadores tiene Valorant", "intencion": "web_search", "datos": {"query": "cuántos jugadores tiene Valorant"}, "fuente": "claude-t1"}
+{"texto": "búscalo en el navegador", "intencion": "web_search", "datos": {"how": "navegador"}, "fuente": "claude-t1"}
+{"texto": "busca en internet recetas de paella y ábrelo en el navegador", "intencion": "web_search", "datos": {"query": "recetas de paella", "how": "navegador"}, "fuente": "claude-t1"}
+{"texto": "a ver, busca cuándo sale el próximo Fortnite", "intencion": "web_search", "datos": {"query": "cuándo sale el próximo Fortnite"}, "fuente": "claude-t1"}
+{"texto": "busca la capital de Australia y cuéntamelo", "intencion": "web_search", "datos": {"query": "la capital de Australia", "how": "resumen"}, "fuente": "claude-t1"}
+{"texto": "mira en internet cómo se hace una tortilla de patatas", "intencion": "web_search", "datos": {"query": "cómo se hace una tortilla de patatas"}, "fuente": "claude-t1"}
+{"texto": "busca el tiempo en Bilbao este fin de semana", "intencion": "web_search", "datos": {"query": "el tiempo en Bilbao este fin de semana"}, "fuente": "claude-t1"}
+{"texto": "búscame en el navegador ofertas de portátiles", "intencion": "web_search", "datos": {"query": "ofertas de portátiles", "how": "navegador"}, "fuente": "claude-t1"}
+{"texto": "busca quién ganó el último Mundial", "intencion": "web_search", "datos": {"query": "quién ganó el último Mundial"}, "fuente": "claude-t1"}
+{"texto": "venga, busca cuántos años tiene Rosalía", "intencion": "web_search", "datos": {"query": "cuántos años tiene Rosalía"}, "fuente": "claude-t1"}
+{"texto": "busca en la web guías de Hollow Knight y ábrelas en el navegador", "intencion": "web_search", "datos": {"query": "guías de Hollow Knight", "how": "navegador"}, "fuente": "claude-t1"}
+{"texto": "no me acuerdo, busca cómo se llamaba el protagonista de Zelda", "intencion": "web_search", "datos": {"query": "cómo se llamaba el protagonista de Zelda"}, "fuente": "claude-t1"}
+{"texto": "busca en internet qué es un SSD y resúmemelo", "intencion": "web_search", "datos": {"query": "qué es un SSD", "how": "resumen"}, "fuente": "claude-t1"}
+{"texto": "porfa, busca el horario de la Renfe a Valencia", "intencion": "web_search", "datos": {"query": "el horario de la Renfe a Valencia"}, "fuente": "claude-t1"}
+{"texto": "oye, busca cuál es la mejor build de Jinx en el lol", "intencion": "web_search", "datos": {"query": "cuál es la mejor build de Jinx en el lol"}, "fuente": "claude-t1"}
+{"texto": "busca la altura del Everest", "intencion": "web_search", "datos": {"query": "la altura del Everest"}, "fuente": "claude-t1"}
+{"texto": "¿me buscas en internet cuánto cuesta una RTX 4070?", "intencion": "web_search", "datos": {"query": "cuánto cuesta una RTX 4070"}, "fuente": "claude-t1"}
+{"texto": "ábrelo en el navegador, la búsqueda esa", "intencion": "web_search", "datos": {"how": "navegador"}, "fuente": "claude-t1"}
+{"texto": "busca noticias de hoy sobre el Real Madrid", "intencion": "web_search", "datos": {"query": "noticias de hoy sobre el Real Madrid"}, "fuente": "claude-t1"}
+{"texto": "pon Chrome a pantalla completa", "intencion": "window_layout.maximize", "datos": {"name": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "oye, maximiza el Discord", "intencion": "window_layout.maximize", "datos": {"name": "Discord"}, "fuente": "claude-t1"}
+{"texto": "agranda esta ventana", "intencion": "window_layout.maximize", "datos": {}, "fuente": "claude-t1"}
+{"texto": "maximiza Spotify, porfa", "intencion": "window_layout.maximize", "datos": {"name": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "ponme el Word en grande", "intencion": "window_layout.maximize", "datos": {"name": "Word"}, "fuente": "claude-t1"}
+{"texto": "a ver, maximiza el Explorador", "intencion": "window_layout.maximize", "datos": {"name": "Explorador"}, "fuente": "claude-t1"}
+{"texto": "ventana maximizada, venga", "intencion": "window_layout.maximize", "datos": {}, "fuente": "claude-t1"}
+{"texto": "maximiza OBS", "intencion": "window_layout.maximize", "datos": {"name": "OBS"}, "fuente": "claude-t1"}
+{"texto": "pon esta ventana a pantalla completa", "intencion": "window_layout.maximize", "datos": {}, "fuente": "claude-t1"}
+{"texto": "haz grande el Visual Studio Code", "intencion": "window_layout.maximize", "datos": {"name": "Visual Studio Code"}, "fuente": "claude-t1"}
+{"texto": "¿puedes maximizar la ventana de Excel?", "intencion": "window_layout.maximize", "datos": {"name": "Excel"}, "fuente": "claude-t1"}
+{"texto": "maximiza el Telegram", "intencion": "window_layout.maximize", "datos": {"name": "Telegram"}, "fuente": "claude-t1"}
+{"texto": "oye, agranda Steam", "intencion": "window_layout.maximize", "datos": {"name": "Steam"}, "fuente": "claude-t1"}
+{"texto": "ponla a todo el monitor", "intencion": "window_layout.maximize", "datos": {}, "fuente": "claude-t1"}
+{"texto": "maximiza el Bloc de notas", "intencion": "window_layout.maximize", "datos": {"name": "Bloc de notas"}, "fuente": "claude-t1"}
+{"texto": "pon Netflix en grande, que no veo nada", "intencion": "window_layout.maximize", "datos": {"name": "Netflix"}, "fuente": "claude-t1"}
+{"texto": "maximízame la ventana actual", "intencion": "window_layout.maximize", "datos": {}, "fuente": "claude-t1"}
+{"texto": "expande Firefox a toda la pantalla", "intencion": "window_layout.maximize", "datos": {"name": "Firefox"}, "fuente": "claude-t1"}
+{"texto": "maximiza el Minecraft Launcher", "intencion": "window_layout.maximize", "datos": {"name": "Minecraft Launcher"}, "fuente": "claude-t1"}
+{"texto": "minimiza la ventana", "intencion": "window_layout.minimize", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, minimiza Discord", "intencion": "window_layout.minimize", "datos": {"name": "Discord"}, "fuente": "claude-t1"}
+{"texto": "esconde esta ventana", "intencion": "window_layout.minimize", "datos": {}, "fuente": "claude-t1"}
+{"texto": "minimiza Chrome, porfa", "intencion": "window_layout.minimize", "datos": {"name": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "baja el Spotify a la barra de tareas", "intencion": "window_layout.minimize", "datos": {"name": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "quita de en medio el Word", "intencion": "window_layout.minimize", "datos": {"name": "Word"}, "fuente": "claude-t1"}
+{"texto": "minimiza OBS", "intencion": "window_layout.minimize", "datos": {"name": "OBS"}, "fuente": "claude-t1"}
+{"texto": "¿puedes minimizar la ventana de Steam?", "intencion": "window_layout.minimize", "datos": {"name": "Steam"}, "fuente": "claude-t1"}
+{"texto": "venga, minimiza el navegador", "intencion": "window_layout.minimize", "datos": {"name": "navegador"}, "fuente": "claude-t1"}
+{"texto": "minimízame la ventana actual", "intencion": "window_layout.minimize", "datos": {}, "fuente": "claude-t1"}
+{"texto": "guarda el Telegram en la barra", "intencion": "window_layout.minimize", "datos": {"name": "Telegram"}, "fuente": "claude-t1"}
+{"texto": "oye, minimiza el Excel que me estorba", "intencion": "window_layout.minimize", "datos": {"name": "Excel"}, "fuente": "claude-t1"}
+{"texto": "minimiza todo esto un momento", "intencion": "window_layout.minimize", "datos": {}, "fuente": "claude-t1"}
+{"texto": "esconde el Explorador", "intencion": "window_layout.minimize", "datos": {"name": "Explorador"}, "fuente": "claude-t1"}
+{"texto": "minimiza Visual Studio Code", "intencion": "window_layout.minimize", "datos": {"name": "Visual Studio Code"}, "fuente": "claude-t1"}
+{"texto": "pon el WhatsApp pequeñito en la barra", "intencion": "window_layout.minimize", "datos": {"name": "WhatsApp"}, "fuente": "claude-t1"}
+{"texto": "minimiza el Photoshop, anda", "intencion": "window_layout.minimize", "datos": {"name": "Photoshop"}, "fuente": "claude-t1"}
+{"texto": "ocúltame la ventana de Netflix", "intencion": "window_layout.minimize", "datos": {"name": "Netflix"}, "fuente": "claude-t1"}
+{"texto": "restaura la ventana", "intencion": "window_layout.restore", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, restaura Discord", "intencion": "window_layout.restore", "datos": {"name": "Discord"}, "fuente": "claude-t1"}
+{"texto": "devuelve esta ventana a su tamaño normal", "intencion": "window_layout.restore", "datos": {}, "fuente": "claude-t1"}
+{"texto": "restaura Chrome, porfa", "intencion": "window_layout.restore", "datos": {"name": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "a ver, vuelve a sacar el Spotify", "intencion": "window_layout.restore", "datos": {"name": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "ponla como estaba", "intencion": "window_layout.restore", "datos": {}, "fuente": "claude-t1"}
+{"texto": "restaura el Word", "intencion": "window_layout.restore", "datos": {"name": "Word"}, "fuente": "claude-t1"}
+{"texto": "deshaz lo de maximizar, restaura la ventana", "intencion": "window_layout.restore", "datos": {}, "fuente": "claude-t1"}
+{"texto": "recupera la ventana de Steam", "intencion": "window_layout.restore", "datos": {"name": "Steam"}, "fuente": "claude-t1"}
+{"texto": "venga, restaura OBS", "intencion": "window_layout.restore", "datos": {"name": "OBS"}, "fuente": "claude-t1"}
+{"texto": "quita la pantalla completa y deja la ventana normal", "intencion": "window_layout.restore", "datos": {}, "fuente": "claude-t1"}
+{"texto": "restáurame el Explorador", "intencion": "window_layout.restore", "datos": {"name": "Explorador"}, "fuente": "claude-t1"}
+{"texto": "oye, saca otra vez el Telegram de la barra", "intencion": "window_layout.restore", "datos": {"name": "Telegram"}, "fuente": "claude-t1"}
+{"texto": "restaura el tamaño de esta ventana", "intencion": "window_layout.restore", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes restaurar la ventana de Excel?", "intencion": "window_layout.restore", "datos": {"name": "Excel"}, "fuente": "claude-t1"}
+{"texto": "vuelve a poner el Firefox en su tamaño", "intencion": "window_layout.restore", "datos": {"name": "Firefox"}, "fuente": "claude-t1"}
+{"texto": "restaura el Bloc de notas", "intencion": "window_layout.restore", "datos": {"name": "Bloc de notas"}, "fuente": "claude-t1"}
+{"texto": "a su tamaño de antes, la ventana", "intencion": "window_layout.restore", "datos": {}, "fuente": "claude-t1"}
+{"texto": "recupera el WhatsApp, que lo había minimizado", "intencion": "window_layout.restore", "datos": {"name": "WhatsApp"}, "fuente": "claude-t1"}
+{"texto": "restaura la ventana de Visual Studio Code", "intencion": "window_layout.restore", "datos": {"name": "Visual Studio Code"}, "fuente": "claude-t1"}
+{"texto": "pon Discord a la izquierda", "intencion": "window_layout.left", "datos": {"name": "Discord"}, "fuente": "claude-t1"}
+{"texto": "oye, ponme la ventana a la izquierda", "intencion": "window_layout.left", "datos": {}, "fuente": "claude-t1"}
+{"texto": "acopla esta ventana al lado izquierdo", "intencion": "window_layout.left", "datos": {}, "fuente": "claude-t1"}
+{"texto": "Chrome a la mitad izquierda", "intencion": "window_layout.left", "datos": {"name": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "mueve Spotify a la izquierda, porfa", "intencion": "window_layout.left", "datos": {"name": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "a ver, pon el Word en la parte izquierda", "intencion": "window_layout.left", "datos": {"name": "Word"}, "fuente": "claude-t1"}
+{"texto": "pega la ventana al borde izquierdo", "intencion": "window_layout.left", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ancla Steam a la izquierda de la pantalla", "intencion": "window_layout.left", "datos": {"name": "Steam"}, "fuente": "claude-t1"}
+{"texto": "venga, esto a la izquierda", "intencion": "window_layout.left", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pon el Explorador a la izquierda", "intencion": "window_layout.left", "datos": {"name": "Explorador"}, "fuente": "claude-t1"}
+{"texto": "ocupa la mitad izquierda con OBS", "intencion": "window_layout.left", "datos": {"name": "OBS"}, "fuente": "claude-t1"}
+{"texto": "oye, Telegram a la izquierda", "intencion": "window_layout.left", "datos": {"name": "Telegram"}, "fuente": "claude-t1"}
+{"texto": "ponla a la izquierda, anda", "intencion": "window_layout.left", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes poner la ventana de Excel a la izquierda?", "intencion": "window_layout.left", "datos": {"name": "Excel"}, "fuente": "claude-t1"}
+{"texto": "divide la pantalla y pon el Netflix a la izquierda", "intencion": "window_layout.left", "datos": {"name": "Netflix"}, "fuente": "claude-t1"}
+{"texto": "mueve la ventana actual al lado izquierdo", "intencion": "window_layout.left", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pon el Visual Studio Code en la mitad izquierda", "intencion": "window_layout.left", "datos": {"name": "Visual Studio Code"}, "fuente": "claude-t1"}
+{"texto": "WhatsApp a la izquierda, venga", "intencion": "window_layout.left", "datos": {"name": "WhatsApp"}, "fuente": "claude-t1"}
+{"texto": "súbela a la izquierda", "intencion": "window_layout.left", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pon Discord a la derecha", "intencion": "window_layout.right", "datos": {"name": "Discord"}, "fuente": "claude-t1"}
+{"texto": "oye, ponme la ventana a la derecha", "intencion": "window_layout.right", "datos": {}, "fuente": "claude-t1"}
+{"texto": "acopla esta ventana al lado derecho", "intencion": "window_layout.right", "datos": {}, "fuente": "claude-t1"}
+{"texto": "Chrome a la mitad derecha", "intencion": "window_layout.right", "datos": {"name": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "mueve Spotify a la derecha, porfa", "intencion": "window_layout.right", "datos": {"name": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "a ver, pon el Word en la parte derecha", "intencion": "window_layout.right", "datos": {"name": "Word"}, "fuente": "claude-t1"}
+{"texto": "pega la ventana al borde derecho", "intencion": "window_layout.right", "datos": {}, "fuente": "claude-t1"}
+{"texto": "ancla Steam a la derecha de la pantalla", "intencion": "window_layout.right", "datos": {"name": "Steam"}, "fuente": "claude-t1"}
+{"texto": "venga, esto a la derecha", "intencion": "window_layout.right", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pon el Explorador a la derecha", "intencion": "window_layout.right", "datos": {"name": "Explorador"}, "fuente": "claude-t1"}
+{"texto": "ocupa la mitad derecha con OBS", "intencion": "window_layout.right", "datos": {"name": "OBS"}, "fuente": "claude-t1"}
+{"texto": "oye, Telegram a la derecha", "intencion": "window_layout.right", "datos": {"name": "Telegram"}, "fuente": "claude-t1"}
+{"texto": "ponla a la derecha, anda", "intencion": "window_layout.right", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes poner la ventana de Excel a la derecha?", "intencion": "window_layout.right", "datos": {"name": "Excel"}, "fuente": "claude-t1"}
+{"texto": "divide la pantalla y pon el Netflix a la derecha", "intencion": "window_layout.right", "datos": {"name": "Netflix"}, "fuente": "claude-t1"}
+{"texto": "mueve la ventana actual al lado derecho", "intencion": "window_layout.right", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pon el Visual Studio Code en la mitad derecha", "intencion": "window_layout.right", "datos": {"name": "Visual Studio Code"}, "fuente": "claude-t1"}
+{"texto": "WhatsApp a la derecha, venga", "intencion": "window_layout.right", "datos": {"name": "WhatsApp"}, "fuente": "claude-t1"}
+{"texto": "llévala a la derecha", "intencion": "window_layout.right", "datos": {}, "fuente": "claude-t1"}
+{"texto": "Discord al otro monitor", "intencion": "window_layout.next_monitor", "datos": {"name": "Discord"}, "fuente": "claude-t1"}
+{"texto": "oye, pasa esta ventana al otro monitor", "intencion": "window_layout.next_monitor", "datos": {}, "fuente": "claude-t1"}
+{"texto": "mueve Chrome a la otra pantalla", "intencion": "window_layout.next_monitor", "datos": {"name": "Chrome"}, "fuente": "claude-t1"}
+{"texto": "lleva Spotify al segundo monitor", "intencion": "window_layout.next_monitor", "datos": {"name": "Spotify"}, "fuente": "claude-t1"}
+{"texto": "mándala a la otra pantalla", "intencion": "window_layout.next_monitor", "datos": {}, "fuente": "claude-t1"}
+{"texto": "a ver, pon el OBS en el otro monitor", "intencion": "window_layout.next_monitor", "datos": {"name": "OBS"}, "fuente": "claude-t1"}
+{"texto": "cambia esta ventana de monitor", "intencion": "window_layout.next_monitor", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pasa el Telegram a la pantalla de al lado", "intencion": "window_layout.next_monitor", "datos": {"name": "Telegram"}, "fuente": "claude-t1"}
+{"texto": "venga, el Word al otro monitor", "intencion": "window_layout.next_monitor", "datos": {"name": "Word"}, "fuente": "claude-t1"}
+{"texto": "mueve la ventana al siguiente monitor", "intencion": "window_layout.next_monitor", "datos": {}, "fuente": "claude-t1"}
+{"texto": "oye, Steam a la otra pantalla, porfa", "intencion": "window_layout.next_monitor", "datos": {"name": "Steam"}, "fuente": "claude-t1"}
+{"texto": "llévate el Explorador al otro monitor", "intencion": "window_layout.next_monitor", "datos": {"name": "Explorador"}, "fuente": "claude-t1"}
+{"texto": "pasa esto al otro monitor, anda", "intencion": "window_layout.next_monitor", "datos": {}, "fuente": "claude-t1"}
+{"texto": "¿puedes pasar el Excel a la otra pantalla?", "intencion": "window_layout.next_monitor", "datos": {"name": "Excel"}, "fuente": "claude-t1"}
+{"texto": "WhatsApp al segundo monitor", "intencion": "window_layout.next_monitor", "datos": {"name": "WhatsApp"}, "fuente": "claude-t1"}
+{"texto": "manda la ventana actual a la otra pantalla", "intencion": "window_layout.next_monitor", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pon el Netflix en el monitor de al lado", "intencion": "window_layout.next_monitor", "datos": {"name": "Netflix"}, "fuente": "claude-t1"}
+{"texto": "mueve el Visual Studio Code a la otra pantalla", "intencion": "window_layout.next_monitor", "datos": {"name": "Visual Studio Code"}, "fuente": "claude-t1"}
+{"texto": "cámbiala al otro monitor, que aquí no se ve", "intencion": "window_layout.next_monitor", "datos": {}, "fuente": "claude-t1"}
+{"texto": "pasa el Minecraft al otro monitor", "intencion": "window_layout.next_monitor", "datos": {"name": "Minecraft"}, "fuente": "claude-t1"}

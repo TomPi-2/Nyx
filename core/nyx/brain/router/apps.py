@@ -15,7 +15,7 @@ from nyx.brain.router.comun import (
 from nyx.executor import ToolCall
 from nyx.index.aliases import normalize, strip_articles
 from nyx.index.model import Entry, Kind
-from nyx.index.phonetic import best_by_sound
+from nyx.index.phonetic import best_by_sound, tied_by_sound
 from nyx.index.service import Match, SystemIndex
 from nyx.tools.open_url import to_url
 
@@ -284,6 +284,22 @@ OFFER_FUZZY = 75.0
 OFFER_MARGIN = 8.0
 
 
+def _choices(
+    target: str, entries: dict[str, Entry], top: list[Match]
+) -> tuple[tuple[str, Route], ...]:
+    """Los nombres empatados por sonido o letra a letra (C4), para preguntar «¿A o B?»."""
+    tied = tied_by_sound(target, ((k, a) for k, e in entries.items() for a in (e.name, *e.aliases)))
+    picked = [entries[t.name] for t in tied]
+    if len(picked) < 2 and top and top[0].score >= OFFER_FUZZY:
+        picked = [m.entry for m in top if top[0].score - m.score < OFFER_MARGIN][:3]
+    names: dict[str, Entry] = {}
+    for entry in picked:
+        names.setdefault(entry.name.casefold(), entry)  # dos «Spotify» iguales no son duda
+    if len(names) < 2:
+        return ()
+    return tuple((e.name, _open_entry(e)) for e in names.values())
+
+
 def _by_sound(
     target: str, matches: list[Match], kinds: set[Kind] | None, index: SystemIndex
 ) -> Route | Miss:
@@ -304,7 +320,7 @@ def _by_sound(
         ):
             entry = top[0].entry
             return Miss(target, matches, offer=_open_entry(entry), offer_name=entry.name)
-        return Miss(target, matches)
+        return Miss(target, matches, choices=_choices(target, entries, top))
     entry = entries[sound.name]
     if sound.exact or sound.score >= SOUND_SURE:
         return _open_entry(entry)

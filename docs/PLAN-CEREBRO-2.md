@@ -442,3 +442,62 @@ Sin grabaciones, con lo que encontró el arnés (§9.1) y los registros (§0.1).
 Pruebas: `test_phonetic.py`, `test_close_all_apps.py`, `test_router_cerebro2.py` y `test_pipeline_cerebro2.py` (55). Toda la suite pasa en el portátil salvo las 4 que necesitan las voces instaladas (igual que antes).
 
 **Qué tiene que hacer el usuario (en el PC):** la batería de texto (`uv run python scripts/battery.py`) para ver que nada se ha roto, y probar con la voz: «cierra todo», «abre espotifai», «abre la carpeta de… Descargas» con una pausa, y hablar con alguien en la ventana de seguimiento.
+
+## 12. C4, primera parte: el gestor de dudas (hecho el 2026-12-03, falta probarlo)
+
+Sin grabaciones ni el PC, mientras el usuario jugaba («haz todo lo que puedas sin mis
+grabaciones, Discord ni juegos»). Detrás de `responses.ask_when_unsure` (apagado; en Ajustes →
+Respuestas → «Preguntar antes de elegir») hasta medirlo con la batería.
+
+| Pieza | Archivo |
+| --- | --- |
+| Empates por sonido (lista en vez de `None`) | `index/phonetic.py` (`tied_by_sound`) |
+| `Miss.choices`: los 2–3 nombres empatados (por sonido o letra a letra, sin repetidos) | `brain/router/comun.py`, `brain/router/apps.py` |
+| Preguntas, respuestas cortas y «no, el otro» | `brain/dudas.py` (nuevo) |
+| Preguntar con botones, entender la respuesta, deshacer y rehacer, aprender el atajo | `pipeline.py` |
+| Panel de pregunta con varias opciones | `ui/src/overlay/panels/ConfirmPanel.svelte`, `Panels.svelte` |
+| Ajuste | `settings/model.py`, `services.py`, `ui/src/settings/sections/Respuestas.svelte`, `protocol.ts` |
+
+- C4.1 y C4.2: duda → pregunta mínima con opciones; se entienden ordinales («la segunda», «la
+  última», «la 2»), nombres por letras o sonido («la de tims» → Microsoft Teams), «ninguna» y
+  «sí» cuando solo hay una opción. Lo que no encaja es una petición nueva (preguntar nunca
+  bloquea). Si la respuesta tampoco aclara («epic» entre Epic Games y Epic Pen), no se elige.
+- C4.3: «no, el otro», «la otra», «ese no» en los 12 s siguientes: se olvida el atajo recién
+  aprendido, se deshace lo hecho si la herramienta tiene deshacer y se hace la otra opción; con
+  dos o más restantes, se vuelve a preguntar solo por ellas. Abrir una app no tiene deshacer:
+  la equivocada se queda abierta (a valorar si cerrarla, que es otra acción).
+- Pruebas: `tests/test_dudas.py` (45).
+- Falta (siguientes partes de C4): dudas de otras herramientas (carpetas, archivos, contactos),
+  dudas que vengan del NLU (C3) con su confianza, el estado de la conversación explícito
+  (C4.4) y el acuse corto mientras piensa (C4.5).
+- Umbrales provisionales: `DUDA_S` (12 s), `NAME_MIN` (80), `NAME_MARGIN` (8), a afinar con la
+  batería de audio.
+
+## 13. C3, primera parte: esquema y primeras frases del NLU (hecho el 2026-12-03)
+
+También sin el PC. Nada de esto cambia cómo funciona Nyx: es la base para entrenar el NLU.
+
+- **Esquema (C3.1)**: `nyx/brain/nlu/esquema.py` lo saca del registro de herramientas y
+  `training/nlu/esquema.py` lo escribe en `training/nlu/intenciones.json` (133 intenciones:
+  una por herramienta o por acción, p. ej. `media_control.pause`, y `conversacion`,
+  `no_para_nyx` y `fuera_de_dominio`). Datos por tipo: `texto` (se copia de la frase),
+  `opcion`, `numero`, `si_no` y `formato` (hora, fecha, atajo de teclado). `to_call` e
+  `intent_name` pasan de intención a llamada y al revés. Una prueba avisa si el esquema se
+  queda atrás de las herramientas. `undo` se queda fuera (lo resuelven las reglas).
+- **Formato y comprobación de frases (C3.3)**: `nyx/brain/nlu/datos.py` y
+  `training/nlu/validar.py` (`--limpiar` quita las malas). Las frases de las baterías y del
+  guion de audio no pueden estar en el entrenamiento (son la prueba). README en
+  `training/nlu/README.md`.
+- **Tanda 1** (`training/nlu/datos/claude-t1-*.jsonl`, Claude como profesor, §5): 2.527
+  frases buenas, de 9 a 22 por intención (10 por acción de `app_action`, ~20 por las demás,
+  ~120 por cada una de las tres de fuera). El validador quitó 55 (casi todas, iguales a frases
+  de la batería). Revisadas a mano por muestreo.
+- Pruebas: `tests/test_nlu_datos.py` (9, incluida la que comprueba que todas las frases de
+  `datos/` son válidas).
+- Dudas para el usuario: los modos que no existen («estudio», «concentración») se han dejado
+  como datos (el NLU marca lo dicho; la herramienta dirá que no existe); `run_powershell` va
+  sin el dato `command` (no se dice en la frase).
+- Siguiente (C3.2–C3.3): más volumen (plantillas × nombres del equipo, paráfrasis del profesor
+  local), pasar las frases por el oído (voz sintética → ruido → Whisper) y elegir el
+  codificador. El entrenamiento y la medida, en el PC.
+

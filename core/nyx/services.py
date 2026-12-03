@@ -528,6 +528,7 @@ async def build(bus: EventBus, settings: Settings, *, voice: bool = True) -> Ser
         listen=settings.listen,
         wake_prebuffer_s=settings.wake.prebuffer_s,
         speak_typed=settings.responses.speak_typed,
+        ask_when_unsure=settings.responses.ask_when_unsure,
         capture=capture,
         wake=wake,
         vad=vad if capture is not None else None,
@@ -565,6 +566,7 @@ async def build(bus: EventBus, settings: Settings, *, voice: bool = True) -> Ser
     # «Responder también en voz a lo escrito» se cambia al momento desde Ajustes.
     async def on_settings(_: SettingsChanged) -> None:
         pipeline.speak_typed = settings.responses.speak_typed
+        pipeline.ask_when_unsure = settings.responses.ask_when_unsure
 
     bus.subscribe(SettingsChanged, on_settings)
     services = Services(

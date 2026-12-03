@@ -75,7 +75,7 @@ export interface NyxSettings {
     /** v18: aviso de «Nyx listo» (tarea 9.03). */
     ready_indicator: ReadyIndicator;
   };
-  responses: { speak_typed: boolean; tone: ResponseTone };
+  responses: { speak_typed: boolean; ask_when_unsure: boolean; tone: ResponseTone };
   wake: {
     enabled: boolean;
     engine: "propio" | "vosk";
